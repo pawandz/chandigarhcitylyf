@@ -14,6 +14,22 @@
   </div>
 </section>
 
+<section class="section v2-events-section" id="whats-on" aria-labelledby="whats-on-title">
+  <div class="container">
+    <header class="section-head section-head--split">
+      <div>
+        <p class="eyebrow" data-reveal>What’s on</p>
+        <h2 class="section-title" id="whats-on-title" data-split>On now &amp; coming up.</h2>
+      </div>
+      <p class="section-head__aside" data-reveal>Dated events in and around Chandigarh, with a source for each. Plans change, so check with the organiser before you go. Last checked {{render:events-reviewed}}.</p>
+    </header>
+    <ol class="v2-events" data-events-list>
+      {{render:events-upcoming}}
+    </ol>
+    <p class="v2-events__empty" data-events-empty hidden>Nothing dated right now. See the annual calendar below, or <a class="link-underline" href="{{root}}contact/?type=partner">tell us about an event</a>.</p>
+  </div>
+</section>
+
 <section class="section services" id="calendar" aria-labelledby="calendar-title">
   <div class="container">
     <header class="section-head section-head--split">

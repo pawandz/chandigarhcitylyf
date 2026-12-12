@@ -1,6 +1,6 @@
 @use '../abstracts' as *;
 
-h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; line-height: 1.08; letter-spacing: -0.025em; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; line-height: 1.02; letter-spacing: -0.05em; }
 .h3 { @include type('lg'); font-family: var(--font-display); font-weight: 500; line-height: 1.12; letter-spacing: -0.025em; }
 
 // Small label above headings — sentence case, quiet.

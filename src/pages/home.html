@@ -1,212 +1,211 @@
 <!--meta
-{"route":"/","page":"home","title":"Chandigarhcitylyf — Chandigarh Creators, City Life & Influencer Marketing","description":"Discover Chandigarh’s creators, meet the famous names from the city, explore life across Chandigarh, Mohali and Panchkula, and connect local businesses with the right creators.","bodyClass":"page-home"}
+{"route":"/","page":"home","title":"Chandigarhcitylyf — Chandigarh Creators, City Life & Influencer Marketing","description":"Discover Chandigarh’s creators, meet the famous names from the city, explore life across Chandigarh, Mohali and Panchkula, and connect local businesses with the right creators.","bodyClass":"v2 page-home-v2","layout":"v2"}
 -->
-<section class="hero" data-hero aria-labelledby="hero-title">
-  <div class="hero__media" aria-hidden="true">
-    <img src="./assets/images/capitol.svg" alt="" width="900" height="1100" fetchpriority="high" data-hero="collage">
+<!-- ─── Hero ─────────────────────────────────────── -->
+<section class="v2-hero" data-v2-hero aria-labelledby="v2-hero-title">
+  <div class="v2-hero__frame" data-v2-hero-frame>
+    <div class="v2-hero__media" aria-hidden="true">
+      <img src="{{root}}assets/images/capitol.svg" alt="" width="900" height="1100" fetchpriority="high" data-v2-hero-img>
+    </div>
+    <div class="v2-hero__shade" aria-hidden="true"></div>
+
+    <h1 class="visually-hidden" id="v2-hero-title">Chandigarhcitylyf — the creators, famous names and city life of Chandigarh</h1>
+    <p class="v2-hero__word" aria-hidden="true" data-v2-word>citylyf</p>
+
+    <div class="v2-hero__meta v2-hero__meta--left v2-mono" data-v2-fade>
+      <span>Chandigarh · Mohali · Panchkula</span>
+      <span>Creators · City life · Stories</span>
+    </div>
+    <div class="v2-hero__meta v2-hero__meta--right v2-mono" data-v2-fade>
+      <span>{{render:v2-people-count}} famous names</span>
+      <span>profiled so far</span>
+    </div>
+
+    <p class="v2-hero__lede" data-v2-fade>The people, places and creators that make Chandigarh — and the local businesses who want to reach them.</p>
+
+    <div class="v2-hero__stats">
+      <a class="v2-glass v2-stat" href="{{root}}people/" data-v2-fade>
+        <span class="v2-stat__value"><span data-v2-count="{{render:v2-people-count}}">{{render:v2-people-count}}</span></span>
+        <span class="v2-stat__label">Famous names from Chandigarh, each one sourced</span>
+      </a>
+      <a class="v2-glass v2-stat" href="{{root}}city-life/" data-v2-fade>
+        <span class="v2-stat__value">Tricity</span>
+        <span class="v2-stat__label">Chandigarh, Mohali and Panchkula, covered by locals</span>
+      </a>
+    </div>
+
+    <form class="v2-glass v2-search" action="{{root}}creators/" method="get" role="search" aria-label="Search the site" data-v2-search data-v2-fade>
+      <div class="v2-search__tabs" role="tablist" aria-label="What to search">
+        <button type="button" role="tab" aria-selected="true" data-v2-search-tab="creators">Creators</button>
+        <button type="button" role="tab" aria-selected="false" data-v2-search-tab="people">People</button>
+      </div>
+      <label class="v2-search__field" data-v2-search-for="creators">
+        <span>Name</span>
+        <input name="q" type="search" placeholder="Name or @username" autocomplete="off">
+      </label>
+      <label class="v2-search__field" data-v2-search-for="creators">
+        <span>Niche</span>
+        <select name="niche"><option value="">Any niche</option>{{render:niche-options}}</select>
+      </label>
+      <label class="v2-search__field" data-v2-search-for="people" hidden>
+        <span>Field</span>
+        <select name="field" disabled><option value="">Every field</option>{{render:v2-field-options}}</select>
+      </label>
+      <button class="v2-btn v2-btn--light" type="submit">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search
+      </button>
+    </form>
   </div>
-  <div class="hero__glow" aria-hidden="true"></div>
-  <div class="hero__inner">
-    <div class="hero__intro" data-hero="lede">
-      <p class="hero__lede">Discover the people shaping our city. Explore the places everyone talks about. Connect local businesses with the creators who move Chandigarh forward.</p>
-      <div class="hero__ctas" data-hero="ctas">
-        <a class="pill pill--light" href="./creators/" data-magnetic>Explore creators</a>
-        <a class="pill pill--outline-light" href="./for-businesses/" data-magnetic>Grow your business</a>
+</section>
+
+<!-- ─── Places marquee ───────────────────────────── -->
+<section class="v2-marquee" aria-label="Places we cover">
+  <p class="v2-mono v2-marquee__label">Every corner of the Tricity</p>
+  <div class="v2-marquee__mask">
+    <div class="v2-marquee__track" data-v2-marquee>
+      <span>Sector 17</span><span>Sukhna Lake</span><span>Rock Garden</span><span>Capitol Complex</span><span>Rose Garden</span><span>Sector 35</span><span>Elante</span><span>Mohali</span><span>Panchkula</span><span>Morni Hills</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Browse ───────────────────────────────────── -->
+<section class="v2-section v2-browse" aria-labelledby="v2-browse-title">
+  <div class="v2-container">
+    <div class="v2-head v2-head--split">
+      <div>
+        <p class="v2-tag" data-v2-fade>Browse</p>
+        <h2 class="v2-title" id="v2-browse-title" data-v2-split>Find your next favourite, <span class="v2-title__muted">to follow or to work with.</span></h2>
+      </div>
+      <div class="v2-toggle" role="group" aria-label="Show" data-v2-fade>
+        <button type="button" aria-pressed="true" data-v2-kind="people">Famous names</button>
+        <button type="button" aria-pressed="false" data-v2-kind="creators">Creators</button>
       </div>
     </div>
-    <a class="hero__chip" href="./people/" data-hero="loc">
-      <img src="./assets/images/people/neerja-bhanot.svg" alt="" width="64" height="80">
-      <span>From Kapil Dev to Harnaaz Sandhu — meet the famous names from Chandigarh <span aria-hidden="true">→</span></span>
-    </a>
-    <h1 class="hero__title" id="hero-title" data-hero="title">
-      <span class="line hero__line--a"><span class="line__inner">Chandigarh has</span></span>
-      <span class="line hero__line--b"><span class="line__inner">its own influence</span></span>
-    </h1>
-    <a class="hero__arrow" href="#powered" data-hero="cue" data-scroll-to aria-label="Scroll to explore">
-      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M24 6v34M10 27l14 14 14-14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
+    <div class="v2-chips" data-v2-chips data-v2-fade>{{render:v2-field-chips}}</div>
+    <p class="v2-note" data-v2-creators-note hidden>Creator profiles are <strong>demonstration placeholders</strong> while real creators are invited and verified. No real accounts or statistics are shown.</p>
+    <div class="v2-grid" data-v2-grid>
+      {{render:v2-browse-cards}}
+    </div>
+    <div class="v2-center">
+      <a class="v2-btn v2-btn--dark v2-btn--icon" href="{{root}}people/" data-v2-browse-all>View all famous names<span class="v2-btn__icon">{{render:v2-arrow}}</span></a>
+    </div>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true" data-marquee="32">
-  <div class="marquee__track">
-    <span>Creators</span><i class="marquee__dot"></i>
-    <span>City Life</span><i class="marquee__dot"></i>
-    <span>Famous People</span><i class="marquee__dot"></i>
-    <span>Stories</span><i class="marquee__dot"></i>
-    <span>Events</span><i class="marquee__dot"></i>
-    <span>Local Businesses</span><i class="marquee__dot"></i>
-    <span>Chandigarh · Mohali · Panchkula</span><i class="marquee__dot"></i>
-  </div>
-</div>
-
-<section class="powered" id="powered" aria-labelledby="powered-title">
-  <h2 class="visually-hidden" id="powered-title">Local stories, powered by its people</h2>
-  <div class="powered__type powered__type--top" aria-hidden="true" data-reveal><span>Local stories</span><span>powered</span></div>
-  <div class="powered__track" data-drift>
-    <a class="float-card float-card--tall" href="./people/kapil-dev/"><img src="./assets/images/people/kapil-dev.svg" alt="Poster for Kapil Dev" width="800" height="1000" loading="lazy"><span>Kapil Dev →</span></a>
-    <a class="float-card" href="./creators/?profile=demo-food-01"><img src="./assets/images/portrait-01.svg" alt="Placeholder creator portrait" width="480" height="600" loading="lazy"><span>Food creator (demo) →</span></a>
-    <a class="float-card float-card--tall float-card--low" href="./people/ayushmann-khurrana/"><img src="./assets/images/people/ayushmann-khurrana.svg" alt="Poster for Ayushmann Khurrana" width="800" height="1000" loading="lazy"><span>Ayushmann Khurrana →</span></a>
-    <a class="float-card" href="./people/harnaaz-sandhu/"><img src="./assets/images/people/harnaaz-sandhu.svg" alt="Poster for Harnaaz Sandhu" width="800" height="1000" loading="lazy"><span>Harnaaz Sandhu →</span></a>
-    <a class="float-card float-card--low" href="./creators/?profile=demo-fashion-03"><img src="./assets/images/portrait-03.svg" alt="Placeholder creator portrait" width="480" height="600" loading="lazy"><span>Fashion creator (demo) →</span></a>
-    <a class="float-card float-card--tall" href="./people/sachin-bansal/"><img src="./assets/images/people/sachin-bansal.svg" alt="Poster for Sachin Bansal" width="800" height="1000" loading="lazy"><span>Sachin Bansal →</span></a>
-    <a class="float-card" href="./people/neerja-bhanot/"><img src="./assets/images/people/neerja-bhanot.svg" alt="Poster for Neerja Bhanot" width="800" height="1000" loading="lazy"><span>Neerja Bhanot →</span></a>
-  </div>
-  <div class="powered__foot">
-    <p class="powered__copy" data-reveal>Chandigarhcitylyf brings Chandigarh’s creators, businesses and audiences closer together — telling local stories, matching businesses with creators whose voice genuinely fits, and celebrating the people who made this city famous.</p>
-    <div class="powered__type powered__type--bottom" aria-hidden="true" data-reveal><span>by its</span><span>people</span></div>
-  </div>
-</section>
-
-<section class="section creators-feature" aria-labelledby="featured-title">
-  <div class="container">
-    <header class="section-head section-head--split">
-      <h2 class="section-title" id="featured-title" data-split>Meet the city’s creative powerhouses</h2>
-      <div class="section-head__aside" data-reveal>
-        <p>From food and fashion to lifestyle and entertainment, discover the creators giving our city its voice.</p>
-        <a class="pill pill--solid" data-magnetic="0.25" href="./creators/">Explore all creators</a>
+<!-- ─── City slider (dark) ───────────────────────── -->
+<section class="v2-section v2-dark v2-city" aria-labelledby="v2-city-title" data-v2-slider>
+  <div class="v2-container">
+    <div class="v2-head v2-head--split">
+      <div>
+        <h2 class="v2-title v2-title--light" id="v2-city-title" data-v2-split>Explore the city</h2>
+        <p class="v2-sub v2-sub--light" data-v2-fade>Chandigarh’s landmarks, explained by the people who live here.</p>
       </div>
-    </header>
-    <p class="notice notice--demo" data-reveal><strong>Featured Creators — editorial selection.</strong> The six profiles below are demonstration placeholders while creators are invited and verified. No real accounts or statistics are shown.</p>
-    <div class="creator-grid" data-reveal-group data-creator-grid>
-      {{render:creators-featured}}
-    </div>
-    <p class="data-status" data-creator-status role="status" aria-live="polite"></p>
-  </div>
-</section>
-
-<section class="control" aria-labelledby="control-title">
-  <div class="control__stage">
-    <div class="control__float control__float--a" data-depth="1">
-      <article class="ui-card">
-        <img src="./assets/images/cafe.svg" alt="" width="800" height="800" loading="lazy">
-        <div class="ui-card__body"><p class="ui-card__title">The cafés giving Chandigarh a new weekend ritual</p><p class="ui-card__meta">Food guide idea · Sector 35</p></div>
-      </article>
-    </div>
-    <div class="control__float control__float--b" data-depth="1.6">
-      <article class="ui-card ui-card--row">
-        <img src="./assets/images/portrait-06.svg" alt="" width="480" height="600" loading="lazy">
-        <div class="ui-card__body"><p class="ui-card__title">Photography &amp; video</p><p class="ui-card__meta">Mohali · Open to collabs</p></div>
-      </article>
-    </div>
-    <div class="control__float control__float--c" data-depth="0.8">
-      <article class="ui-card">
-        <img src="./assets/images/sector17.svg" alt="" width="800" height="800" loading="lazy">
-        <div class="ui-card__body"><p class="ui-card__title">Launch weekend at Sector 17</p><p class="ui-card__meta">Campaign idea · 3 creators</p></div>
-      </article>
-    </div>
-    <div class="control__float control__float--d" data-depth="1.3">
-      <article class="ui-card ui-card--dark">
-        <img src="./assets/images/nightlife.svg" alt="" width="800" height="800" loading="lazy">
-        <div class="ui-card__body"><p class="ui-card__title">Where Chandigarh goes after sunset</p><p class="ui-card__meta">City life</p></div>
-      </article>
-    </div>
-    <h2 class="control__title" id="control-title" data-split>Discover. Connect. Grow.</h2>
-  </div>
-
-  <div class="control__detail container">
-    <div class="control__copy">
-      <p data-reveal><strong>Discover</strong> creators whose niche, audience and content style fit your business. <strong>Connect</strong> by sharing your objective — we come back with a creator and campaign proposal.</p>
-      <p data-reveal><strong>Grow</strong> with authentic content, honest disclosure and a review based on the performance data that’s actually available.</p>
-      <a class="pill pill--solid" data-magnetic="0.25" href="./for-businesses/#inquiry" data-reveal>Plan a campaign</a>
-    </div>
-    <div class="brief-mock" data-reveal aria-hidden="true">
-      <p class="brief-mock__head"><span>Campaign brief</span><span class="brief-mock__dot"></span></p>
-      <div class="brief-mock__row"><span class="brief-mock__label">Business</span><span>Neighbourhood café · Sector 35</span></div>
-      <div class="brief-mock__row"><span class="brief-mock__label">Goal</span><span>More weekend footfall</span></div>
-      <div class="brief-mock__row"><span class="brief-mock__label">Creators</span><span class="brief-mock__avatars"><img src="./assets/images/portrait-01.svg" alt=""><img src="./assets/images/portrait-08.svg" alt=""><img src="./assets/images/portrait-02.svg" alt=""></span></div>
-      <div class="brief-mock__row"><span class="brief-mock__label">Formats</span><span><span class="brief-mock__tag">Reels</span><span class="brief-mock__tag">Stories</span><span class="brief-mock__tag">Review</span></span></div>
-      <div class="brief-mock__send"><span>Send brief</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-    </div>
-  </div>
-</section>
-
-<section class="section city" aria-labelledby="city-title">
-  <div class="container">
-    <header class="section-head section-head--split">
-      <h2 class="section-title section-title--xl" id="city-title" data-split>This is our city</h2>
-      <div class="section-head__aside" data-reveal>
-        <p>Food, places, fashion, nightlife, art and the people behind it all — told by locals, for locals and curious visitors.</p>
-        <a class="pill pill--solid" data-magnetic="0.25" href="./city-life/">Explore city life</a>
+      <div class="v2-arrows" data-v2-fade>
+        <button type="button" class="v2-arrow" data-v2-prev aria-label="Previous place"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v2-arrow v2-arrow--accent" data-v2-next aria-label="Next place">{{render:v2-arrow}}</button>
       </div>
-    </header>
-    <div class="city-bento">
-      <div class="city-bento__feature">{{render:article-city-feature}}</div>
-      <div class="city-bento__side">{{render:article-city-supporting}}</div>
     </div>
-    <ul class="category-tiles" data-reveal-group>
-      <li data-reveal-item><a class="category-tile" href="./city-life/#food"><img src="./assets/images/food.svg" alt="" width="400" height="400" loading="lazy"><span>Food &amp; Cafés</span></a></li>
-      <li data-reveal-item><a class="category-tile" href="./city-life/#places"><img src="./assets/images/sukhna.svg" alt="" width="400" height="400" loading="lazy"><span>Places</span></a></li>
-      <li data-reveal-item><a class="category-tile" href="./city-life/#fashion"><img src="./assets/images/fashion.svg" alt="" width="400" height="400" loading="lazy"><span>Fashion &amp; Lifestyle</span></a></li>
-      <li data-reveal-item><a class="category-tile" href="./city-life/#nightlife"><img src="./assets/images/nightlife.svg" alt="" width="400" height="400" loading="lazy"><span>Nightlife</span></a></li>
-      <li data-reveal-item><a class="category-tile" href="./city-life/#culture"><img src="./assets/images/rock-garden.svg" alt="" width="400" height="400" loading="lazy"><span>Art &amp; Culture</span></a></li>
-      <li data-reveal-item><a class="category-tile" href="./people/"><img src="./assets/images/people/wamiqa-gabbi.svg" alt="" width="400" height="400" loading="lazy"><span>Famous People</span></a></li>
-    </ul>
+
+    <div class="v2-slides" aria-roledescription="carousel" aria-label="Chandigarh landmarks" data-v2-slides>
+      <article class="v2-slide is-active" aria-roledescription="slide" aria-label="1 of 4" data-v2-slide>
+        <img src="{{root}}assets/images/sukhna.svg" alt="Illustration of Sukhna Lake with the Shivalik hills behind it" width="900" height="1100" loading="lazy">
+        <div class="v2-slide__shade" aria-hidden="true"></div>
+        <div class="v2-slide__top"><div><h3>Sukhna Lake</h3><p>Sector 1 · at the foot of the Shivaliks</p></div><span class="v2-pill-glass">Since 1958</span></div>
+        <div class="v2-glass v2-slide__tip"><p class="v2-mono">Local tip</p><p>Walk the promenade at sunrise, before the boating queues and the heat.</p></div>
+        <dl class="v2-glass v2-slide__facts"><div><dt>Made</dt><dd>1958, by damming the Sukhna Choe</dd></div><div><dt>Area</dt><dd>About 3 km²</dd></div><div><dt>Best time</dt><dd>Sunrise</dd></div></dl>
+      </article>
+      <article class="v2-slide" aria-roledescription="slide" aria-label="2 of 4" data-v2-slide>
+        <img src="{{root}}assets/images/rock-garden.svg" alt="Illustration of the Rock Garden’s mosaic figures" width="900" height="1100" loading="lazy">
+        <div class="v2-slide__shade" aria-hidden="true"></div>
+        <div class="v2-slide__top"><div><h3>Rock Garden</h3><p>Sector 1 · Nek Chand’s secret garden</p></div><span class="v2-pill-glass">40 acres</span></div>
+        <div class="v2-glass v2-slide__tip"><p class="v2-mono">Local tip</p><p>Give it two hours — the waterfalls and the doll courtyards are at the far end.</p></div>
+        <dl class="v2-glass v2-slide__facts"><div><dt>Created by</dt><dd>Nek Chand</dd></div><div><dt>Opened</dt><dd>1976</dd></div><div><dt>Made from</dt><dd>Recycled industrial and urban waste</dd></div></dl>
+      </article>
+      <article class="v2-slide" aria-roledescription="slide" aria-label="3 of 4" data-v2-slide>
+        <img src="{{root}}assets/images/capitol.svg" alt="Illustration of the Capitol Complex" width="900" height="1100" loading="lazy">
+        <div class="v2-slide__shade" aria-hidden="true"></div>
+        <div class="v2-slide__top"><div><h3>Capitol Complex</h3><p>Sector 1 · Le Corbusier’s civic centre</p></div><span class="v2-pill-glass">UNESCO</span></div>
+        <div class="v2-glass v2-slide__tip"><p class="v2-mono">Local tip</p><p>Guided tours start from the visitor centre — carry photo ID.</p></div>
+        <dl class="v2-glass v2-slide__facts"><div><dt>Architect</dt><dd>Le Corbusier</dd></div><div><dt>World Heritage</dt><dd>2016</dd></div><div><dt>Landmark</dt><dd>The Open Hand</dd></div></dl>
+      </article>
+      <article class="v2-slide" aria-roledescription="slide" aria-label="4 of 4" data-v2-slide>
+        <img src="{{root}}assets/images/sector17.svg" alt="Illustration of the Sector 17 plaza" width="900" height="1100" loading="lazy">
+        <div class="v2-slide__shade" aria-hidden="true"></div>
+        <div class="v2-slide__top"><div><h3>Sector 17</h3><p>The city centre · pedestrian plaza</p></div><span class="v2-pill-glass">City centre</span></div>
+        <div class="v2-glass v2-slide__tip"><p class="v2-mono">Local tip</p><p>Come after dark, when the plaza and the fountain light up.</p></div>
+        <dl class="v2-glass v2-slide__facts"><div><dt>Role</dt><dd>Chandigarh’s central plaza</dd></div><div><dt>Good for</dt><dd>Shopping, food, people-watching</dd></div><div><dt>Best time</dt><dd>Evenings</dd></div></dl>
+      </article>
+    </div>
+    <div class="v2-dots" data-v2-dots></div>
+    <div class="v2-center"><a class="v2-btn v2-btn--glass" href="{{root}}city-life/">Explore city life{{render:v2-arrow}}</a></div>
   </div>
 </section>
 
-<section class="section spotlight" aria-labelledby="spotlight-title">
-  <div class="container">
-    <header class="section-head section-head--split">
-      <h2 class="section-title" id="spotlight-title" data-split>Local businesses deserve the spotlight</h2>
-      <div class="section-head__aside" data-reveal>
-        <p>From a neighbourhood café to a growing lifestyle brand, every local business has a story worth sharing.</p>
-        <a class="pill pill--solid" data-magnetic="0.25" href="./contact/?type=business">Get your business featured</a>
+<!-- ─── Why ──────────────────────────────────────── -->
+<section class="v2-section v2-why" aria-labelledby="v2-why-title">
+  <div class="v2-container v2-why__grid">
+    <div class="v2-why__copy">
+      <p class="v2-tag" data-v2-fade>Why Chandigarhcitylyf</p>
+      <h2 class="v2-title" id="v2-why-title" data-v2-split>We check every story <span class="v2-title__muted">before you read it.</span></h2>
+      <p class="v2-sub" data-v2-fade>Every famous-name profile is sourced, every address verified, and every paid feature labelled. No bought rankings, no invented follower counts.</p>
+      <div class="v2-actions" data-v2-fade>
+        <a class="v2-btn v2-btn--dark" href="{{root}}stories/">Read the stories</a>
+        <a class="v2-btn v2-btn--ghost" href="{{root}}about/">How we work</a>
       </div>
-    </header>
-    <div class="business-grid" data-reveal-group>
-      <article class="business-card is-slot" data-reveal-item>
-        <div class="business-card__media"><img src="./assets/images/cafe.svg" alt="" width="800" height="800" loading="lazy"><span class="tag tag--demo">Open feature slot</span></div>
-        <div class="business-card__body">
-          <p class="business-card__cat">Café · Chandigarh</p>
-          <h3>Your neighbourhood café could be here</h3>
-          <p>Features are written with the business’s permission and verified details. Paid features are always labelled “Sponsored”.</p>
-          <a class="link-underline" href="./contact/?type=business">Apply for a feature</a>
-        </div>
-      </article>
-      <article class="business-card is-slot" data-reveal-item>
-        <div class="business-card__media"><img src="./assets/images/fashion.svg" alt="" width="800" height="800" loading="lazy"><span class="tag tag--demo">Open feature slot</span></div>
-        <div class="business-card__body">
-          <p class="business-card__cat">Lifestyle label · Mohali</p>
-          <h3>A homegrown brand with a story</h3>
-          <p>We profile the founders, the craft and the city that shaped the business — never invented claims or results.</p>
-          <a class="link-underline" href="./contact/?type=business">Apply for a feature</a>
-        </div>
-      </article>
-      <article class="business-card is-slot" data-reveal-item>
-        <div class="business-card__media"><img src="./assets/images/nightlife.svg" alt="" width="800" height="800" loading="lazy"><span class="tag tag--demo">Open feature slot</span></div>
-        <div class="business-card__body">
-          <p class="business-card__cat">Experience · Panchkula</p>
-          <h3>Places worth going out for</h3>
-          <p>Studios, venues and experiences across the Tricity, presented with accurate, up-to-date information.</p>
-          <a class="link-underline" href="./contact/?type=business">Apply for a feature</a>
-        </div>
-      </article>
+    </div>
+    <div class="v2-why__side">
+      <div class="v2-why__media" data-v2-reveal-img><img src="{{root}}assets/images/rose-garden.svg" alt="Illustration of the Rose Garden’s flower beds" width="900" height="1100" loading="lazy" data-v2-parallax></div>
+      <dl class="v2-numbers">
+        <div><dt><span data-v2-count="{{render:v2-people-count}}">{{render:v2-people-count}}</span></dt><dd>Famous names profiled, each with sources</dd></div>
+        <div><dt><span data-v2-count="3">3</span></dt><dd>Cities covered: Chandigarh, Mohali, Panchkula</dd></div>
+        <div><dt><span data-v2-count="{{render:v2-born-count}}">{{render:v2-born-count}}</span></dt><dd>Of them born in Chandigarh itself</dd></div>
+        <div><dt><span data-v2-count="100">100</span>%</dt><dd>Of sponsored content clearly labelled</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<section class="section latest" aria-labelledby="latest-title">
-  <div class="container">
-    <header class="section-head section-head--split">
-      <h2 class="section-title" id="latest-title" data-split>Latest stories</h2>
-      <div class="section-head__aside" data-reveal>
-        <a class="pill pill--solid" data-magnetic="0.25" href="./stories/">Read all stories</a>
+<!-- ─── Famous names ─────────────────────────────── -->
+<section class="v2-section v2-people" aria-labelledby="v2-people-title">
+  <div class="v2-container">
+    <div class="v2-head v2-head--center">
+      <h2 class="v2-title" id="v2-people-title" data-v2-split>Made in Chandigarh</h2>
+      <p class="v2-sub" data-v2-fade>Cricketers, actors, founders and heroes — the famous names who grew up in our sectors.</p>
+    </div>
+    <div class="v2-portraits">{{render:v2-portraits}}</div>
+    <div class="v2-center"><a class="v2-btn v2-btn--dark v2-btn--icon" href="{{root}}people/">Meet all {{render:v2-people-count}}<span class="v2-btn__icon">{{render:v2-arrow}}</span></a></div>
+  </div>
+</section>
+
+<!-- ─── What's on ────────────────────────────────── -->
+<section class="v2-section v2-whatson" aria-labelledby="v2-whatson-title">
+  <div class="v2-container">
+    <div class="v2-head v2-head--split">
+      <div>
+        <p class="v2-tag" data-v2-fade>What’s on</p>
+        <h2 class="v2-title" id="v2-whatson-title" data-v2-split>Happening in Chandigarh <span class="v2-title__muted">this season.</span></h2>
       </div>
-    </header>
-    <div class="story-grid" data-reveal-group>
-      {{render:articles-latest}}
+      <a class="v2-btn v2-btn--ghost" href="{{root}}events-in-chandigarh/#whats-on" data-v2-fade>All events{{render:v2-arrow}}</a>
     </div>
+    <ol class="v2-events v2-events--grid" data-events-list>
+      {{render:events-teaser}}
+    </ol>
+    <p class="v2-events__empty" data-events-empty hidden>Nothing dated right now — <a href="{{root}}events-in-chandigarh/">see the annual calendar</a>.</p>
   </div>
 </section>
 
-<section class="closing" aria-labelledby="closing-title">
-  <div class="closing__media" aria-hidden="true"><img src="./assets/images/sukhna.svg" alt="" width="1200" height="800" loading="lazy"></div>
-  <div class="closing__card" data-reveal>
-    <span class="wordmark wordmark--brand" aria-hidden="true" style="--logo-h: 3rem"><span class="brand-logo brand-logo--compact"><span class="brand-mark"><i class="brand-mark__tile"></i></span><span class="brand-text"><i class="brand-name"></i></span></span></span>
-    <h2 class="closing__title" id="closing-title">Your city to create</h2>
-    <a class="pill pill--solid pill--wide" href="./contact/">Let’s collaborate</a>
-    <a class="pill pill--outline pill--wide" data-magnetic="0.25" href="./contact/?type=creator">Join as a creator</a>
-    <p class="closing__note">Prefer to talk? Call <a class="link-underline" href="tel:+919888881405">+91 98888 81405</a></p>
+<!-- ─── CTA ──────────────────────────────────────── -->
+<section class="v2-cta" aria-labelledby="v2-cta-title">
+  <div class="v2-cta__frame">
+    <img src="{{root}}assets/images/sukhna.svg" alt="" width="900" height="1100" loading="lazy" data-v2-parallax>
+    <div class="v2-cta__shade" aria-hidden="true"></div>
+    <div class="v2-cta__content">
+      <h2 class="v2-title v2-title--xl v2-title--light" id="v2-cta-title" data-v2-split>Your next campaign is one creator away.</h2>
+      <p class="v2-sub v2-sub--light" data-v2-fade>Tell us what you want to promote and we’ll match you with Chandigarh creators whose voice genuinely fits.</p>
+      <div class="v2-actions v2-actions--center" data-v2-fade>
+        <a class="v2-btn v2-btn--light" href="{{root}}contact/?type=business">Start a campaign</a>
+        <a class="v2-btn v2-btn--glass" href="{{root}}contact/?type=creator">Join as a creator</a>
+      </div>
+    </div>
   </div>
 </section>

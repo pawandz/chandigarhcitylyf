@@ -7,6 +7,8 @@ import { initNavigation } from './navigation.js';
 import { initCreators } from './creators.js';
 import { initFilters } from './filters.js';
 import { initForms } from './forms.js';
+import { initChrome } from './v2-chrome.js';
+import { initEventStatus } from './events-status.js';
 
 function initCopyLinks() {
   document.querySelectorAll('[data-copy-link]').forEach((btn) => {
@@ -31,6 +33,8 @@ const run = (name, fn) => {
   }
 };
 
+run('chrome', initChrome);
+run('events', initEventStatus);
 run('navigation', initNavigation);
 run('creators', initCreators);
 run('filters', initFilters);

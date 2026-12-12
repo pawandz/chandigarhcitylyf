@@ -29,10 +29,21 @@ export const siteConfig = {
   contact: {
     emails: ['pawan1985chd@gmail.com', 'vikas1999chd@gmail.com'],
     phones: ['9888881405', '9988328149'],
+    // Office address. `lines` is what the site shows; the other fields feed
+    // schema.org PostalAddress. Set to null to hide it everywhere.
+    address: {
+      lines: ['Cabin No. 225, 2nd Floor, SCO 333-334', 'Sector 35-B (above Yes Bank)', 'Chandigarh 160022'],
+      streetAddress: 'Cabin No. 225, 2nd Floor, SCO 333-334, Sector 35-B (above Yes Bank)',
+      addressLocality: 'Chandigarh',
+      addressRegion: 'Chandigarh',
+      postalCode: '160022',
+      addressCountry: 'IN',
+    },
   },
   social: {
     instagram: 'https://www.instagram.com/chandigarhcitylyf/',
     youtube: 'https://www.youtube.com/@chandigarhcitylyf',
+    x: 'https://x.com/chdcitylyf',
   },
 
   // All forms post to FormSubmit (formsubmit.co), which emails each

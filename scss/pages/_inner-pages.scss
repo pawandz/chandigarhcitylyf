@@ -292,6 +292,7 @@ html:not(.js) .contact-panel + .contact-panel { margin-top: space('2xl'); paddin
   a { white-space: nowrap; }
 }
 .site-footer .contact-list a { color: color('paper'); }
+.contact-address { font-style: normal; line-height: 1.55; }
 
 // ─── Info page ─────────────────────────────────────
 .contact-tiles {
@@ -301,6 +302,7 @@ html:not(.js) .contact-panel + .contact-panel { margin-top: space('2xl'); paddin
   gap: var(--grid-gap);
   @include up('sm') { grid-template-columns: repeat(2, 1fr); }
   &__note { margin-top: space('l'); color: color('muted'); }
+  &__item--wide { @include up('sm') { grid-column: 1 / -1; } }
 }
 .contact-tile {
   display: grid;

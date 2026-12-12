@@ -2,8 +2,8 @@
   "name": "chandigarhcitylyf",
   "version": "0.1.0",
   "scripts": {
-    "build:css": "sass scss/main.scss css/main.css --style=compressed --no-source-map",
-    "watch:css": "sass scss/main.scss css/main.css --watch",
+    "build:css": "sass scss/main.scss:css/main.css scss/v2.scss:css/v2.css --style=compressed --no-source-map",
+    "watch:css": "sass scss/main.scss:css/main.css scss/v2.scss:css/v2.css --watch",
     "build:html": "node scripts/build.mjs",
     "vendor": "node scripts/vendor.mjs",
     "build": "npm run build:css && npm run build:html",

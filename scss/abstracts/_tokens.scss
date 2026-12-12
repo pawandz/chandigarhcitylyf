@@ -2,30 +2,30 @@
 // Single source of truth. Exposed as CSS custom properties in base/_root.
 
 $colors: (
-  'ivory': #f6f5f1,
-  'paper': #fbfaf6,
-  'ink': #121212,
-  'ink-soft': #262624,
-  'lime': #d4ff3a,
-  'lime-deep': #b6e014,
-  'stone': #8c877d,
-  'muted': #5c5850,
-  'beige': #e4ddcf,
-  'sand': #d3c8b4,
-  'concrete': #bdb8ad,
-  'line': rgba(18, 18, 18, 0.14),
+  'ivory': #ece9e3,
+  'paper': #f7f5f1,
+  'ink': #1c1a17,
+  'ink-soft': #3a342c,
+  'lime': #e9dcc6,
+  'lime-deep': #6b5a43,
+  'stone': #8b8478,
+  'muted': #6f685d,
+  'beige': #e9dcc6,
+  'sand': #d9cdb8,
+  'concrete': #c9c1b4,
+  'line': rgba(28, 26, 23, 0.12),
   'line-light': rgba(251, 250, 246, 0.18),
   'error': #b42318,
   'success': #1f6f3a,
-  'sky': #dfe8f8,
-  'sky-mid': #b9cdf1,
-  'sky-deep': #7fa2ea,
-  'indigo': #3b34e6,
+  'sky': #ece9e3,
+  'sky-mid': #e9dcc6,
+  'sky-deep': #a9a194,
+  'indigo': #6b5a43,
   'white': #ffffff,
 );
 
-$font-display: 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-$font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+$font-display: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+$font-body: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 
 // Fluid type scale: (min-rem, max-rem) between 360px and 1440px viewports.
 $type-scale: (
@@ -67,9 +67,9 @@ $containers: (
 );
 
 $radius: (
-  's': 6px,
-  'm': 14px,
-  'l': 24px,
+  's': 12px,
+  'm': 24px,
+  'l': 32px,
   'pill': 999px,
 );
 

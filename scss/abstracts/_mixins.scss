@@ -30,12 +30,12 @@
 
 // Display type: light, sentence-case, tightly tracked (the $stretch argument is kept for
 // call-site compatibility and ignored).
-@mixin display($stretch: null, $weight: 300) {
+@mixin display($stretch: null, $weight: 500) {
   font-family: var(--font-display);
   font-weight: $weight;
   text-transform: none;
-  letter-spacing: -0.045em;
-  line-height: 0.95;
+  letter-spacing: -0.055em;
+  line-height: 1;
 }
 
 @mixin visually-hidden {

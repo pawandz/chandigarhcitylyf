@@ -23,6 +23,7 @@ import { renderCreatorCard, renderArticleCard, escapeHtml, formatDate, arrowIcon
 import { PEOPLE_REVIEWED } from '../js/data/people.js';
 import { people, peopleRenderers, personContext, peopleListJsonLd } from './people-pages.mjs';
 import { writePeopleArt } from './people-art.mjs';
+import { v2Renderers } from './v2-renderers.mjs';
 
 writePeopleArt(people);
 
@@ -47,6 +48,7 @@ function socialLinks(cls = 'footer__social') {
   const items = [
     ['Instagram', siteConfig.social.instagram],
     ['YouTube', siteConfig.social.youtube],
+    ['X', siteConfig.social.x],
   ];
   return `<ul class="${cls}">${items
     .map(([label, href]) =>
@@ -57,7 +59,9 @@ function socialLinks(cls = 'footer__social') {
     .join('')}</ul>`;
 }
 
-const { emails = [], phones = [] } = siteConfig.contact ?? {};
+const { emails = [], phones = [], address = null } = siteConfig.contact ?? {};
+const mapsHref = address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address.lines.join(', '))}` : '';
+const addressHtml = (sep) => (address ? address.lines.map(escapeHtml).join(sep) : '');
 const telHref = (n) => `tel:+91${n.replace(/\D/g, '').slice(-10)}`;
 const phoneLabel = (n) => {
   const d = n.replace(/\D/g, '').slice(-10);
@@ -115,14 +119,21 @@ const renderers = (root) => ({
   'contact-emails': () => contactList(emails, (e) => `mailto:${escapeHtml(e)}`, (e) => e, 'Email coming soon.'),
   'contact-emails-inline': () => emails.map((e) => `<a href="mailto:${escapeHtml(e)}">${escapeHtml(e)}</a>`).join(' or '),
   'contact-phones': () => contactList(phones, telHref, phoneLabel, 'Phone coming soon.'),
+  'contact-address': () =>
+    address
+      ? `<address class="contact-address"><a href="${escapeHtml(mapsHref)}" target="_blank" rel="noopener noreferrer">${addressHtml('<br>')}</a></address>`
+      : '<p class="is-muted">Address coming soon.</p>',
   'contact-cards': () =>
     [
-      ...phones.map((p) => ['Call', phoneLabel(p), telHref(p)]),
-      ...emails.map((e) => ['Email', e, `mailto:${escapeHtml(e)}`]),
+      ...phones.map((p) => ['Call', escapeHtml(phoneLabel(p)), telHref(p)]),
+      ...emails.map((e) => ['Email', escapeHtml(e), `mailto:${escapeHtml(e)}`]),
+      ...(address
+        ? [['Visit', addressHtml('<br>'), escapeHtml(mapsHref), ' contact-tiles__item--wide', ' target="_blank" rel="noopener noreferrer"']]
+        : []),
     ]
       .map(
-        ([kind, label, href]) =>
-          `<li><a class="contact-tile" href="${href}"><span class="contact-tile__kind">${kind}</span><span class="contact-tile__value">${escapeHtml(label)}</span>${arrowIcon}</a></li>`,
+        ([kind, label, href, mod = '', attrs = '']) =>
+          `<li class="contact-tiles__item${mod}"><a class="contact-tile" href="${href}"${attrs}><span class="contact-tile__kind">${kind}</span><span class="contact-tile__value">${label}</span>${arrowIcon}</a></li>`,
       )
       .join(''),
   'price-starter': () => priceLabel('starter'),
@@ -133,6 +144,7 @@ const renderers = (root) => ({
       ? `<p class="preview-flag" role="note">Preview build · Demo content is labelled and will be replaced before launch.</p>`
       : '',
   year: () => String(new Date().getFullYear()),
+  ...v2Renderers(root),
   ...peopleRenderers(root),
 });
 
@@ -169,6 +181,18 @@ const orgJsonLd = {
   ...(Object.values(siteConfig.social).some(Boolean) ? { sameAs: Object.values(siteConfig.social).filter(Boolean) } : {}),
   ...(emails[0] ? { email: emails[0] } : {}),
   ...(phones[0] ? { telephone: phoneLabel(phones[0]) } : {}),
+  ...(address
+    ? {
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: address.streetAddress,
+          addressLocality: address.addressLocality,
+          addressRegion: address.addressRegion,
+          postalCode: address.postalCode,
+          addressCountry: address.addressCountry,
+        },
+      }
+    : {}),
   ...(emails.length || phones.length
     ? {
         contactPoint: {
@@ -191,7 +215,10 @@ function baseCtx(meta) {
     root,
     canonical: canonicalFor(meta.route),
     ogType: meta.ogType ?? 'website',
-    robots: meta.route === '404' ? 'noindex' : 'index, follow',
+    robots: meta.robots ?? (meta.route === '404' ? 'noindex' : 'index, follow'),
+    stylesheets: (meta.layout === 'v2' ? ['v2'] : ['main', 'v2']).map((n) => `<link rel="stylesheet" href="${root}css/${n}.css">`).join('\n'),
+    fontsHref: 'https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap',
+    headerMod: meta.layout === 'v2' ? '' : ' v2-header--solid',
     jsonld: meta.jsonld ?? '',
     siteName: siteConfig.name,
     ogImage: `${siteConfig.siteUrl}/assets/brand/og-image.png`,
@@ -222,7 +249,11 @@ for (const file of readdirSync(join(SRC, 'pages'))) {
       ],
     });
   }
-  const html = fill(`${partials.head}${partials.header}<main id="main" tabindex="-1">${body}</main>${partials.footer}${partials.scripts}`, ctx);
+  const v2 = meta.layout === 'v2';
+  const html = fill(
+    `${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${body}</main>${partials['v2-footer']}${v2 ? partials['v2-scripts'] : partials.scripts}`,
+    ctx,
+  );
   write(outFileFor(meta.route), html);
   if (meta.route !== '404' && meta.sitemap !== false) sitemap.push({ loc: canonicalFor(meta.route), priority: meta.route === '/' ? '1.0' : '0.8' });
 }
@@ -298,7 +329,7 @@ for (const a of articles) {
     shareLinkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${share}`,
     canonicalUrl: canonicalFor(route),
   });
-  const html = fill(`${partials.head}${partials.header}<main id="main" tabindex="-1">${articleTpl}</main>${partials.footer}${partials.scripts}`, ctx);
+  const html = fill(`${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${articleTpl}</main>${partials['v2-footer']}${partials.scripts}`, ctx);
   write(outFileFor(route), html);
   sitemap.push({ loc: canonicalFor(route), lastmod: a.updated, priority: '0.6' });
 }
@@ -316,7 +347,7 @@ for (const p of people) {
     bodyClass: 'page-person',
   });
   Object.assign(ctx, personContext(p, ctx.root, { canonical: canonicalFor(route), siteUrl: siteConfig.siteUrl, arrowIcon }));
-  const html = fill(`${partials.head}${partials.header}<main id="main" tabindex="-1">${personTpl}</main>${partials.footer}${partials.scripts}`, ctx);
+  const html = fill(`${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${personTpl}</main>${partials['v2-footer']}${partials.scripts}`, ctx);
   write(outFileFor(route), html);
   sitemap.push({ loc: canonicalFor(route), lastmod: PEOPLE_REVIEWED, priority: '0.7' });
 }

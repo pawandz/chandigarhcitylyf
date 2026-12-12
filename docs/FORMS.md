@@ -1,12 +1,30 @@
 # Forms
 
-There are four forms: the campaign inquiry (`/for-businesses/#inquiry`), plus business, creator and partner forms on `/contact/`.
+There are five forms: the campaign inquiry (`/for-businesses/#inquiry`), the advertising inquiry (`/advertise-with-us/`), plus business, creator and partner forms on `/contact/`.
 
 All of them have:
 - Accessible labels, inline errors and focus moving to the first invalid field.
-- A hidden honeypot field for basic spam protection.
 - A required privacy-consent checkbox.
 - A live-region status message.
+
+## Spam and abuse protection (`js/forms.js`)
+
+| Guard | What happens |
+| --- | --- |
+| Hidden honeypot (`_gotcha`) | If it's filled in, the visitor sees a neutral "Thank you." and nothing is sent. |
+| Time trap | A form submitted less than 3 s after the page loaded is treated as a bot (same silent handling). |
+| FormSubmit `_honey` | Sent empty, so FormSubmit's own honeypot is active on its side too. |
+| Link limit | Free-text fields allow at most 2 links. HTML or `[url]` markup is refused. |
+| Phrase blocklist | Common spam phrases (`BLOCKLIST` in `js/forms.js`) are refused with a message. |
+| One request at a time | The button is disabled while sending, so double-clicks and repeated Enter presses send once. |
+| Cooldown and daily cap | Per browser: one submission per form per minute, at most 5 per form per day. |
+| Duplicate check | An identical message isn't sent again within 24 hours. |
+| 20 s timeout | A hung request ends with an error and the phone/email fallback. |
+| Past dates | Start/launch date fields can't be set before today. |
+
+These stop bots that drive the page, but a static site can't stop someone posting to FormSubmit's URL directly. The step that matters most for that is replacing the email address in the endpoint with FormSubmit's random string (see activation step 4).
+
+Tested in headless Chrome on 2026-12-12 with FormSubmit mocked: all five forms (empty submit, bot-speed submit, single send on double click, payload, reset, cooldown) plus each guard above.
 
 ## Delivery: FormSubmit → two inboxes
 
