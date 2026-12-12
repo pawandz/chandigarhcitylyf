@@ -24,8 +24,10 @@ import { PEOPLE_REVIEWED } from '../js/data/people.js';
 import { people, peopleRenderers, personContext, peopleListJsonLd } from './people-pages.mjs';
 import { writePeopleArt } from './people-art.mjs';
 import { v2Renderers } from './v2-renderers.mjs';
+import { writeCreatorArt } from './creator-art.mjs';
 
 writePeopleArt(people);
+writeCreatorArt(creators);
 
 const SRC = 'src';
 const read = (p) => readFileSync(p, 'utf8');

@@ -1,259 +1,406 @@
 /**
  * Creator data — single source of truth for the homepage and directory.
  *
- * ⚠ DEMONSTRATION CONTENT. Every profile below is a clearly labelled
- * placeholder (`demo: true`). None of them are real people or accounts:
- * `username`, `profileUrl`, `followerCount` and `engagementRate` are null
- * on purpose. Replace them with verified, consented creators before launch.
+ * EDITORIAL LISTINGS. These are real, public Tricity creators, listed from
+ * public sources (`sources`) as a directory of who to follow. They are NOT
+ * members of the Chandigarhcitylyf network and have not endorsed it:
+ * `listing: true` hides "Collaborate" buttons and shows a not-affiliated label.
+ * Each creator was included only when two separate sources agreed on the
+ * handle and the Chandigarh connection (checked 12 Dec 2026).
+ *
+ * Follower counts and engagement stay null: third-party trackers disagree,
+ * and numbers are shown only from a verified, authorised source.
+ * When a creator joins the network, set listing: false, verificationStatus
+ * 'editorial-verified', and fill in what they've confirmed.
  *
  * Schema (unknown values stay null — never guess):
  *   id, name, username, platform, profileUrl, profileImage, niche, location,
- *   followerCount, engagementRate, verificationStatus ('demo' | 'unverified' |
- *   'editorial-verified' | 'api-verified'), source, lastUpdated (ISO date),
- *   featured, featuredOrder, collaborationAvailable, bio, niches, platforms,
- *   contentTypes, languages, services, collaborationPreferences, portfolio, demo
+ *   followerCount, engagementRate, verificationStatus ('editorial-listing' |
+ *   'unverified' | 'editorial-verified' | 'api-verified'), source, sources
+ *   [[label, url]], lastUpdated, featured, featuredOrder, collaborationAvailable,
+ *   bio, niches, platforms, contentTypes, languages, services,
+ *   collaborationPreferences, portfolio, listing, demo
  */
+export const CREATORS_REVIEWED = '2026-12-12';
+
 export const creators = [
   {
-    id: 'demo-food-01',
-    name: 'Demo Profile — Food & Cafés',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-01.svg',
-    niche: 'Food & Cafés',
-    location: 'Chandigarh',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
+    portfolio: [],
+    listing: true,
+    demo: false,
+    id: 'jimmy-makkar',
+    name: 'Jimmy Makkar',
+    username: 'foodtalesofficial',
+    platform: 'Instagram',
+    profileUrl: 'https://www.instagram.com/foodtalesofficial/',
+    niche: 'Food & Cafés',
+    location: 'Chandigarh',
     featured: true,
     featuredOrder: 1,
-    collaborationAvailable: true,
-    bio: 'Sample biography. A food creator profile would describe their café reviews, recipe formats and the Tricity neighbourhoods they cover.',
-    niches: ['Food & Cafés', 'Reviews'],
-    platforms: ['Instagram', 'YouTube'],
-    contentTypes: ['Reels', 'Photo', 'Reviews'],
-    languages: ['English', 'Hindi', 'Punjabi'],
-    services: ['Café and restaurant features', 'Menu launches', 'Tasting reels'],
-    collaborationPreferences: 'Sample: independent cafés, bakeries and new menu launches.',
-    portfolio: [],
-    demo: true,
+    bio: 'One of Chandigarh’s longest-running food bloggers, posting about the city’s restaurants, cafés and food scene since 2008.',
+    niches: [
+      'Food & Cafés',
+      'Reviews'
+    ],
+    platforms: [
+      'Instagram'
+    ],
+    contentTypes: [
+      'Photo',
+      'Reels',
+      'Reviews'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/creators-in-chandigarh/'
+      ],
+      [
+        'Shoutlo',
+        'https://www.shoutlo.com/articles/best-food-bloggers-in-chandigarh'
+      ],
+      [
+        'CityWoofer interview',
+        'https://www.citywoofer.com/blog/?p=8965'
+      ]
+    ],
+    profileImage: 'assets/images/creators/jimmy-makkar.svg',
+    source: 'Chandigarh Life, Shoutlo, CityWoofer interview'
   },
   {
-    id: 'demo-lifestyle-02',
-    name: 'Demo Profile — Lifestyle',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-02.svg',
-    niche: 'Lifestyle',
-    location: 'Mohali',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
+    portfolio: [],
+    listing: true,
+    demo: false,
+    id: 'kashika-garg',
+    name: 'Kashika Garg',
+    username: 'swadishtdelights',
+    platform: 'Instagram',
+    profileUrl: 'https://www.instagram.com/swadishtdelights/',
+    niche: 'Food & Cafés',
+    location: 'Chandigarh',
     featured: true,
     featuredOrder: 2,
-    collaborationAvailable: true,
-    bio: 'Sample biography. A lifestyle creator profile would cover daily routines, home, wellness and weekend plans around the Tricity.',
-    niches: ['Lifestyle', 'Wellness'],
-    platforms: ['Instagram'],
-    contentTypes: ['Reels', 'Stories', 'Photo'],
-    languages: ['English', 'Hindi'],
-    services: ['Product integrations', 'Studio and gym features', 'Story takeovers'],
-    collaborationPreferences: 'Sample: wellness studios, home brands and local services.',
-    portfolio: [],
-    demo: true,
+    bio: 'Food and travel reviews from around the Tricity, plus recipe reels and fusion dishes.',
+    niches: [
+      'Food & Cafés',
+      'Travel & Local'
+    ],
+    platforms: [
+      'Instagram'
+    ],
+    contentTypes: [
+      'Reels',
+      'Reviews'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/creators-in-chandigarh/'
+      ],
+      [
+        'Shoutlo',
+        'https://www.shoutlo.com/articles/best-food-bloggers-in-chandigarh'
+      ]
+    ],
+    profileImage: 'assets/images/creators/kashika-garg.svg',
+    source: 'Chandigarh Life, Shoutlo'
   },
   {
-    id: 'demo-fashion-03',
-    name: 'Demo Profile — Fashion & Beauty',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-03.svg',
+    followerCount: null,
+    engagementRate: null,
+    verificationStatus: 'editorial-listing',
+    lastUpdated: null,
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
+    portfolio: [],
+    listing: true,
+    demo: false,
+    id: 'shanika-khurmi',
+    name: 'Shanika Khurmi',
+    username: 'shanika.khurmi',
+    platform: 'YouTube',
+    profileUrl: 'https://www.youtube.com/@shanika.khurmi',
     niche: 'Fashion & Beauty',
     location: 'Chandigarh',
-    followerCount: null,
-    engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
-    lastUpdated: null,
     featured: true,
     featuredOrder: 3,
-    collaborationAvailable: true,
-    bio: 'Sample biography. A fashion creator profile would show styling formats, lookbooks and the labels and boutiques they have worked with — with permission.',
-    niches: ['Fashion & Beauty', 'Styling'],
-    platforms: ['Instagram', 'YouTube'],
-    contentTypes: ['Reels', 'Photo', 'Long-form video'],
-    languages: ['English', 'Hindi'],
-    services: ['Lookbooks', 'Store launches', 'Try-on reels'],
-    collaborationPreferences: 'Sample: boutiques, salons and homegrown labels.',
-    portfolio: [],
-    demo: true,
+    bio: 'Chandigarh-based lifestyle creator covering beauty, skincare, fashion and travel on YouTube and Instagram.',
+    niches: [
+      'Fashion & Beauty',
+      'Lifestyle'
+    ],
+    platforms: [
+      'YouTube',
+      'Instagram'
+    ],
+    contentTypes: [
+      'Long-form video',
+      'Reels'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/youtubers-of-chandigarh/'
+      ],
+      [
+        'Favikon',
+        'https://www.favikon.com/blog/top-chandigarh-influencers'
+      ]
+    ],
+    profileImage: 'assets/images/creators/shanika-khurmi.svg',
+    source: 'Chandigarh Life, Favikon'
   },
   {
-    id: 'demo-explorer-04',
-    name: 'Demo Profile — Travel & Local Explorer',
-    username: null,
-    platform: 'YouTube',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-04.svg',
-    niche: 'Travel & Local',
-    location: 'Panchkula',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
+    portfolio: [],
+    listing: true,
+    demo: false,
+    id: 'harry-dutt',
+    name: 'Harry Dutt',
+    username: 'HarryDutt',
+    platform: 'YouTube',
+    profileUrl: 'https://www.youtube.com/@HarryDutt',
+    niche: 'Property & Real Estate',
+    location: 'Chandigarh',
     featured: true,
     featuredOrder: 4,
-    collaborationAvailable: false,
-    bio: 'Sample biography. A local explorer profile would document day trips, hidden corners of the sectors and weekend routes into the Shivalik foothills.',
-    niches: ['Travel & Local', 'City Guides'],
-    platforms: ['YouTube', 'Instagram'],
-    contentTypes: ['Long-form video', 'Reels'],
-    languages: ['Hindi', 'Punjabi'],
-    services: ['Destination features', 'Event coverage'],
-    collaborationPreferences: 'Sample: experiences, stays and outdoor brands.',
-    portfolio: [],
-    demo: true,
+    bio: 'Property tours, builder reviews and sample flats across Chandigarh, Mohali, Panchkula, New Chandigarh and Kharar.',
+    niches: [
+      'Property & Real Estate'
+    ],
+    platforms: [
+      'YouTube',
+      'Instagram'
+    ],
+    contentTypes: [
+      'Long-form video'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/youtubers-of-chandigarh/'
+      ],
+      [
+        'Ghar.tv ranking',
+        'https://www.ghar.tv/blog/indias-top-31-real-estate-youtube-channels-2025-edition/artid2095'
+      ]
+    ],
+    profileImage: 'assets/images/creators/harry-dutt.svg',
+    source: 'Chandigarh Life, Ghar.tv ranking'
   },
   {
-    id: 'demo-comedy-05',
-    name: 'Demo Profile — Entertainment & Comedy',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-05.svg',
-    niche: 'Entertainment & Comedy',
-    location: 'Chandigarh',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
+    portfolio: [],
+    listing: true,
+    demo: false,
+    id: 'oye-foodie-singh',
+    name: 'Amanpreet Singh (Oye Foodie Singh)',
+    username: 'oyefoodiesingh',
+    platform: 'Instagram',
+    profileUrl: 'https://www.instagram.com/oyefoodiesingh/',
+    niche: 'Food & Cafés',
+    location: 'Chandigarh',
     featured: true,
     featuredOrder: 5,
-    collaborationAvailable: true,
-    bio: 'Sample biography. An entertainment creator profile would describe sketch formats, recurring characters and live-event hosting.',
-    niches: ['Entertainment & Comedy'],
-    platforms: ['Instagram', 'YouTube'],
-    contentTypes: ['Reels', 'Long-form video'],
-    languages: ['Hindi', 'Punjabi', 'English'],
-    services: ['Sketch integrations', 'Event hosting', 'Launch teasers'],
-    collaborationPreferences: 'Sample: events, food brands and consumer launches.',
-    portfolio: [],
-    demo: true,
+    bio: 'Straight-talking street-food and restaurant reviews from around Chandigarh.',
+    niches: [
+      'Food & Cafés',
+      'Reviews'
+    ],
+    platforms: [
+      'Instagram',
+      'YouTube'
+    ],
+    contentTypes: [
+      'Reels',
+      'Reviews'
+    ],
+    sources: [
+      [
+        'Shoutlo',
+        'https://www.shoutlo.com/articles/best-food-bloggers-in-chandigarh'
+      ],
+      [
+        'The Reel Stars',
+        'https://www.thereelstars.com/health/food/top-5-chandigarh-influencers-to-follow-for-food-recommendations/'
+      ],
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/youtubers-of-chandigarh/'
+      ]
+    ],
+    profileImage: 'assets/images/creators/oye-foodie-singh.svg',
+    source: 'Shoutlo, The Reel Stars, Chandigarh Life'
   },
   {
-    id: 'demo-photo-06',
-    name: 'Demo Profile — Photography & Video',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-06.svg',
-    niche: 'Photography & Video',
-    location: 'Mohali',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
+    portfolio: [],
+    listing: true,
+    demo: false,
+    id: 'the-dance-mafia',
+    name: 'The Dance Mafia',
+    username: 'thedancemafia',
+    platform: 'YouTube',
+    profileUrl: 'https://www.youtube.com/@TheDanceMafia',
+    niche: 'Dance & Music',
+    location: 'Mohali',
     featured: true,
     featuredOrder: 6,
-    collaborationAvailable: true,
-    bio: 'Sample biography. A photography and videography profile would present commissioned shoots, reels production and editing services.',
-    niches: ['Photography & Video', 'Production'],
-    platforms: ['Instagram', 'Website'],
-    contentTypes: ['Photo', 'Reels', 'Long-form video'],
-    languages: ['English', 'Hindi'],
-    services: ['Product photography', 'Reels production', 'Event shoots'],
-    collaborationPreferences: 'Sample: brands needing production rather than audience reach.',
-    portfolio: [],
-    demo: true,
+    bio: 'A Tricity dance studio whose choreography videos reach a national audience on YouTube. Studios in Mohali and Chandigarh.',
+    niches: [
+      'Dance & Music'
+    ],
+    platforms: [
+      'YouTube',
+      'Instagram'
+    ],
+    contentTypes: [
+      'Long-form video',
+      'Reels'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/youtubers-of-chandigarh/'
+      ],
+      [
+        'Fitpass studio listing',
+        'https://fitpass.co.in/studio/the-dance-mafia-phase-7'
+      ]
+    ],
+    profileImage: 'assets/images/creators/the-dance-mafia.svg',
+    source: 'Chandigarh Life, Fitpass studio listing'
   },
   {
-    id: 'demo-culture-07',
-    name: 'Demo Profile — City & Culture',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-07.svg',
-    niche: 'City & Culture',
-    location: 'Chandigarh',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
-    featured: false,
-    collaborationAvailable: true,
-    bio: 'Sample biography. A culture creator profile would cover architecture walks, art shows, theatre and the people behind them.',
-    niches: ['City & Culture', 'Architecture'],
-    platforms: ['Instagram'],
-    contentTypes: ['Photo', 'Reels', 'Stories'],
-    languages: ['English', 'Hindi'],
-    services: ['Event coverage', 'Heritage walks', 'Gallery features'],
-    collaborationPreferences: 'Sample: galleries, cultural events and heritage experiences.',
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
     portfolio: [],
-    demo: true,
-  },
-  {
-    id: 'demo-food-08',
-    name: 'Demo Profile — Street Food',
-    username: null,
-    platform: 'YouTube',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-08.svg',
+    listing: true,
+    demo: false,
+    id: 'prabhleen-nagra',
+    name: 'Prabhleen Twinkle Nagra',
+    username: 'foodiebliss09',
+    platform: 'Instagram',
+    profileUrl: 'https://www.instagram.com/foodiebliss09/',
     niche: 'Food & Cafés',
-    location: 'Panchkula',
-    followerCount: null,
-    engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
-    lastUpdated: null,
+    location: 'Chandigarh',
     featured: false,
-    collaborationAvailable: true,
-    bio: 'Sample biography. A street-food creator profile would cover market stalls, dhabas and late-night food routes.',
-    niches: ['Food & Cafés'],
-    platforms: ['YouTube', 'Instagram'],
-    contentTypes: ['Long-form video', 'Reels', 'Reviews'],
-    languages: ['Hindi', 'Punjabi'],
-    services: ['Food walks', 'Restaurant features'],
-    collaborationPreferences: 'Sample: restaurants, food courts and food festivals.',
-    portfolio: [],
-    demo: true,
+    bio: 'Food reviews across Chandigarh, Mohali and beyond, posting since 2016.',
+    niches: [
+      'Food & Cafés',
+      'Reviews'
+    ],
+    platforms: [
+      'Instagram'
+    ],
+    contentTypes: [
+      'Photo',
+      'Reviews'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/creators-in-chandigarh/'
+      ],
+      [
+        'Shoutlo',
+        'https://www.shoutlo.com/articles/best-food-bloggers-in-chandigarh'
+      ]
+    ],
+    profileImage: 'assets/images/creators/prabhleen-nagra.svg',
+    source: 'Chandigarh Life, Shoutlo'
   },
   {
-    id: 'demo-fitness-09',
-    name: 'Demo Profile — Fitness',
-    username: null,
-    platform: 'Instagram',
-    profileUrl: null,
-    profileImage: 'assets/images/portrait-09.svg',
-    niche: 'Lifestyle',
-    location: 'Mohali',
     followerCount: null,
     engagementRate: null,
-    verificationStatus: 'demo',
-    source: 'Placeholder for layout testing',
+    verificationStatus: 'editorial-listing',
     lastUpdated: null,
-    featured: false,
-    collaborationAvailable: false,
-    bio: 'Sample biography. A fitness creator profile would include training formats, running routes around the lake and studio partnerships.',
-    niches: ['Lifestyle', 'Fitness'],
-    platforms: ['Instagram'],
-    contentTypes: ['Reels', 'Stories'],
-    languages: ['English', 'Punjabi'],
-    services: ['Studio features', 'Challenge campaigns'],
-    collaborationPreferences: 'Sample: gyms, sportswear and nutrition brands.',
+    collaborationAvailable: null,
+    languages: [],
+    services: [],
+    collaborationPreferences: null,
     portfolio: [],
-    demo: true,
-  },
+    listing: true,
+    demo: false,
+    id: 'swati-khosla',
+    name: 'Swati Khosla',
+    username: 'thegirlinphulkari',
+    platform: 'Instagram',
+    profileUrl: 'https://www.instagram.com/thegirlinphulkari/',
+    niche: 'Food & Cafés',
+    location: 'Chandigarh',
+    featured: false,
+    bio: 'Punjab’s food culture, scenic getaways and everyday lifestyle.',
+    niches: [
+      'Food & Cafés',
+      'City & Culture',
+      'Travel & Local'
+    ],
+    platforms: [
+      'Instagram'
+    ],
+    contentTypes: [
+      'Photo',
+      'Reels'
+    ],
+    sources: [
+      [
+        'Chandigarh Life',
+        'https://chdlife.com/creators-in-chandigarh/'
+      ],
+      [
+        'Shoutlo',
+        'https://www.shoutlo.com/articles/best-food-bloggers-in-chandigarh'
+      ]
+    ],
+    profileImage: 'assets/images/creators/swati-khosla.svg',
+    source: 'Chandigarh Life, Shoutlo'
+  }
 ];
 
 export const NICHES = [
@@ -264,6 +411,8 @@ export const NICHES = [
   'Entertainment & Comedy',
   'Photography & Video',
   'City & Culture',
+  'Property & Real Estate',
+  'Dance & Music',
 ];
 export const PLATFORMS = ['Instagram', 'YouTube', 'Website'];
 export const LOCATIONS = ['Chandigarh', 'Mohali', 'Panchkula'];

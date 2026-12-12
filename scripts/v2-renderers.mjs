@@ -1,7 +1,7 @@
 /**
  * Renderers for the v2 design (Nestra-style home preview at /home-v2/).
  * All content comes from the real data files: people are sourced profiles,
- * creators are the labelled demo placeholders.
+ * creators are editorial listings of public creators (not affiliated).
  */
 import { people, FIELDS } from '../js/data/people.js';
 import { creators } from '../js/data/creators.js';
@@ -48,12 +48,12 @@ function personCard(p, root) {
 }
 
 function creatorCard(c, i, root) {
-  const img = `${root}assets/images/portrait-0${(i % 9) + 1}.svg`;
+  const img = `${root}${c.profileImage}`;
   return `<article class="v2-card" data-v2-item data-kind="creators" hidden>
   <a class="v2-card__link" href="${root}creators/?profile=${encodeURIComponent(c.id)}">
-    <div class="v2-card__media"><img src="${img}" alt="Placeholder portrait for a demo creator profile" width="480" height="600" loading="lazy" decoding="async"><span class="v2-badge"><i></i>Demo · ${escapeHtml(c.niche)}</span></div>
-    <div class="v2-card__row"><h3 class="v2-card__title">${escapeHtml(c.niche)} creator</h3><span class="v2-card__value">${escapeHtml(c.platform)}</span></div>
-    <div class="v2-card__row v2-card__row--meta"><span>${escapeHtml(c.location)}</span><span>${c.collaborationAvailable ? 'Open to collaborations' : 'Not taking work'}</span></div>
+    <div class="v2-card__media"><img src="${img}" alt="Monogram card for ${escapeHtml(c.name)}" width="480" height="600" loading="lazy" decoding="async"><span class="v2-badge"><i></i>${escapeHtml(c.niche)}</span></div>
+    <div class="v2-card__row"><h3 class="v2-card__title">${escapeHtml(c.name)}</h3><span class="v2-card__value">${escapeHtml(c.platform)}</span></div>
+    <div class="v2-card__row v2-card__row--meta"><span>@${escapeHtml(c.username)}</span><span>${escapeHtml(c.location)}</span></div>
   </a>
 </article>`;
 }

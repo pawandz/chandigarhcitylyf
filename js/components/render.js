@@ -28,6 +28,7 @@ export const formatCount = (n) => {
 
 export const STATUS_LABELS = {
   demo: 'Demo profile',
+  'editorial-listing': 'Editorial listing',
   unverified: 'Unverified',
   'editorial-verified': 'Verified by editorial team',
   'api-verified': 'Metrics via official API',
@@ -43,6 +44,8 @@ export const renderMetric = (label, value, key) => `
         <dd>${value == null ? '<span class="is-muted" title="Not available from a verified source">—</span>' : escapeHtml(value)}</dd>
       </div>`;
 
+const imgAlt = (c) => (c.demo ? 'Placeholder portrait illustration' : c.listing ? `Monogram card for ${escapeHtml(c.name)}` : `Portrait of ${escapeHtml(c.name)}`);
+
 export function renderCreatorCard(c, root = '', { headingLevel = 3 } = {}) {
   const h = `h${headingLevel}`;
   const followers = formatCount(c.followerCount);
@@ -52,14 +55,13 @@ export function renderCreatorCard(c, root = '', { headingLevel = 3 } = {}) {
   const profileLink = c.profileUrl
     ? `<a class="link-underline" href="${escapeHtml(c.profileUrl)}" target="_blank" rel="noopener noreferrer">View ${escapeHtml(c.platform)}<span class="visually-hidden"> profile of ${escapeHtml(c.name)} (opens in a new tab)</span></a>`
     : '';
-  const updated = c.lastUpdated ? `Metrics updated ${formatDate(c.lastUpdated)}` : 'No verified metrics yet';
+  const updated = c.listing ? 'Listed from public sources' : c.lastUpdated ? `Metrics updated ${formatDate(c.lastUpdated)}` : 'No verified metrics yet';
 
   return `
 <article class="creator-card${c.demo ? ' is-demo' : ''}" data-creator-id="${escapeHtml(c.id)}" data-reveal-item>
   <div class="creator-card__media">
-    <img src="${root}${escapeHtml(c.profileImage)}" alt="${c.demo ? 'Placeholder portrait illustration' : `Portrait of ${escapeHtml(c.name)}`}" width="480" height="600" loading="lazy" decoding="async">
-    <span class="tag tag--${c.demo ? 'demo' : 'status'}">${escapeHtml(statusLabel)}</span>
-    ${c.collaborationAvailable ? '<span class="tag tag--open">Open to collabs</span>' : ''}
+    <img src="${root}${escapeHtml(c.profileImage)}" alt="${imgAlt(c)}" width="480" height="600" loading="lazy" decoding="async">
+    ${c.listing ? '<span class="tag tag--listing">Editorial listing · not affiliated</span>' : `<span class="tag tag--${c.demo ? 'demo' : 'status'}">${escapeHtml(statusLabel)}</span>${c.collaborationAvailable ? '<span class="tag tag--open">Open to collabs</span>' : ''}`}
   </div>
   <div class="creator-card__body">
     <p class="creator-card__niche">${escapeHtml(c.niche)}</p>
@@ -75,7 +77,7 @@ export function renderCreatorCard(c, root = '', { headingLevel = 3 } = {}) {
     <div class="creator-card__actions">
       <a class="link-underline" href="${root}creators/?profile=${encodeURIComponent(c.id)}" data-open-profile="${escapeHtml(c.id)}">View profile<span class="visually-hidden">: ${escapeHtml(c.name)}</span></a>
       ${profileLink}
-      <a class="btn btn--small btn--ink" href="${root}contact/?type=business&amp;creator=${encodeURIComponent(c.id)}">Collaborate${arrow}</a>
+      ${c.listing ? '' : `<a class="btn btn--small btn--ink" href="${root}contact/?type=business&amp;creator=${encodeURIComponent(c.id)}">Collaborate${arrow}</a>`}
     </div>
   </div>
 </article>`;
@@ -87,10 +89,11 @@ export function renderCreatorProfile(c, root = '') {
   return `
 <div class="profile">
   <div class="profile__media">
-    <img src="${root}${escapeHtml(c.profileImage)}" alt="${c.demo ? 'Placeholder portrait illustration' : `Portrait of ${escapeHtml(c.name)}`}" width="480" height="600">
+    <img src="${root}${escapeHtml(c.profileImage)}" alt="${imgAlt(c)}" width="480" height="600">
   </div>
   <div class="profile__body">
     ${c.demo ? '<p class="notice notice--demo">Demonstration profile — not a real creator. Shown for layout and testing only.</p>' : ''}
+    ${c.listing ? `<p class="notice notice--demo"><strong>Editorial listing.</strong> ${escapeHtml(c.name)} is listed here from public sources as a Tricity creator worth following. They are not part of the Chandigarhcitylyf network and haven’t endorsed this site.</p>` : ''}
     <p class="eyebrow">${escapeHtml(c.niche)} · ${escapeHtml(c.location)}</p>
     <h2 class="profile__name" id="profile-title">${escapeHtml(c.name)}</h2>
     <p class="profile__handle">${c.username ? `@${escapeHtml(c.username)} on ${escapeHtml(c.platform)}` : 'Social handle not yet verified'}</p>
@@ -103,7 +106,7 @@ export function renderCreatorProfile(c, root = '') {
       <section><h3>Services</h3>${list(c.services)}</section>
       <section><h3>Audience</h3>
         <p>${followers ? `${escapeHtml(followers)} followers` : '<span class="is-muted">Follower count not verified</span>'}</p>
-        <p class="is-muted small">Source: ${escapeHtml(c.source ?? '—')}${c.lastUpdated ? ` · Updated ${formatDate(c.lastUpdated)}` : ''}</p>
+        <p class="is-muted small">Source: ${c.sources?.length ? c.sources.map(([l, u]) => `<a class="link-underline" href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l)}</a>`).join(', ') : escapeHtml(c.source ?? '—')}${c.lastUpdated ? ` · Updated ${formatDate(c.lastUpdated)}` : ''}</p>
       </section>
     </div>
     <section class="profile__prefs"><h3>Collaboration preferences</h3><p>${escapeHtml(c.collaborationPreferences ?? 'Not provided yet.')}</p></section>
@@ -113,7 +116,7 @@ export function renderCreatorProfile(c, root = '') {
         : '<p class="is-muted">Portfolio items will appear once shared and approved by the creator.</p>'
     }</section>
     <div class="profile__actions">
-      <a class="btn btn--lime" href="${root}contact/?type=business&amp;creator=${encodeURIComponent(c.id)}">Collaborate${arrow}</a>
+      ${c.listing ? `<a class="btn btn--lime" href="${root}contact/?type=creator">Are you ${escapeHtml(c.name.replace(/\s*\(.*\)/, ''))}? Join the network${arrow}</a>` : `<a class="btn btn--lime" href="${root}contact/?type=business&amp;creator=${encodeURIComponent(c.id)}">Collaborate${arrow}</a>`}
       ${c.profileUrl ? `<a class="btn btn--ghost" href="${escapeHtml(c.profileUrl)}" target="_blank" rel="noopener noreferrer">View ${escapeHtml(c.platform)}</a>` : ''}
     </div>
   </div>

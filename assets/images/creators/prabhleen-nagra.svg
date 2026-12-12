@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Monogram for Prabhleen Twinkle Nagra">
+  <rect width="480" height="600" fill="#6b5a43"/>
+  <circle cx="400" cy="90" r="150" fill="#e9dcc6" opacity=".08"/>
+  <circle cx="60" cy="560" r="190" fill="#e9dcc6" opacity=".06"/>
+  <text x="34" y="370" font-family="Geist, ui-sans-serif, system-ui, sans-serif" font-size="230" font-weight="500" letter-spacing="-14" fill="#e9dcc6">PT</text>
+  <text x="40" y="500" font-family="Geist, ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="500" letter-spacing="-1" fill="#fff">Prabhleen Twinkle Nagra</text>
+  <text x="40" y="540" font-family="Geist Mono, ui-monospace, monospace" font-size="17" fill="#e9dcc6" opacity=".85">@foodiebliss09 · Instagram</text>
+</svg>
