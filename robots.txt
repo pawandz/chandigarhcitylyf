@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pawandz.github.io/cityfluence/sitemap.xml
+Sitemap: https://pawandz.github.io/chandigarhcitylyf/sitemap.xml

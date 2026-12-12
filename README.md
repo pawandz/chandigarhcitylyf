@@ -29,7 +29,7 @@ It's built with semantic HTML, SCSS, vanilla ES modules, GSAP + ScrollTrigger an
 ## Project structure
 
 ```
-cityfluence/
+chandigarhcitylyf/
 ├── index.html, */index.html, 404.html   ← GENERATED. Don't edit; edit src/ and rebuild
 ├── src/
 │   ├── partials/        head, header, footer, scripts, form-footer
@@ -121,15 +121,15 @@ Other scripts:
 
 ## Deployment (GitHub Pages)
 
-1. Create a repository (e.g. `cityfluence`) and push:
+1. Create a repository (e.g. `chandigarhcitylyf`) and push:
    ```bash
    git init && git add . && git commit -m "Initial Chandigarhcitylyf site"
    git branch -M main
-   git remote add origin https://github.com/<you>/cityfluence.git
+   git remote add origin https://github.com/<you>/chandigarhcitylyf.git
    git push -u origin main
    ```
 2. In **Settings → Pages**, set **Source: Deploy from a branch**, **Branch: `main` / root**.
-3. **Project URL** (`https://<you>.github.io/cityfluence/`): all pages use relative links, so they work. Only `404.html` needs an absolute base. Set `basePath: '/cityfluence/'` in `js/config.js`, then rebuild.
+3. **Project URL** (`https://<you>.github.io/chandigarhcitylyf/`): all pages use relative links, so they work. Only `404.html` needs an absolute base. Set `basePath: '/chandigarhcitylyf/'` in `js/config.js`, then rebuild.
 4. **Custom domain**: once you own the domain, keep `basePath: '/'`, set `siteUrl` (used for canonical URLs, Open Graph and the sitemap) and add a `CNAME` file containing the domain (e.g. `chandigarhcitylyf.in`). Configure DNS: four `A` records to GitHub's Pages IPs (or a `CNAME` for `www` → `<you>.github.io`). Then tick **Enforce HTTPS**.
 5. Rebuild and commit whenever config or content changes.
 

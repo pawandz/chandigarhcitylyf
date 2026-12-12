@@ -13,12 +13,12 @@ export const siteConfig = {
 
   // Final canonical origin (no trailing slash). Used for canonical URLs,
   // Open Graph and sitemap.xml. Update once the domain is registered.
-  siteUrl: 'https://pawandz.github.io/cityfluence',
+  siteUrl: 'https://pawandz.github.io/chandigarhcitylyf',
 
   // Path the site is served from. '/' for a custom domain,
   // '/<repo-name>/' for a GitHub Pages project URL. Only 404.html needs it,
   // every other page uses relative links.
-  basePath: '/cityfluence/',
+  basePath: '/chandigarhcitylyf/',
 
   // While true, a discreet "Preview build" notice is shown site-wide.
   previewBuild: true,
