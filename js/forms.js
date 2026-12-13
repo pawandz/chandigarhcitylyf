@@ -218,7 +218,13 @@ async function submit(form) {
     fieldsOf(form).forEach((el) => showError(el, ''));
     setStatus(form, 'success', '<strong>Thank you — your message has been sent.</strong> We read every inquiry and will reply if there’s a fit.');
   } catch (err) {
-    const why = err?.name === 'AbortError' ? 'The connection timed out.' : 'Please check your connection and try again.';
+    // fetch() rejects with a TypeError only when the request never reached
+    // the server; anything else means the form service answered and refused.
+    const why = err?.name === 'AbortError'
+      ? 'The connection timed out. Please try again.'
+      : err instanceof TypeError
+        ? 'Please check your internet connection and try again.'
+        : 'Our form service couldn’t accept it right now. Please try again later.';
     setStatus(form, 'error', `<strong>Sorry, your message couldn’t be sent.</strong> ${why}${contactLine()}`);
   } finally {
     clearTimeout(timer);
