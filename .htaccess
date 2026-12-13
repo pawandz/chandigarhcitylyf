@@ -6,8 +6,8 @@ DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 # Text formats for agents and tools.
-AddType "text/markdown; charset=utf-8" .md
-AddType "text/plain; charset=utf-8" .txt
+AddType text/markdown .md
+AddCharset utf-8 .md .txt .html .css .js .xml
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -18,7 +18,7 @@ AddType "text/plain; charset=utf-8" .txt
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteCond %{REQUEST_URI} ^(.*/)(index\.html)?$
   RewriteCond %{DOCUMENT_ROOT}%1index.md -f
-  RewriteRule ^ %1index.md [L,E=CCL_MD:1]
+  RewriteRule ^ %1index.md [L]
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -27,13 +27,13 @@ AddType "text/plain; charset=utf-8" .txt
     Header merge Vary Accept
   </FilesMatch>
 
-  # RFC 8288 Link headers on every page: the Markdown copy and llms.txt.
+  # RFC 8288 Link headers: each page points at its Markdown copy and llms.txt.
+  # Single quotes keep the inner double quotes literal on LiteSpeed and Apache.
   <FilesMatch "^index\.html$">
-    Header append Link "<index.md>; rel=\"alternate\"; type=\"text/markdown\""
-    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header set Link '<index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain"'
   </FilesMatch>
   <FilesMatch "^index\.md$">
-    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain"'
     Header set X-Robots-Tag "noindex"
   </FilesMatch>
   <FilesMatch "^llms\.txt$">
