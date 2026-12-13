@@ -36,6 +36,13 @@ AddCharset utf-8 .md .txt .html .css .js .xml
     Header set Link '</llms.txt>; rel="describedby"; type="text/plain"'
     Header set X-Robots-Tag "noindex"
   </FilesMatch>
+  # LiteSpeed ignores AddCharset, so state the charset outright.
+  <FilesMatch "\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+  </FilesMatch>
+  <FilesMatch "\.txt$">
+    Header set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
   <FilesMatch "^llms\.txt$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
