@@ -36,6 +36,7 @@ Social
 - [Instagram](https://www.instagram.com/chandigarhcitylyf/)
 - [YouTube](https://www.youtube.com/@chandigarhcitylyf)
 - [X](https://x.com/chdcitylyf)
+- [Facebook](https://www.facebook.com/profile.php?id=100068695766069)
 
 Area
 

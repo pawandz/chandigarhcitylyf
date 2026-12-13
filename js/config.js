@@ -56,6 +56,7 @@ export const siteConfig = {
     instagram: 'https://www.instagram.com/chandigarhcitylyf/',
     youtube: 'https://www.youtube.com/@chandigarhcitylyf',
     x: 'https://x.com/chdcitylyf',
+    facebook: 'https://www.facebook.com/profile.php?id=100068695766069',
   },
 
   // All forms post to FormSubmit (formsubmit.co), which emails each

@@ -92,6 +92,7 @@ export function v2Renderers(root) {
         ['Instagram', siteConfig.social.instagram],
         ['YouTube', siteConfig.social.youtube],
         ['X', siteConfig.social.x],
+        ['Facebook', siteConfig.social.facebook],
       ]
         .filter(([, h]) => h)
         .map(([l, h]) => `<li><a href="${escapeHtml(h)}" target="_blank" rel="noopener noreferrer">${l}</a></li>`)

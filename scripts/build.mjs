@@ -54,6 +54,7 @@ function socialLinks(cls = 'footer__social') {
     ['Instagram', siteConfig.social.instagram],
     ['YouTube', siteConfig.social.youtube],
     ['X', siteConfig.social.x],
+    ['Facebook', siteConfig.social.facebook],
   ];
   return `<ul class="${cls}">${items
     .map(([label, href]) =>
