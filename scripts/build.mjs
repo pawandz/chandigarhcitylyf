@@ -146,6 +146,18 @@ const renderers = (root) => ({
       ? `<p class="preview-flag" role="note">Preview build · Demo content is labelled and will be replaced before launch.</p>`
       : '',
   year: () => String(new Date().getFullYear()),
+  // GA4 tag, only when a valid Measurement ID is configured.
+  analytics: () => {
+    const id = siteConfig.gaMeasurementId;
+    if (!id) return '';
+    if (!/^G-[A-Z0-9]{4,12}$/.test(id)) throw new Error(`gaMeasurementId "${id}" doesn't look like a GA4 ID (G-XXXXXXXXXX)`);
+    return `<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${id}');</script>`;
+  },
+  'privacy-analytics': () =>
+    siteConfig.gaMeasurementId
+      ? 'We use Google Analytics to understand how visitors use the site, such as which pages are viewed and roughly where visitors come from. Google Analytics sets cookies and processes this data on Google’s servers under <a class="link-underline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a>. It does not tell us who you are. You can block it with your browser’s privacy settings or the <a class="link-underline" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics opt-out add-on</a>. Fonts are loaded from Google Fonts.'
+      : 'The site itself does not set tracking cookies or use analytics. Fonts are loaded from Google Fonts.',
   ...v2Renderers(root),
   ...peopleRenderers(root),
 });

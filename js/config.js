@@ -20,6 +20,11 @@ export const siteConfig = {
   // every other page uses relative links.
   basePath: '/chandigarhcitylyf/',
 
+  // Google Analytics 4 Measurement ID, e.g. 'G-ABC123XYZ9' (GA → Admin →
+  // Data streams → your web stream). null = no analytics code on the site.
+  // When set, the tag loads on every page and the Privacy Policy says so.
+  gaMeasurementId: null,
+
   // While true, a discreet "Preview build" notice is shown site-wide.
   previewBuild: true,
 

@@ -37,7 +37,7 @@ export function peopleRenderers(root) {
         .join(''),
     'people-chips': () =>
       [['', 'All'], ...usedFields().map((k) => [k, FIELDS[k].label])]
-        .map(([k, label], i) => `<button type="button" class="chip-filter" data-filter-field="${k}" aria-pressed="${i === 0}">${escapeHtml(label)}</button>`)
+        .map(([k, label], i) => `<button type="button" class="chip-filter v2-chip" data-filter-field="${k}" aria-pressed="${i === 0}">${escapeHtml(label)}</button>`)
         .join(''),
     'people-hero-stats': () =>
       [
