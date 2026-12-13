@@ -23,7 +23,12 @@ export const siteConfig = {
   // Google Analytics 4 Measurement ID, e.g. 'G-ABC123XYZ9' (GA → Admin →
   // Data streams → your web stream). null = no analytics code on the site.
   // When set, the tag loads on every page and the Privacy Policy says so.
-  gaMeasurementId: null,
+  gaMeasurementId: 'G-MWHT5N2ZJS',
+
+  // Google Tag Manager container ID, e.g. 'GTM-XXXXXXX' (tagmanager.google.com).
+  // When set, the GTM snippet loads on every page. Add a GA4 tag inside
+  // GTM only if gaMeasurementId is null, or visits count twice.
+  gtmContainerId: 'GTM-M78DKCVN',
 
   // While true, a discreet "Preview build" notice is shown site-wide.
   previewBuild: true,

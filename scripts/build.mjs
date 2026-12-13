@@ -146,16 +146,29 @@ const renderers = (root) => ({
       ? `<p class="preview-flag" role="note">Preview build · Demo content is labelled and will be replaced before launch.</p>`
       : '',
   year: () => String(new Date().getFullYear()),
-  // GA4 tag, only when a valid Measurement ID is configured.
+  // Google Tag Manager and/or GA4 tags, only when valid IDs are configured.
   analytics: () => {
+    const out = [];
+    const gtm = siteConfig.gtmContainerId;
+    if (gtm) {
+      if (!/^GTM-[A-Z0-9]{4,10}$/.test(gtm)) throw new Error(`gtmContainerId "${gtm}" doesn't look like a GTM ID (GTM-XXXXXXX)`);
+      out.push(`<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtm}');</script>`);
+    }
     const id = siteConfig.gaMeasurementId;
-    if (!id) return '';
-    if (!/^G-[A-Z0-9]{4,12}$/.test(id)) throw new Error(`gaMeasurementId "${id}" doesn't look like a GA4 ID (G-XXXXXXXXXX)`);
-    return `<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${id}');</script>`;
+    if (id) {
+      if (!/^G-[A-Z0-9]{4,12}$/.test(id)) throw new Error(`gaMeasurementId "${id}" doesn't look like a GA4 ID (G-XXXXXXXXXX)`);
+      out.push(`<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${id}');</script>`);
+    }
+    return out.join('\n');
   },
+  // GTM's no-JavaScript fallback, placed right after <body>.
+  'analytics-body': () =>
+    siteConfig.gtmContainerId
+      ? `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${siteConfig.gtmContainerId}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`
+      : '',
   'privacy-analytics': () =>
-    siteConfig.gaMeasurementId
+    siteConfig.gaMeasurementId || siteConfig.gtmContainerId
       ? 'We use Google Analytics to understand how visitors use the site, such as which pages are viewed and roughly where visitors come from. Google Analytics sets cookies and processes this data on Google’s servers under <a class="link-underline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a>. It does not tell us who you are. You can block it with your browser’s privacy settings or the <a class="link-underline" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics opt-out add-on</a>. Fonts are loaded from Google Fonts.'
       : 'The site itself does not set tracking cookies or use analytics. Fonts are loaded from Google Fonts.',
   ...v2Renderers(root),
