@@ -23,7 +23,10 @@ import { renderCreatorCard, renderArticleCard, escapeHtml, formatDate, arrowIcon
 import { PEOPLE_REVIEWED } from '../js/data/people.js';
 import { people, peopleRenderers, personContext, peopleListJsonLd } from './people-pages.mjs';
 import { writePeopleArt } from './people-art.mjs';
-import { v2Renderers } from './v2-renderers.mjs';
+import { v2Renderers, todayIso, PORTRAITS } from './v2-renderers.mjs';
+import { pageMarkdown } from './markdown.mjs';
+import { upcomingEvents } from '../js/data/events.js';
+import { FIELDS } from '../js/data/people.js';
 import { writeCreatorArt } from './creator-art.mjs';
 
 writePeopleArt(people);
@@ -197,6 +200,26 @@ function write(file, html) {
   console.log(`  ✓ ${file}`);
 }
 
+const mdPages = [];
+/** Write a page and its Markdown twin (index.md beside index.html). */
+function writePage(route, html, { title, description, updated, section }) {
+  write(outFileFor(route), html);
+  if (route === '404') return;
+  const url = canonicalFor(route);
+  const plainTitle = title.replace(/\s*\|\s*Chandigarhcitylyf$/, '');
+  write(join(route.replace(/^\//, ''), 'index.md'), pageMarkdown({ title: plainTitle, description, url, html, updated }));
+  mdPages.push({ route, url, title: plainTitle, description, section });
+}
+
+const SERVICES = [
+  ['Influencer marketing', 'Matching businesses with Tricity creators whose audience and style fit the brand, then managing the collaboration end to end.'],
+  ['Reels & video production', 'Short-form video produced with local creators and videographers, ready for the business’s own channels.'],
+  ['Food & lifestyle promotions', 'Tasting sessions, menu launches and lifestyle features for cafés, restaurants, studios and stores.'],
+  ['Local business features', 'A Chandigarhcitylyf story about a business, clearly labelled when sponsored.'],
+  ['Launch & event coverage', 'Creator invitations, on-the-day content and recap reels for openings and events.'],
+  ['Monthly creator campaigns', 'An ongoing calendar of creator content for businesses that want a steady local presence.'],
+];
+
 const orgJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -205,6 +228,15 @@ const orgJsonLd = {
   logo: `${siteConfig.siteUrl}/assets/brand/logo-light.png`,
   slogan: siteConfig.tagline,
   areaServed: ['Chandigarh', 'Mohali', 'Panchkula'].map((name) => ({ '@type': 'City', name })),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Creator marketing services',
+    url: `${siteConfig.siteUrl}/for-businesses/`,
+    itemListElement: SERVICES.map(([name, description]) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name, description, areaServed: 'Chandigarh Tricity', provider: { '@type': 'Organization', name: siteConfig.name } },
+    })),
+  },
   ...(Object.values(siteConfig.social).some(Boolean) ? { sameAs: Object.values(siteConfig.social).filter(Boolean) } : {}),
   ...(emails[0] ? { email: emails[0] } : {}),
   ...(phones[0] ? { telephone: phoneLabel(phones[0]) } : {}),
@@ -250,8 +282,58 @@ function baseCtx(meta) {
     siteName: siteConfig.name,
     ogImage: `${siteConfig.siteUrl}/assets/brand/og-image.png`,
     extraHead: meta.extraHead ?? '',
+    mdAlternate: meta.route === '404' ? '' : `<link rel="alternate" type="text/markdown" href="${canonicalFor(meta.route)}index.md">`,
     arrow: arrowIcon,
   };
+}
+
+function homeJsonLd(meta) {
+  const site = siteConfig.siteUrl;
+  const portraits = PORTRAITS.map((s) => people.find((p) => p.slug === s)).filter(Boolean);
+  const events = upcomingEvents(todayIso()).slice(0, 4);
+  return [
+    orgJsonLd,
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: siteConfig.name,
+      url: site,
+      potentialAction: { '@type': 'SearchAction', target: `${site}/creators/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: meta.title,
+      description: meta.description,
+      url: `${site}/`,
+      isPartOf: { '@type': 'WebSite', url: site },
+      about: { '@type': 'City', name: 'Chandigarh', sameAs: 'https://www.wikidata.org/wiki/Q43433' },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'Made in Chandigarh',
+      itemListElement: portraits.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: { '@type': 'Person', name: p.name, jobTitle: p.role, description: p.summary, url: `${site}/people/${p.slug}/`, ...(p.wiki ? { sameAs: p.wiki } : {}) },
+      })),
+    },
+    ...events.map((e) => ({
+      '@context': 'https://schema.org',
+      '@type': 'Event',
+      name: e.title,
+      description: e.text,
+      startDate: e.start,
+      endDate: e.end,
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      ...(e.tentative ? {} : { eventStatus: 'https://schema.org/EventScheduled' }),
+      location: { '@type': 'Place', name: e.venue, address: { '@type': 'PostalAddress', streetAddress: e.area, addressLocality: 'Chandigarh', addressCountry: 'IN' } },
+      url: `${site}/events-in-chandigarh/`,
+    })),
+  ]
+    .map(jsonLdTag)
+    .join('');
 }
 
 console.log('Building pages…');
@@ -264,7 +346,7 @@ for (const file of readdirSync(join(SRC, 'pages'))) {
   const meta = JSON.parse(match[1]);
   const body = raw.slice(match[0].length);
   const ctx = baseCtx(meta);
-  if (meta.route === '/') ctx.jsonld = jsonLdTag(orgJsonLd) + jsonLdTag({ '@context': 'https://schema.org', '@type': 'WebSite', name: siteConfig.name, url: siteConfig.siteUrl });
+  if (meta.route === '/') ctx.jsonld = homeJsonLd(meta);
   if (meta.route === '/people/') ctx.jsonld += peopleListJsonLd(siteConfig.siteUrl);
   if (meta.breadcrumb) {
     ctx.jsonld += jsonLdTag({
@@ -281,7 +363,7 @@ for (const file of readdirSync(join(SRC, 'pages'))) {
     `${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${body}</main>${partials['v2-footer']}${v2 ? partials['v2-scripts'] : partials.scripts}`,
     ctx,
   );
-  write(outFileFor(meta.route), html);
+  writePage(meta.route, html, { title: meta.title, description: meta.description, section: 'Pages' });
   if (meta.route !== '404' && meta.sitemap !== false) sitemap.push({ loc: canonicalFor(meta.route), priority: meta.route === '/' ? '1.0' : '0.8' });
 }
 
@@ -357,7 +439,7 @@ for (const a of articles) {
     canonicalUrl: canonicalFor(route),
   });
   const html = fill(`${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${articleTpl}</main>${partials['v2-footer']}${partials.scripts}`, ctx);
-  write(outFileFor(route), html);
+  writePage(route, html, { title: ctx.title, description: a.excerpt, updated: a.updated, section: 'Stories' });
   sitemap.push({ loc: canonicalFor(route), lastmod: a.updated, priority: '0.6' });
 }
 
@@ -375,7 +457,7 @@ for (const p of people) {
   });
   Object.assign(ctx, personContext(p, ctx.root, { canonical: canonicalFor(route), siteUrl: siteConfig.siteUrl, arrowIcon }));
   const html = fill(`${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${personTpl}</main>${partials['v2-footer']}${partials.scripts}`, ctx);
-  write(outFileFor(route), html);
+  writePage(route, html, { title: `${p.name} — ${p.role}`, description: p.summary, updated: PEOPLE_REVIEWED, section: `People: ${FIELDS[p.field]?.label ?? 'Other'}` });
   sitemap.push({ loc: canonicalFor(route), lastmod: PEOPLE_REVIEWED, priority: '0.7' });
 }
 
@@ -387,5 +469,54 @@ ${sitemap.map((u) => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.last
 </urlset>
 `,
 );
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${siteConfig.siteUrl}/sitemap.xml\n`);
+write(
+  'robots.txt',
+  `# Content Signals (https://contentsignals.org): how this site's content may be used.
+# search: building a search index and linking to results — yes.
+# ai-input: using content to answer a question in real time (RAG, grounding) — yes.
+# ai-train: training or fine-tuning AI models — no.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: ${siteConfig.siteUrl}/sitemap.xml
+`,
+);
+
+const PAGE_ORDER = ['/', '/creators/', '/people/', '/events-in-chandigarh/', '/city-life/', '/stories/', '/for-businesses/', '/advertise-with-us/', '/contact/', '/about/', '/info/', '/privacy/', '/terms/'];
+const mdLink = (p) => `- [${p.title}](${p.url}index.md)${p.description ? `: ${p.description}` : ''}`;
+const sections = new Map();
+for (const p of mdPages) {
+  if (p.section === 'Pages') continue;
+  const key = p.section.startsWith('People') ? 'Famous people from Chandigarh' : p.section;
+  if (!sections.has(key)) sections.set(key, []);
+  sections.get(key).push(p);
+}
+const mainPages = mdPages.filter((p) => p.section === 'Pages').sort((a, b) => (PAGE_ORDER.indexOf(a.route) + 1 || 99) - (PAGE_ORDER.indexOf(b.route) + 1 || 99));
+const contactBits = [
+  emails.length ? `email ${emails.join(' or ')}` : '',
+  phones.length ? `phone ${phones.map(phoneLabel).join(' or ')}` : '',
+  address ? `office ${address.lines.join(', ')}` : '',
+].filter(Boolean);
+write(
+  'llms.txt',
+  `# ${siteConfig.name}
+
+> ${siteConfig.name} is a city guide and creator-marketing platform for Chandigarh, India, and the Tricity (Mohali, Panchkula). It lists local content creators, profiles famous people from Chandigarh with sourced facts, tracks events in the city, publishes local stories, and connects businesses with creators for campaigns.
+
+Every page is also available as Markdown: add \`index.md\` to any page URL (for example ${siteConfig.siteUrl}/people/index.md), or request a page with the header \`Accept: text/markdown\`.
+
+Facts about people and events are taken from cited sources (Wikipedia, Wikidata, news reports); each page links its sources. ${contactBits.length ? `Contact: ${contactBits.join('; ')}.` : ''} Businesses and creators can get in touch through the forms at ${siteConfig.siteUrl}/contact/.
+
+## Main pages
+
+${mainPages.map(mdLink).join('\n')}
+
+${[...sections].map(([name, list]) => `## ${name}\n\n${list.map(mdLink).join('\n')}`).join('\n\n')}
+
+## Optional
+
+- [Sitemap](${siteConfig.siteUrl}/sitemap.xml): every page URL
+`,
+);
 console.log('Done.');

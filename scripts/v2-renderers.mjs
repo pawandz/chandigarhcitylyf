@@ -10,7 +10,7 @@ import { siteConfig } from '../js/config.js';
 import { upcomingEvents, EVENTS_REVIEWED } from '../js/data/events.js';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const todayIso = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10); // IST
+export const todayIso = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10); // IST
 
 function eventCard(e, { compact = false } = {}) {
   const [, m, d] = e.start.split('-');
@@ -32,7 +32,7 @@ const bySlug = (slugs) => slugs.map((s) => people.find((p) => p.slug === s)).fil
 
 // A spread of fields for the browse grid and portrait row.
 const BROWSE = ['kapil-dev', 'ayushmann-khurrana', 'harnaaz-sandhu', 'neerja-bhanot', 'sabeer-bhatia', 'yuvraj-singh', 'gul-panag', 'jeev-milkha-singh', 'b-praak'];
-const PORTRAITS = ['mona-singh', 'sachin-bansal', 'kapil-dev', 'harnaaz-sandhu', 'jeev-milkha-singh'];
+export const PORTRAITS = ['mona-singh', 'sachin-bansal', 'kapil-dev', 'harnaaz-sandhu', 'jeev-milkha-singh'];
 
 const years = (p) => (p.died ? `${p.born.slice(0, 4)}–${p.died.slice(0, 4)}` : `Born ${p.bornLabel ?? p.born.slice(0, 4)}`);
 

@@ -1,4 +1,9 @@
+# Content Signals (https://contentsignals.org): how this site's content may be used.
+# search: building a search index and linking to results — yes.
+# ai-input: using content to answer a question in real time (RAG, grounding) — yes.
+# ai-train: training or fine-tuning AI models — no.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://pawandz.github.io/chandigarhcitylyf/sitemap.xml
+Sitemap: https://chandigarhcitylyf.com/sitemap.xml

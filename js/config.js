@@ -12,13 +12,15 @@ export const siteConfig = {
   supportingTagline: 'Local Stories. Real Creators. Bigger Impact.',
 
   // Final canonical origin (no trailing slash). Used for canonical URLs,
-  // Open Graph and sitemap.xml. Update once the domain is registered.
-  siteUrl: 'https://pawandz.github.io/chandigarhcitylyf',
+  // Open Graph, sitemap.xml, llms.txt and the Markdown copies. The live site
+  // is chandigarhcitylyf.com on Hostinger (auto-deployed from GitHub); the
+  // github.io copy points its canonical URLs here too.
+  siteUrl: 'https://chandigarhcitylyf.com',
 
   // Path the site is served from. '/' for a custom domain,
   // '/<repo-name>/' for a GitHub Pages project URL. Only 404.html needs it,
   // every other page uses relative links.
-  basePath: '/chandigarhcitylyf/',
+  basePath: '/',
 
   // Google Analytics 4 Measurement ID, e.g. 'G-ABC123XYZ9' (GA → Admin →
   // Data streams → your web stream). null = no analytics code on the site.

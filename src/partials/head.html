@@ -23,6 +23,7 @@
 <meta name="twitter:description" content="{{description}}">
 <meta name="twitter:image" content="{{ogImage}}">
 {{extraHead}}
+{{mdAlternate}}
 <link rel="icon" href="{{root}}assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,6 +31,7 @@
 {{stylesheets}}
 <script>document.documentElement.classList.add('js');window.__cfReveal=setTimeout(function(){document.documentElement.classList.add('motion-fallback')},2500);</script>
 {{render:analytics}}
+<script type="module" src="{{root}}js/webmcp.js"></script>
 {{jsonld}}
 </head>
 <body class="{{bodyClass}}">
