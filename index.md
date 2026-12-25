@@ -4,15 +4,16 @@ description: "Your guide to Chandigarh city life: places to visit, events, famou
 url: https://chandigarhcitylyf.com/
 ---
 
-# Chandigarhcitylyf — Chandigarh city life, famous personalities, influencers and events
+Chandigarh · Mohali · Panchkula
 
-Chandigarh · Mohali · Panchkula Creators · City life · Stories
+# Chandigarhcitylyf: The city guide to Chandigarh’s people, places and creators.
 
-64 famous names profiled so far
+Places to visit, events, famous personalities and the Tricity’s influencers, plus a simple way for local businesses to work with them.
 
-The people, places and creators that make Chandigarh — and the local businesses who want to reach them.
+[Explore city life](https://chandigarhcitylyf.com/city-life/) [For businesses](https://chandigarhcitylyf.com/for-businesses/)
 
-[64 Famous names from Chandigarh, each one sourced](https://chandigarhcitylyf.com/people/) [Tricity Chandigarh, Mohali and Panchkula, covered by locals](https://chandigarhcitylyf.com/city-life/)
+- [64 famous names, each sourced](https://chandigarhcitylyf.com/people/)
+- [Events what’s on in the city](https://chandigarhcitylyf.com/events-in-chandigarh/)
 
 Every corner of the Tricity
 

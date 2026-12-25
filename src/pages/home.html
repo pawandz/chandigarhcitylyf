@@ -9,31 +9,17 @@
     </div>
     <div class="v2-hero__shade" aria-hidden="true"></div>
 
-    <h1 class="visually-hidden" id="v2-hero-title">Chandigarhcitylyf — Chandigarh city life, famous personalities, influencers and events</h1>
-    <p class="v2-hero__word" aria-hidden="true" data-v2-word>citylyf</p>
-
-    <div class="v2-hero__meta v2-hero__meta--left v2-mono" data-v2-fade>
-      <span>Chandigarh · Mohali · Panchkula</span>
-      <span>Creators · City life · Stories</span>
-    </div>
-    <div class="v2-hero__meta v2-hero__meta--right v2-mono" data-v2-fade>
-      <span>{{render:v2-people-count}} famous names</span>
-      <span>profiled so far</span>
+    <div class="v2-hero__content">
+      <p class="v2-hero__eyebrow" data-v2-fade><span aria-hidden="true"></span>Chandigarh · Mohali · Panchkula</p>
+      <h1 class="v2-hero__title" id="v2-hero-title" data-v2-hero-title><span class="visually-hidden">Chandigarhcitylyf: </span>The city guide to Chandigarh’s <span class="v2-hero__muted">people, places and creators.</span></h1>
+      <p class="v2-hero__lede" data-v2-fade>Places to visit, events, famous personalities and the Tricity’s influencers, plus a simple way for local businesses to work with them.</p>
+      <div class="v2-hero__actions" data-v2-fade>
+        <a class="v2-btn v2-btn--light" href="{{root}}city-life/">Explore city life{{render:v2-arrow}}</a>
+        <a class="v2-btn v2-btn--glass" href="{{root}}for-businesses/">For businesses</a>
+      </div>
     </div>
 
-    <p class="v2-hero__lede" data-v2-fade>The people, places and creators that make Chandigarh — and the local businesses who want to reach them.</p>
-
-    <div class="v2-hero__stats">
-      <a class="v2-glass v2-stat" href="{{root}}people/" data-v2-fade>
-        <span class="v2-stat__value"><span data-v2-count="{{render:v2-people-count}}">{{render:v2-people-count}}</span></span>
-        <span class="v2-stat__label">Famous names from Chandigarh, each one sourced</span>
-      </a>
-      <a class="v2-glass v2-stat" href="{{root}}city-life/" data-v2-fade>
-        <span class="v2-stat__value">Tricity</span>
-        <span class="v2-stat__label">Chandigarh, Mohali and Panchkula, covered by locals</span>
-      </a>
-    </div>
-
+    <div class="v2-hero__bottom">
     <form class="v2-glass v2-search" action="{{root}}creators/" method="get" role="search" aria-label="Search the site" data-v2-search data-v2-fade>
       <div class="v2-search__tabs" role="tablist" aria-label="What to search">
         <button type="button" role="tab" aria-selected="true" data-v2-search-tab="creators">Creators</button>
@@ -55,6 +41,12 @@
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search
       </button>
     </form>
+
+    <ul class="v2-hero__facts" data-v2-fade>
+      <li><a href="{{root}}people/"><strong data-v2-count="{{render:v2-people-count}}">{{render:v2-people-count}}</strong><span>famous names, each sourced</span></a></li>
+      <li><a href="{{root}}events-in-chandigarh/"><strong>Events</strong><span>what’s on in the city</span></a></li>
+    </ul>
+    </div>
   </div>
 </section>
 
