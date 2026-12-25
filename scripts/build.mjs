@@ -28,6 +28,7 @@ import { pageMarkdown } from './markdown.mjs';
 import { upcomingEvents } from '../js/data/events.js';
 import { FIELDS } from '../js/data/people.js';
 import { writeCreatorArt } from './creator-art.mjs';
+import { mcpData, serverCard } from './mcp.mjs';
 
 writePeopleArt(people);
 writeCreatorArt(creators);
@@ -518,6 +519,10 @@ ${[...sections].map(([name, list]) => `## ${name}\n\n${list.map(mdLink).join('\n
 ## Optional
 
 - [Sitemap](${siteConfig.siteUrl}/sitemap.xml): every page URL
+- [MCP server card](${siteConfig.siteUrl}/.well-known/mcp/server-card.json): read-only MCP tools (Streamable HTTP) at ${siteConfig.siteUrl}/mcp
 `,
 );
+
+write('mcp-data.json', `${JSON.stringify(await mcpData())}\n`);
+write('.well-known/mcp/server-card.json', `${JSON.stringify(serverCard, null, 2)}\n`);
 console.log('Done.');

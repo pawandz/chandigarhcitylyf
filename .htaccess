@@ -16,6 +16,9 @@ AddCharset utf-8 .md .txt .html .css .js .xml
   RewriteCond %{HTTP_HOST} ^www\.chandigarhcitylyf\.com$ [NC]
   RewriteRule ^ https://chandigarhcitylyf.com%{REQUEST_URI} [R=301,L]
 
+  # MCP endpoint for AI agents (read-only; see mcp.php).
+  RewriteRule ^mcp/?$ mcp.php [L]
+
   # Serve the Markdown copy of a page when a client asks for Markdown
   # (Accept: text/markdown; browsers never send it). Pages are folders with
   # index.html; the Markdown sits beside it as index.md.
@@ -47,7 +50,7 @@ AddCharset utf-8 .md .txt .html .css .js .xml
   <FilesMatch "\.txt$">
     Header set Content-Type "text/plain; charset=utf-8"
   </FilesMatch>
-  <FilesMatch "^llms\.txt$">
+  <FilesMatch "^(llms\.txt|server-card\.json)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
 </IfModule>

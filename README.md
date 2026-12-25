@@ -119,6 +119,10 @@ Other scripts:
 - **No-JS / failed-JS safe**: content is visible by default. Only the hero parts are briefly hidden, and an inline `<head>` script reveals them after 2.5s if the motion system never runs.
 - Skip link, landmarks, one `<h1>` per page, labelled forms with inline errors (`aria-invalid` + `aria-describedby`), live regions for results/status, a focus-trapped menu with `inert` background, and keyboard-operable tabs (arrow keys, Home/End).
 
+## MCP server
+
+`mcp.php` is a read-only MCP endpoint at `/mcp` (needs PHP, so it works on Hostinger but not GitHub Pages). `npm run build` generates its data (`mcp-data.json`) and the discovery card (`.well-known/mcp/server-card.json`) from `js/data/`. Tool names and schemas live in `js/webmcp.js`; if you change what a tool returns, update `scripts/mcp.mjs` and `mcp.php` too.
+
 ## Deployment (GitHub Pages)
 
 1. Create a repository (e.g. `chandigarhcitylyf`) and push:

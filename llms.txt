@@ -100,3 +100,4 @@ Facts about people and events are taken from cited sources (Wikipedia, Wikidata,
 ## Optional
 
 - [Sitemap](https://chandigarhcitylyf.com/sitemap.xml): every page URL
+- [MCP server card](https://chandigarhcitylyf.com/.well-known/mcp/server-card.json): read-only MCP tools (Streamable HTTP) at https://chandigarhcitylyf.com/mcp

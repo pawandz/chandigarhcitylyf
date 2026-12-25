@@ -1,0 +1,134 @@
+{
+  "name": "chandigarhcitylyf",
+  "title": "Chandigarhcitylyf",
+  "version": "1.0.0",
+  "description": "Read-only lookups over Chandigarhcitylyf: famous people from Chandigarh, Tricity content creators, upcoming events, stories and contact details.",
+  "websiteUrl": "https://chandigarhcitylyf.com/",
+  "serverInfo": {
+    "name": "chandigarhcitylyf",
+    "title": "Chandigarhcitylyf",
+    "version": "1.0.0"
+  },
+  "endpoint": "https://chandigarhcitylyf.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://chandigarhcitylyf.com/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chandigarhcitylyf.com/mcp"
+    }
+  ],
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "tools": [
+    {
+      "name": "search_famous_people",
+      "description": "Search famous people from Chandigarh, India (sportspeople, actors, founders, musicians and more). Matches name, role and summary. Returns each person’s field, role, birth date, short summary and profile URL. Facts are sourced from Wikipedia/Wikidata.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Words to match, e.g. \"cricket captain\" or \"Ayushmann\". Leave empty to list everyone."
+          },
+          "field": {
+            "type": "string",
+            "description": "Optional field label or key, e.g. \"Cricket\", \"Film & Television\", \"Music\"."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "search_creators",
+      "description": "Search content creators from the Chandigarh Tricity (Chandigarh, Mohali, Panchkula) listed on Chandigarhcitylyf. Filter by words, niche (e.g. \"Food & Cafés\") or location. Returns name, handle, platform, niches, location, a short bio and the public profile link.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Name, @handle or topic words."
+          },
+          "niche": {
+            "type": "string",
+            "description": "Optional niche, e.g. \"Food & Cafés\", \"Fashion\", \"Travel\"."
+          },
+          "location": {
+            "type": "string",
+            "enum": [
+              "Chandigarh",
+              "Mohali",
+              "Panchkula"
+            ]
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "list_upcoming_events",
+      "description": "List current and upcoming events in Chandigarh (concerts, festivals, shows, sports), soonest first, with dates, venue, category and the news source for each. Past events are never included.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Optional category words, e.g. \"Concert\"."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "list_stories",
+      "description": "List Chandigarhcitylyf’s published stories and city guides, newest first, optionally filtered by words or category.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "description": "e.g. \"City Guides\"."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "get_contact_details",
+      "description": "Get Chandigarhcitylyf’s official contact details (email, phone, office address, social links) and the pages where businesses, creators and partners can send an inquiry. This tool does not send anything.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}
