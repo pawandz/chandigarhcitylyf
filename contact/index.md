@@ -17,8 +17,7 @@ Get in touch
 
 - [Call +91 98888 81405](tel:+919888881405)
 - [Call +91 99883 28149](tel:+919988328149)
-- [Email pawan1985chd@gmail.com](mailto:pawan1985chd@gmail.com)
-- [Email vikas1999chd@gmail.com](mailto:vikas1999chd@gmail.com)
+- [Email info@chandigarhcitylyf.com](mailto:info@chandigarhcitylyf.com)
 - [Visit Cabin No. 225, 2nd Floor, SCO 333-334 Sector 35-B (above Yes Bank) Chandigarh 160022](https://www.google.com/maps/search/?api=1&query=Cabin%20No.%20225%2C%202nd%20Floor%2C%20SCO%20333-334%2C%20Sector%2035-B%20(above%20Yes%20Bank)%2C%20Chandigarh%20160022)
 
 Prefer writing it down? Use the [contact forms](https://chandigarhcitylyf.com/contact/#forms) for campaigns, creator registration or partnerships.

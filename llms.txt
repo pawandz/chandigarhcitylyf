@@ -4,7 +4,7 @@
 
 Every page is also available as Markdown: add `index.md` to any page URL (for example https://chandigarhcitylyf.com/people/index.md), or request a page with the header `Accept: text/markdown`.
 
-Facts about people and events are taken from cited sources (Wikipedia, Wikidata, news reports); each page links its sources. Contact: email pawan1985chd@gmail.com or vikas1999chd@gmail.com; phone +91 98888 81405 or +91 99883 28149; office Cabin No. 225, 2nd Floor, SCO 333-334, Sector 35-B (above Yes Bank), Chandigarh 160022. Businesses and creators can get in touch through the forms at https://chandigarhcitylyf.com/contact/.
+Facts about people and events are taken from cited sources (Wikipedia, Wikidata, news reports); each page links its sources. Contact: email info@chandigarhcitylyf.com; phone +91 98888 81405 or +91 99883 28149; office Cabin No. 225, 2nd Floor, SCO 333-334, Sector 35-B (above Yes Bank), Chandigarh 160022. Businesses and creators can get in touch through the forms at https://chandigarhcitylyf.com/contact/.
 
 ## Main pages
 

@@ -39,7 +39,7 @@ export const siteConfig = {
   // structured data and form fallback messages. Phones are 10-digit Indian
   // mobile numbers; the +91 prefix is added automatically for tel: links.
   contact: {
-    emails: ['pawan1985chd@gmail.com', 'vikas1999chd@gmail.com'],
+    emails: ['info@chandigarhcitylyf.com'],
     phones: ['9888881405', '9988328149'],
     // Office address. `lines` is what the site shows; the other fields feed
     // schema.org PostalAddress. Set to null to hide it everywhere.

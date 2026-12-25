@@ -146,7 +146,7 @@ Everything below is **outstanding**. The site degrades honestly until each one i
 
 **Configuration (`js/config.js`)**
 - [ ] `siteUrl` / `basePath` for the final host. Add `CNAME` for a custom domain.
-- [x] `contact.emails` / `contact.phones`: set (2 emails, 2 phones). Shown in the footer, `/contact/`, `/info/`, structured data, privacy page and form fallback messages.
+- [x] `contact.emails` / `contact.phones`: set (info@chandigarhcitylyf.com, 2 phones). Shown in the footer, `/contact/`, `/info/`, structured data, privacy page and form fallback messages.
 - [ ] `social.instagram`, `social.youtube`: official handles once created.
 - [x] Forms send via FormSubmit to pawan1985chd@gmail.com, CC vikas1999chd@gmail.com.
 - [ ] **Activate FormSubmit**: click the "Activate Form" email sent to pawan1985chd@gmail.com, then swap the address in the endpoint for FormSubmit's random string (see `docs/FORMS.md`).

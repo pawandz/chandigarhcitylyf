@@ -19,11 +19,6 @@ What’s on
 
 Dated events in and around Chandigarh, with a source for each. Plans change, so check with the organiser before you go. Last checked 12 December 2026.
 
-1. Coming up Flowers & gardens
-### 39th Chrysanthemum Show
-11–13 Dec 2026 · Terraced Garden, Sector 33-B
-The Municipal Corporation’s annual winter flower show, with more than 270 varieties of chrysanthemums on display across the terraces. Free to walk in.
-Source: [The Tribune (opens in a new tab)](https://www.tribuneindia.com/news/chandigarh/a-year-of-hard-work-blooms-at-chrysanthemum-show-in-chandigarh)
 1. Coming up Celebration
 ### New Year’s Eve in the city
 31 Dec 2026 · Sector 17 Plaza & Sector 22, City centre
