@@ -18,6 +18,8 @@ Skeet shooter and world-record holder
 - Born 29 November 1995
 - Birthplace Chandigarh, India
 
+Photo: Target125, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Angad_Bajwa.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **60/60** world-record skeet final
 - **Tokyo** 2020 Olympian
 - **120/125** Olympic qualification score

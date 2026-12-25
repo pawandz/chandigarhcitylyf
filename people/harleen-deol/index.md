@@ -18,6 +18,8 @@ Cricketer and 2025 World Cup winner
 - Born 21 June 1998
 - Birthplace Chandigarh, India
 
+Photo: Prime Minister's Office, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Harleen_Deol_in_2025.jpeg), [GODL-India (opens in a new tab)](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). Cropped.
+
 - **115** maiden ODI century, off 103 balls
 - **2025** World Cup winner
 - **2nd** Chandigarh woman to play for India

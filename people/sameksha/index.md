@@ -18,6 +18,8 @@ Actor, director and producer
 - Born 8 October 1985
 - Birthplace Chandigarh, India
 
+Photo: ovaisyaaramkhan, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sameksha_Singh,_Bollywood_actress,_photoshoot_(cropped).jpg), [CC0 (opens in a new tab)](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped.
+
 - **5** languages on screen
 
 Samiksha Singh, known as Sameksha, has worked in films and television across five languages — from her Telugu lead debut in 143 (2004) to Punjabi cinema and Hindi TV dramas such as Porus — and now directs and produces.

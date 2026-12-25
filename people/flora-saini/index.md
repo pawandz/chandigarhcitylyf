@@ -18,6 +18,8 @@ Actor and model
 - Born 29 September 1984
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Flora_Saini_at_Society_Leadership_Awards_2017.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **80+** acting projects
 - **50+** films
 - **4** film industries: Telugu, Hindi, Kannada, Tamil

@@ -18,6 +18,8 @@ Actor (Hindi, Punjabi and South Indian cinema)
 - Born 29 September 1993
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Wamiqa_Gabbi_snapped_outside_Maddock_office_(2)_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **5** languages on screen
 - **13** her age at her debut
 - **1** Filmfare OTT Award

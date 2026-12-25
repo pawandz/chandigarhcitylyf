@@ -18,6 +18,8 @@ Columbia Business School professor and founder
 - Born 25 January 1967
 - Birthplace Chandigarh, India
 
+Photo: Nick Onken, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Hitendra_Wadhwa_speaking.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **$10M** raised for Paramark
 
 Hitendra Wadhwa is a professor at Columbia Business School and the founder of the Mentora Institute. Before academia he was a McKinsey consultant and a Silicon Valley founder.

@@ -18,6 +18,8 @@ Cricketer and two-time World Cup winner
 - Born 12 December 1981
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Yuvraj_Singh_appointed_as_Ulysse_Nardin_watch_brand_ambassador.jpeg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **6×6** sixes in one over (2007)
 - **12** balls for a T20I fifty
 - **362** runs at the 2011 World Cup

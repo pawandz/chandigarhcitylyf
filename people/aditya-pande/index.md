@@ -18,6 +18,8 @@ Contemporary artist
 - Born 1976
 - Hometown Chandigarh (raised)
 
+Photo: Zephyr90, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Artist_Aditya_Pande_at_work,_May_2014,_New_Delhi.jpg), [CC BY-SA 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+
 - **7** solo exhibitions
 
 Aditya Pande is a contemporary artist whose layered works combine vector drawing, digital photography, ink, acrylic and even tinsel — bringing together drawing, printmaking, photography and painting.

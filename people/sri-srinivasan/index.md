@@ -18,6 +18,8 @@ Chief Judge, US Court of Appeals for the D.C. Circuit
 - Born 23 February 1967
 - Birthplace Chandigarh, India
 
+Photo: United States Department of Justice, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sri_Srinivasan.jpg), Public domain. Cropped.
+
 - **25** cases argued before the US Supreme Court
 - **2020** chief judge since
 

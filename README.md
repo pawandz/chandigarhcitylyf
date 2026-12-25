@@ -105,6 +105,8 @@ Other scripts:
 
 **Pages**: edit `src/pages/*.html` (the meta header sets title, description and breadcrumb) or `src/partials/*`, then rebuild.
 
+**People photos** come from Wikimedia Commons and are listed with author, licence and source in `js/data/people-photos.js`; the credit on each profile is a licence condition. People without a freely licensed photo keep their typographic poster.
+
 **Images**: the SVGs in `assets/images/` are original placeholder illustrations. Replace them with licensed photography. Use WebP/AVIF with explicit `width`/`height`, and keep `loading="lazy"` below the fold.
 
 **Design tokens** live in `scss/abstracts/_tokens.scss`. They're exposed as CSS custom properties (`--c-lime`, `--fs-3xl`, `--space-m`, …).

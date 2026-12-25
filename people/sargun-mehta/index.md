@@ -18,6 +18,8 @@ Actor and producer
 - Born 6 September 1988
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sargun_Mehta_at_Ravi_Dubey%27s_birthday,_2017_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **5** PTC Punjabi Film Awards
 - **2** Filmfare Awards Punjabi
 

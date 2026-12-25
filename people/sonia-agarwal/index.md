@@ -18,6 +18,8 @@ Actor (mainly Tamil cinema)
 - Born 28 March 1982
 - Birthplace Chandigarh, India
 
+Photo: Ranjith92, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sonia_Agarwal.jpg), [CC BY-SA 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+
 - **4** languages: Tamil, Telugu, Malayalam, Kannada
 - **2004** ITFA Best New Actress
 

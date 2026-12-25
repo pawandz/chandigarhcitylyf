@@ -18,6 +18,8 @@ Sociologist and author
 - Born 3 May 1969
 - Birthplace Chandigarh, India
 
+Photo: Preetisingla123, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Dr_Ranjay_Vardhan.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **15** books
 - **30+** research articles
 

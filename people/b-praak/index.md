@@ -18,6 +18,8 @@ Singer, composer and music producer
 - Born 7 February 1986
 - Birthplace Chandigarh, India
 
+Photo: Vice President's Secretariat, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:National_Awards_B_Praak_(cropped).jpg), [GODL-India (opens in a new tab)](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). Cropped.
+
 - **1** National Film Award
 - **2** Filmfare Awards
 

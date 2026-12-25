@@ -18,6 +18,8 @@ Choreographer, dancer and actor
 - Born 7 March 1986
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Tushar_Kalia_July_2022_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **S12** Khatron Ke Khiladi winner
 
 Tushar Kalia is a choreographer, dancer and actor trained in Mayurbhanj Chhau, Kalari and contemporary dance. He has choreographed films including Ae Dil Hai Mushkil, War and Dhadak, and won Khatron Ke Khiladi 12.

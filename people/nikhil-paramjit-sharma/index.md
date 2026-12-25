@@ -18,6 +18,8 @@ Football author, commentator and sports executive
 - Born 1982
 - Birthplace Chandigarh, India
 
+Photo: Alhosniomani20, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:NikhilParamjitSHWC.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **3** football coaching licences — AIFF, AFC, FIFA
 
 Nikhil Sharma is an author, sports commentator and sports-management professional who co-wrote India’s Football Dream with Shantanu Gupta. He is a licensed football coach and founder of zlait Sports Management.

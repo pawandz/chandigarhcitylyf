@@ -18,6 +18,8 @@ Sport shooter (rifle)
 - Born 5 January 1994
 - Birthplace Chandigarh, India
 
+Photo: Ministry of Youth Affairs and Sports, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Anjum_Moudgil_of_India_won_Gold_in_Women%E2%80%99s_50m_Rifle_Shooting,_at_the_12th_South_Asian_Games-2016,_in_Guwahati_(cropped).jpg), [GODL-India (opens in a new tab)](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). Cropped.
+
 - **No. 2** world ranking, 10m air rifle (2019)
 - **589** CWG qualifying record score
 - **248.4** World Championship final score

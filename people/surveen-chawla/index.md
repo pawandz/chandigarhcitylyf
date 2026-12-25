@@ -18,6 +18,8 @@ Actor and dancer
 - Born 1 August 1984
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Surveen_Chawla_celebrities_grace_Lux_Golden_Rose_Awards_2016_in_Mumbai_(27)_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **3** screens: TV, film, streaming
 - **4** film languages
 

@@ -18,6 +18,8 @@ Actor, producer and screenwriter
 - Born 13 November 1980
 - Birthplace Chandigarh, India
 
+Photo: Ministry of Information and Broadcasting, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Harman_Baweja_in_2024.jpg), [GODL-India (opens in a new tab)](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). Cropped.
+
 - **3** roles: actor, producer, writer
 - **2023** comeback in Scoop
 

@@ -18,6 +18,8 @@ Author and motivational speaker
 - Born 4 March 1974
 - Birthplace Chandigarh, India
 
+Photo: LalitMSawant, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Priya_Kumar_2024.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **17** books
 - **22** age she began speaking
 

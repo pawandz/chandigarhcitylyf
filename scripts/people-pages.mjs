@@ -3,6 +3,7 @@
  * listing-page renderers, per-person template context and structured data.
  */
 import { people, FIELDS, EXCLUDED, PEOPLE_REVIEWED } from '../js/data/people.js';
+import { personImage } from '../js/data/people-photos.js';
 import { renderPersonCard, escapeHtml, formatDate } from '../js/components/render.js';
 
 export { people };
@@ -49,7 +50,8 @@ export function peopleRenderers(root) {
         .join(''),
     'people-poster-wall': () =>
       ['kapil-dev', 'neerja-bhanot', 'ayushmann-khurrana', 'sabeer-bhatia', 'yuvraj-singh', 'sandesh-jhingan']
-        .map((s) => `<img src="${root}assets/images/people/${s}.svg" alt="" width="800" height="1000">`)
+        .map((s) => personImage({ slug: s }))
+        .map((img) => `<img src="${root}${img.src}" alt="" width="${img.width}" height="${img.height}">`)
         .join(''),
     'people-legend': () =>
       `<ul class="births-legend">${usedFields()
@@ -107,6 +109,14 @@ function faqFor(p) {
   return qa;
 }
 
+/** Credit line required by the photo licences. */
+function photoCredit(photo) {
+  if (!photo) return '';
+  const link = (href, text) => `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
+  const licence = photo.licenceUrl ? link(photo.licenceUrl, photo.licence) : escapeHtml(photo.licence);
+  return `<figcaption>Photo: ${escapeHtml(photo.author)}, ${link(photo.source, 'Wikimedia Commons')}, ${licence}. Cropped.</figcaption>`;
+}
+
 /** Full template context for one person page. */
 export function personContext(p, root, { canonical, siteUrl, arrowIcon }) {
   const i = byBirth.indexOf(p);
@@ -117,6 +127,7 @@ export function personContext(p, root, { canonical, siteUrl, arrowIcon }) {
     ...people.filter((x) => x.field !== p.field && x !== p),
   ].slice(0, 4);
   const faq = faqFor(p);
+  const img = personImage(p);
   const [first, ...rest] = p.name.split(' ');
 
   const person = {
@@ -151,6 +162,11 @@ export function personContext(p, root, { canonical, siteUrl, arrowIcon }) {
 
   return {
     slug: p.slug,
+    imageSrc: img.src,
+    imageAlt: escapeHtml(img.alt),
+    imageWidth: img.width,
+    imageHeight: img.height,
+    photoCredit: photoCredit(img.photo),
     jsonld: jsonLd(person) + jsonLd(faqLd) + jsonLd(crumbs),
     fieldColour: FIELDS[p.field].colour,
     fieldLabel: escapeHtml(fieldLabel(p)),

@@ -18,6 +18,8 @@ Professional golfer
 - Born 15 December 1971
 - Birthplace Chandigarh, India
 
+Photo: Pvt pauline, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Milkha_Singh.JPG), [CC BY-SA 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+
 - **4** European Tour wins
 - **Top 50** world ranking — an Indian first
 - **1998** first Indian on the European Tour

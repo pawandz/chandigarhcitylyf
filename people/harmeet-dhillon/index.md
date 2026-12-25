@@ -18,6 +18,8 @@ US Assistant Attorney General for Civil Rights
 - Born 1968/69
 - Birthplace Chandigarh, India
 
+Photo: United States Department of Justice, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Harmeet_K._Dhillon_Portrait.jpg), Public domain. Cropped.
+
 - **16** age at high-school graduation
 - **2025** Assistant Attorney General since
 

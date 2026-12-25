@@ -19,6 +19,8 @@ Television and film actor
 - Birthplace Chandigarh, India
 - Died 24 December 2022
 
+Photo: Anonymous124578, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Tunisha_Sharma_at_the_launch_of_the_show_%27Internet_Wala_Love%27_(cropped).jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **13** her age at her TV debut
 - **3** films in 2016
 

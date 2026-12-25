@@ -18,6 +18,8 @@ Environmentalist and tree planter
 - Born 26 January 1966
 - Birthplace Chandigarh, India
 
+Photo: Akshat12slash, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Peepal_Baba,_2019_(cropped).png), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **20M+** trees planted
 - **202** districts
 - **18** states

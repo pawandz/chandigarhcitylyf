@@ -18,6 +18,8 @@ Footballer (centre-back, India)
 - Born 21 July 1993
 - Birthplace Chandigarh, India
 
+Photo: Mehdi Zare, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sandesh_Jjhingan_2019_AFC_AsianCup.jpg), [CC BY 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by/4.0). Cropped.
+
 - **1st** Indian to play in Croatia
 - **2020** Arjuna Award
 - **2020–21** AIFF Men’s Player of the Year

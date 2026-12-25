@@ -18,6 +18,8 @@ Actor, model and television anchor
 - Born 23 April 1974
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Shweta_Menon_1.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **2** Kerala State Film Awards for Best Actress
 - **2** Filmfare Awards South
 - **30+** Hindi films

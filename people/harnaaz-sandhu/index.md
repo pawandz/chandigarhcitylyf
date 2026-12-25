@@ -18,6 +18,8 @@ Miss Universe 2021, model and actor
 - Born 3 March 2000
 - Hometown Chandigarh (raised)
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Harnaaz_Sandhu_snapped_promoting_Baaghi_4_on_the_sets_of_Bigg_Boss_19_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **3rd** Indian Miss Universe
 - **2017** Miss Chandigarh
 

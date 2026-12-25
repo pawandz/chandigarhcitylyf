@@ -19,6 +19,8 @@ Actor, comedian, writer and singer
 - Birthplace Chandigarh, India
 - Died 10 January 2011
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Vivek_Shauq.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **2** cinemas: Hindi and Punjabi
 
 Vivek Shauq was an actor, comedian, writer and singer who worked across Hindi and Punjabi film, television and theatre. He came to prominence alongside Jaspal Bhatti in Doordarshan’s Flop Show and Ulta Pulta.

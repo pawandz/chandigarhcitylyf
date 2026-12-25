@@ -18,6 +18,8 @@ Novelist and screenwriter
 - Born 12 February 1993
 - Birthplace Chandigarh, India
 
+Photo: Augustus Binu, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sumrit_Shahi_DS.jpg), [CC BY-SA 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/3.0). Cropped.
+
 - **17** age at first novel
 - **7** youth TV shows written
 - **3** novels

@@ -162,6 +162,8 @@
     justify-self: center;
     transform: rotate(2.5deg);
     img { width: 100%; height: auto; border-radius: var(--radius-m); box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.7); outline: 6px solid rgba(251, 250, 246, 0.9); }
+    figcaption { margin-top: 1rem; @include type('sm'); color: rgba(251, 250, 246, 0.85); }
+    figcaption a { color: inherit; }
     @include up('md') { justify-self: end; }
   }
 }

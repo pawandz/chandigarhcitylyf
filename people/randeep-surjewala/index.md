@@ -18,6 +18,8 @@ Politician and Rajya Sabha MP
 - Born 3 June 1967
 - Birthplace Chandigarh, India
 
+Photo: Tai Behnam, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Randeep_Surjewala.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **2022** Rajya Sabha MP since
 
 Randeep Singh Surjewala is an Indian National Congress politician from Haryana. A former Haryana minister — the youngest of his time — he became a party general secretary in 2021 and a Rajya Sabha MP in 2022.

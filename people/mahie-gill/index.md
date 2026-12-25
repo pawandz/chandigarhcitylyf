@@ -18,6 +18,8 @@ Actor (Hindi and Punjabi cinema)
 - Born 19 December 1975
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Mahie_Gill_at_the_Lakme_Fashion_Week_2013_-_Day_3.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **2010** Filmfare Critics Award
 - **3** debut honours for Dev.D (Filmfare, Screen, IIFA)
 

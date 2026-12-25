@@ -18,6 +18,8 @@ Social worker and Padma Shri recipient
 - Born 1948
 - Hometown Chandigarh (raised)
 
+Photo: President's Secretariat, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:The_President,_Shri_Pranab_Mukherjee_presenting_the_Padma_Shri_Award_to_Dr._Mrs._Janak_Palta_Mcgilligan,_at_a_Civil_Investiture_Ceremony,_at_Rashtrapati_Bhavan,_in_New_Delhi_on_March_30,_2015.jpg), [GODL-India (opens in a new tab)](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). Cropped.
+
 - **26** years leading Barli
 
 Janak Palta McGilligan is a Padma Shri–awarded social worker. She was founding director of the Barli Development Institute for Rural Women in Indore for 26 years and now leads the Jimmy McGilligan Centre for Sustainable Development.

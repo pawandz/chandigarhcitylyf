@@ -18,6 +18,8 @@ Cricketer and 1983 World Cup–winning captain
 - Born 6 January 1959
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction_(3x4_cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **434** Test wickets
 - **5,000+** Test runs
 - **24** age as World Cup–winning captain

@@ -18,6 +18,8 @@ Actor (TV, film and streaming)
 - Born 8 November 1984
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Vivek_Dahiya_snapped_on_the_sets_of_Jhalak_Dikhhla_Jaa_11.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **S8** Nach Baliye winner
 
 Vivek Dahiya is a television, film and web-series actor. He won Nach Baliye 8 in 2017 and has appeared in Yeh Hai Mohabbatein, State of Siege: 26/11 and the film Chal Zindagi.

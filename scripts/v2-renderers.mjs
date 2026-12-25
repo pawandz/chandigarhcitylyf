@@ -4,6 +4,7 @@
  * creators are editorial listings of public creators (not affiliated).
  */
 import { people, FIELDS } from '../js/data/people.js';
+import { personImage } from '../js/data/people-photos.js';
 import { creators } from '../js/data/creators.js';
 import { escapeHtml } from '../js/components/render.js';
 import { siteConfig } from '../js/config.js';
@@ -40,7 +41,7 @@ function personCard(p, root) {
   const field = FIELDS[p.field].label;
   return `<article class="v2-card" data-v2-item data-kind="people" data-field="${escapeHtml(p.field)}">
   <a class="v2-card__link" href="${root}people/${p.slug}/">
-    <div class="v2-card__media"><img src="${root}assets/images/people/${p.slug}.svg" alt="Typographic poster for ${escapeHtml(p.name)}" width="800" height="1000" loading="lazy" decoding="async"><span class="v2-badge"><i></i>${escapeHtml(field)}</span></div>
+    <div class="v2-card__media"><img src="${root}${personImage(p).src}" alt="${escapeHtml(personImage(p).alt)}" width="${personImage(p).width}" height="${personImage(p).height}" loading="lazy" decoding="async"><span class="v2-badge"><i></i>${escapeHtml(field)}</span></div>
     <div class="v2-card__row"><h3 class="v2-card__title">${escapeHtml(p.name)}</h3><span class="v2-card__value">${escapeHtml(years(p))}</span></div>
     <div class="v2-card__row v2-card__row--meta"><span>${escapeHtml(p.role)}</span></div>
   </a>
@@ -82,7 +83,7 @@ export function v2Renderers(root) {
       bySlug(PORTRAITS)
         .map(
           (p, i) => `<a class="v2-portrait v2-portrait--${i}" href="${root}people/${p.slug}/" data-v2-portrait>
-  <div class="v2-portrait__media"><img src="${root}assets/images/people/${p.slug}.svg" alt="Typographic poster for ${escapeHtml(p.name)}" width="800" height="1000" loading="lazy" decoding="async"></div>
+  <div class="v2-portrait__media"><img src="${root}${personImage(p).src}" alt="${escapeHtml(personImage(p).alt)}" width="${personImage(p).width}" height="${personImage(p).height}" loading="lazy" decoding="async"></div>
   <p class="v2-portrait__name">${escapeHtml(p.name)}</p><p class="v2-portrait__role">${escapeHtml(FIELDS[p.field].label)}</p>
 </a>`,
         )

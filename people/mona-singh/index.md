@@ -18,6 +18,8 @@ Actor (television, film and streaming)
 - Born 8 October 1981
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Mona_Singh_at_the_premiere_of_The_Archies_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **2** ITA Awards
 - **1** Filmfare OTT Award
 - **S1** Jhalak Dikhhla Jaa winner

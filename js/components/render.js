@@ -3,6 +3,8 @@
  * and the browser (dynamic updates). No DOM access in this file.
  */
 
+import { personImage } from '../data/people-photos.js';
+
 export const escapeHtml = (value) =>
   String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -148,7 +150,7 @@ export function renderPersonCard(p, root = '', fieldLabel = '', { headingLevel =
 <article class="person-card" data-field="${escapeHtml(p.field)}" data-reveal-item>
   <a class="person-card__link" href="${root}people/${p.slug}/">
     <div class="person-card__media">
-      <img src="${root}assets/images/people/${p.slug}.svg" alt="Typographic poster for ${escapeHtml(p.name)}" width="800" height="1000" loading="lazy" decoding="async">
+      <img src="${root}${personImage(p).src}" alt="${escapeHtml(personImage(p).alt)}" width="${personImage(p).width}" height="${personImage(p).height}" loading="lazy" decoding="async">
     </div>
     <div class="person-card__body">
       <p class="person-card__field">${escapeHtml(fieldLabel)} · ${years}</p>

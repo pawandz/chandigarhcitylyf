@@ -18,6 +18,8 @@ Model, actor and pageant winner
 - Born 24 October 1979
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Aanchal_kumar_chivas_bash.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **16** age when discovered
 - **1999** Gladrags Megamodel
 

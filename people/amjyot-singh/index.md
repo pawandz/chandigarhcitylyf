@@ -18,6 +18,8 @@ Basketball player — NBA G League pioneer
 - Born 27 January 1992
 - Birthplace Chandigarh, India
 
+Photo: Jerome Trio, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Amjyot_Singh.jpg), [CC BY-SA 2.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/2.0). Cropped.
+
 - **6′8″** height
 - **1st** Indians in the NBA G League (with Princepal Singh)
 

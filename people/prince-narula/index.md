@@ -18,6 +18,8 @@ Reality TV champion, actor and singer
 - Born 24 November 1990
 - Birthplace Chandigarh, India
 
+Photo: Ashish J Parmar, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Roadies_Prince_Narula_(cropped).jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **4** consecutive reality-show wins
 - **2016** Roadies Gang Leader since
 

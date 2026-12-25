@@ -18,6 +18,8 @@ Actor and model
 - Born 30 December 1990
 - Birthplace Chandigarh, India
 
+Photo: AsifPanj546, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Gurlen_in_Mumbai.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **6** film languages
 - **Miss** Chandigarh title holder
 

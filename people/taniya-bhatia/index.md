@@ -18,6 +18,8 @@ Cricketer (wicket-keeper)
 - Born 28 November 1997
 - Birthplace Chandigarh, India
 
+Photo: Bahnfrend, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_I_v_B_02-24_Bhatia_(01).jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **11** age at Punjab U-19 debut
 - **13** age at Punjab senior debut
 - **1st** Chandigarh woman in the national team

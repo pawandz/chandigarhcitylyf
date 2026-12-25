@@ -18,6 +18,8 @@ Actor and singer
 - Born 14 September 1984
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Ayushmann_Khurrana_promotos_%27Anek%27_in_Delhi_(1)_(cropped).jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **1** National Film Award (Best Actor)
 - **2** consecutive Filmfare Critics Awards
 - **Time 100** most influential people, 2020

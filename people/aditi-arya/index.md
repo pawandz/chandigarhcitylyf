@@ -18,6 +18,8 @@ Femina Miss India World 2015, actor and analyst
 - Born 18 September 1993
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Aditi_Arya_at_Femina_Miss_India_2016_event.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **2015** Femina Miss India World
 - **Top 5** Miss World Multimedia award
 

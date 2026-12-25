@@ -18,6 +18,8 @@ Entrepreneur and Flipkart co-founder
 - Born 5 August 1981
 - Birthplace Chandigarh, India
 
+Photo: Shahanadg, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Sachin_Bansal_SB.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **₹4 lakh** Flipkart’s starting capital
 - **$20.8B** Flipkart valuation in 2018
 - **AIR 49** IIT entrance rank
