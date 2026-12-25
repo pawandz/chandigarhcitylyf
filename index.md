@@ -1,10 +1,10 @@
 ---
-title: "Chandigarhcitylyf — Chandigarh Creators, City Life & Influencer Marketing"
-description: "Discover Chandigarh’s creators, meet the famous names from the city, explore life across Chandigarh, Mohali and Panchkula, and connect local businesses with the right creators."
+title: "Chandigarhcitylyf — Chandigarh City Life, Creators, Famous People & Events"
+description: "Your guide to Chandigarh city life: places to visit, events, famous personalities from Chandigarh and the city’s influencers and creators, plus influencer marketing for local businesses in the Tricity."
 url: https://chandigarhcitylyf.com/
 ---
 
-# Chandigarhcitylyf — the creators, famous names and city life of Chandigarh
+# Chandigarhcitylyf — Chandigarh city life, famous personalities, influencers and events
 
 Chandigarh · Mohali · Panchkula Creators · City life · Stories
 

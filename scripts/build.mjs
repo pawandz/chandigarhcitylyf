@@ -370,13 +370,14 @@ for (const file of readdirSync(join(SRC, 'pages'))) {
 
 console.log('Building articles…');
 const articleTpl = read(join(SRC, 'templates', 'article.html'));
-const bodyBlock = (b) => {
+const bodyBlock = (b, root) => {
   switch (b.type) {
     case 'h2': return `<h2>${escapeHtml(b.text)}</h2>`;
     case 'p': return `<p>${escapeHtml(b.text)}</p>`;
     case 'quote': return `<blockquote class="article__quote"><p>${escapeHtml(b.text)}</p></blockquote>`;
     case 'note': return `<aside class="article__note"><p>${escapeHtml(b.text)}</p></aside>`;
     case 'list': return `<ul>${b.items.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}</ul>`;
+    case 'links': return `<nav class="article__links" aria-label="${escapeHtml(b.title)}"><h2>${escapeHtml(b.title)}</h2><ul>${b.items.map((i) => `<li><a href="${root}${escapeHtml(i.href)}">${escapeHtml(i.text)}</a></li>`).join('')}</ul></nav>`;
     default: throw new Error(`Unknown block type ${b.type}`);
   }
 };
@@ -429,7 +430,7 @@ for (const a of articles) {
     articleImage: escapeHtml(a.image),
     articleImageAlt: escapeHtml(a.imageAlt),
     articleCaption: escapeHtml(a.caption ?? ''),
-    articleBody: a.body.map(bodyBlock).join('\n'),
+    articleBody: a.body.map((x) => bodyBlock(x, ctx.root)).join('\n'),
     sponsoredNotice: a.sponsored
       ? '<p class="notice notice--sponsored"><strong>Sponsored.</strong> This story was paid for by a partner. Chandigarhcitylyf retains editorial control.</p>'
       : '',

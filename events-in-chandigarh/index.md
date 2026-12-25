@@ -1,5 +1,5 @@
 ---
-title: "Events in Chandigarh — Annual Festivals, Fairs & Where to Find Shows"
+title: "Events in Chandigarh — Upcoming Festivals, Fairs & Shows"
 description: "A month-by-month guide to Chandigarh’s annual events, from the Rose Festival and Teej at the Rock Garden to the Craft Mela, Chandigarh Carnival and the Chrysanthemum Show, plus the city’s main stages."
 url: https://chandigarhcitylyf.com/events-in-chandigarh/
 ---
@@ -9,7 +9,7 @@ url: https://chandigarhcitylyf.com/events-in-chandigarh/
 
 Events in Chandigarh
 
-# A city that shows up _together._
+# Upcoming events in Chandigarh: A city that shows up _together._
 
 The festivals, fairs and shows Chandigarh comes back to every year, and where to look for what’s on this week.
 

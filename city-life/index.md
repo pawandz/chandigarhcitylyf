@@ -1,6 +1,6 @@
 ---
-title: "City Life in Chandigarh, Mohali & Panchkula — Food, Places, Culture"
-description: "An editorial guide to Chandigarh and the Tricity: food and cafés, nightlife, shopping, places to explore, culture, events and the people behind it all."
+title: "Chandigarh City Guide — Places to Visit, Food, Shopping & Lifestyle"
+description: "A local’s Chandigarh city guide: places to visit, food, shopping, culture and weekend ideas across Chandigarh, Mohali and Panchkula."
 url: https://chandigarhcitylyf.com/city-life/
 ---
 
@@ -9,7 +9,7 @@ url: https://chandigarhcitylyf.com/city-life/
 
 City life
 
-# The City Beautiful. Beyond the _obvious._
+# Chandigarh city guide: The City Beautiful. Beyond the _obvious._
 
 Food, places, culture and people across Chandigarh, Mohali and Panchkula — written by locals, verified before it’s published.
 

@@ -1,6 +1,6 @@
 ---
-title: "Chandigarh Creators & Influencers Directory"
-description: "Search Chandigarh, Mohali and Panchkula content creators by niche, platform, location and content style. Find the right creator for your local business."
+title: "Chandigarh Influencers & Bloggers — Content Creators Directory"
+description: "Find Chandigarh influencers, bloggers and content creators by niche, platform and location across Chandigarh, Mohali and Panchkula, and connect them with your local business."
 url: https://chandigarhcitylyf.com/creators/
 ---
 
@@ -9,7 +9,7 @@ url: https://chandigarhcitylyf.com/creators/
 
 Creator directory
 
-# Find your people. Create something _great._
+# Chandigarh influencers and bloggers: Find your people. Create something _great._
 
 Discover Chandigarh’s creator community by niche, content style, platform and location.
 
