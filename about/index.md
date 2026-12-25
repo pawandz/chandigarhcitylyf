@@ -1,5 +1,5 @@
 ---
-title: "About Chandigarhcitylyf — Built for Chandigarh, Powered by Its People"
+title: "About Chandigarhcitylyf — Chandigarh’s City & Creator Platform"
 description: "Chandigarhcitylyf connects Chandigarh’s creators, local businesses and audiences through local storytelling and meaningful collaborations across the Tricity."
 url: https://chandigarhcitylyf.com/about/
 ---

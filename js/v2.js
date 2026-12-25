@@ -152,20 +152,21 @@ function motion() {
     window.__lenis = lenis;
   }
 
-  // Hero intro: image settles, wordmark letters rise, UI fades up.
-  const word = $('[data-v2-word]');
-  if (word) {
-    word.innerHTML = [...word.textContent].map((c) => `<span class="ch">${c}</span>`).join('');
+  // Hero intro: video settles, headline words rise, UI fades up.
+  const heroTitle = $('[data-v2-hero-title]');
+  if (heroTitle) {
     const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-    tl.from('[data-v2-hero-img]', { scale: 1.25, duration: 2.4 }, 0)
-      .from($$('.ch', word), { yPercent: 110, opacity: 0, duration: 1.4, stagger: 0.06 }, 0.2)
-      .from('.v2-hero [data-v2-fade]', { y: 24, opacity: 0, duration: 1.1, stagger: 0.08 }, 0.7)
-      .from('.v2-header__pill', { y: -20, opacity: 0, duration: 1, stagger: 0.1 }, 0.5);
+    tl.from('[data-v2-hero-img]', { scale: 1.15, duration: 2.4 }, 0)
+      .from('.v2-header__pill', { y: -20, opacity: 0, duration: 1 }, 0.2)
+      .from('.v2-hero__eyebrow', { y: 16, opacity: 0, duration: 1 }, 0.3)
+      .from(splitWords(heroTitle), { yPercent: 110, duration: 1.2, stagger: 0.05 }, 0.35)
+      .from('.v2-hero [data-v2-fade]:not(.v2-hero__eyebrow)', { y: 24, opacity: 0, duration: 1.1, stagger: 0.08 }, 0.7);
 
-    // On scroll: hero image zooms, wordmark drifts up and fades, frame rounds in.
-    gsap.to('[data-v2-hero-img]', { yPercent: 12, scale: 1.08, ease: 'none', scrollTrigger: { trigger: '[data-v2-hero]', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.to(word, { yPercent: -35, opacity: 0.15, ease: 'none', scrollTrigger: { trigger: '[data-v2-hero]', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.to('[data-v2-hero-frame]', { scale: 0.95, borderRadius: 48, ease: 'none', scrollTrigger: { trigger: '[data-v2-hero]', start: 'top top', end: 'bottom top', scrub: true } });
+    // On scroll: the video drifts, the copy lifts away, the frame rounds in.
+    const st = { trigger: '[data-v2-hero]', start: 'top top', end: 'bottom top', scrub: true };
+    gsap.to('[data-v2-hero-img]', { yPercent: 10, scale: 1.06, ease: 'none', scrollTrigger: st });
+    gsap.to('.v2-hero__content', { yPercent: -12, opacity: 0.2, ease: 'none', scrollTrigger: st });
+    gsap.to('[data-v2-hero-frame]', { scale: 0.96, borderRadius: 48, ease: 'none', scrollTrigger: st });
   }
 
   // Marquee

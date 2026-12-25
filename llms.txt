@@ -4,23 +4,23 @@
 
 Every page is also available as Markdown: add `index.md` to any page URL (for example https://chandigarhcitylyf.com/people/index.md), or request a page with the header `Accept: text/markdown`.
 
-Facts about people and events are taken from cited sources (Wikipedia, Wikidata, news reports); each page links its sources. Contact: email pawan1985chd@gmail.com or vikas1999chd@gmail.com; phone +91 98888 81405 or +91 99883 28149; office Cabin No. 225, 2nd Floor, SCO 333-334, Sector 35-B (above Yes Bank), Chandigarh 160022. Businesses and creators can get in touch through the forms at https://chandigarhcitylyf.com/contact/.
+Facts about people and events are taken from cited sources (Wikipedia, Wikidata, news reports); each page links its sources. Contact: email info@chandigarhcitylyf.com; phone +91 98888 81405 or +91 99883 28149; office Cabin No. 225, 2nd Floor, SCO 333-334, Sector 35-B (above Yes Bank), Chandigarh 160022. Businesses and creators can get in touch through the forms at https://chandigarhcitylyf.com/contact/.
 
 ## Main pages
 
-- [Chandigarhcitylyf — Chandigarh Creators, City Life & Influencer Marketing](https://chandigarhcitylyf.com/index.md): Discover Chandigarh’s creators, meet the famous names from the city, explore life across Chandigarh, Mohali and Panchkula, and connect local businesses with the right creators.
-- [Chandigarh Creators & Influencers Directory](https://chandigarhcitylyf.com/creators/index.md): Search Chandigarh, Mohali and Panchkula content creators by niche, platform, location and content style. Find the right creator for your local business.
-- [Famous People from Chandigarh — Cricketers, Actors, Athletes & Icons](https://chandigarhcitylyf.com/people/index.md): Meet 64 famous people from Chandigarh — Kapil Dev, Neerja Bhanot, Ayushmann Khurrana, Flipkart’s Sachin and Binny Bansal, Miss Universe Harnaaz Sandhu and more. Profiles, timelines and quick facts.
-- [Events in Chandigarh — Annual Festivals, Fairs & Where to Find Shows](https://chandigarhcitylyf.com/events-in-chandigarh/index.md): A month-by-month guide to Chandigarh’s annual events, from the Rose Festival and Teej at the Rock Garden to the Craft Mela, Chandigarh Carnival and the Chrysanthemum Show, plus the city’s main stages.
-- [City Life in Chandigarh, Mohali & Panchkula — Food, Places, Culture](https://chandigarhcitylyf.com/city-life/index.md): An editorial guide to Chandigarh and the Tricity: food and cafés, nightlife, shopping, places to explore, culture, events and the people behind it all.
-- [Stories & Guides — Chandigarh City Guides, Food, Culture & Creators](https://chandigarhcitylyf.com/stories/index.md): City guides, food guides, culture features, creator interviews and practical advice for local businesses and creators in Chandigarh, Mohali and Panchkula.
-- [Influencer Marketing for Chandigarh Businesses](https://chandigarhcitylyf.com/for-businesses/index.md): Creator campaigns, reels production and local business features for Chandigarh, Mohali and Panchkula businesses. Share your brief and get a tailored proposal.
-- [Advertise with Us — Sponsored Stories & Placements in Chandigarh](https://chandigarhcitylyf.com/advertise-with-us/index.md): Advertise with Chandigarhcitylyf: sponsored stories, featured city-guide placements, event promotion and series sponsorships for businesses in Chandigarh, Mohali and Panchkula.
-- [Contact & Collaborate — Businesses, Creators, Partners](https://chandigarhcitylyf.com/contact/index.md): Start a campaign, register as a Chandigarh creator, or propose a partnership with Chandigarhcitylyf. Serving Chandigarh, Mohali and Panchkula.
-- [About Chandigarhcitylyf — Built for Chandigarh, Powered by Its People](https://chandigarhcitylyf.com/about/index.md): Chandigarhcitylyf connects Chandigarh’s creators, local businesses and audiences through local storytelling and meaningful collaborations across the Tricity.
-- [Info — Contact Details, FAQs & Quick Facts](https://chandigarhcitylyf.com/info/index.md): Phone numbers, email addresses, quick facts and answers to common questions about Chandigarhcitylyf, the creator and city-culture platform for Chandigarh, Mohali and Panchkula.
+- [Chandigarhcitylyf — Chandigarh City Life, Creators & Events](https://chandigarhcitylyf.com/index.md): Your guide to Chandigarh city life: places to visit, events, famous personalities and local influencers, plus influencer marketing for Tricity businesses.
+- [Chandigarh Influencers & Bloggers Directory](https://chandigarhcitylyf.com/creators/index.md): Find Chandigarh influencers, bloggers and content creators by niche, platform and location across Chandigarh, Mohali and Panchkula.
+- [Famous Personalities from Chandigarh](https://chandigarhcitylyf.com/people/index.md): Meet 64 famous people from Chandigarh, from Kapil Dev and Neerja Bhanot to Ayushmann Khurrana and Harnaaz Sandhu, with profiles, timelines and facts.
+- [Events in Chandigarh: Festivals, Fairs & Shows](https://chandigarhcitylyf.com/events-in-chandigarh/index.md): A month-by-month guide to events in Chandigarh: the Rose Festival, Teej, the Craft Mela, the Chrysanthemum Show, festivals and the city’s main stages.
+- [Chandigarh City Guide: Places, Food, Shopping](https://chandigarhcitylyf.com/city-life/index.md): A local’s Chandigarh city guide: places to visit, food, shopping, culture and weekend ideas across Chandigarh, Mohali and Panchkula.
+- [Chandigarh Blog: City Guides, Food & Culture](https://chandigarhcitylyf.com/stories/index.md): The Chandigarhcitylyf blog: places to visit, weekend ideas, food and shopping guides, culture features and creator stories from Chandigarh, Mohali and Panchkula.
+- [Influencer Marketing in Chandigarh](https://chandigarhcitylyf.com/for-businesses/index.md): Creator campaigns, reels production and local business features for Chandigarh, Mohali and Panchkula businesses. Share your brief and get a tailored proposal.
+- [Advertise in Chandigarh: Sponsored Stories](https://chandigarhcitylyf.com/advertise-with-us/index.md): Advertise with Chandigarhcitylyf: sponsored stories, city-guide placements, event promotion and series sponsorships for Tricity businesses.
+- [Contact Chandigarhcitylyf — Businesses, Creators & Partners](https://chandigarhcitylyf.com/contact/index.md): Start a campaign, register as a Chandigarh creator, or propose a partnership with Chandigarhcitylyf. Serving Chandigarh, Mohali and Panchkula.
+- [About Chandigarhcitylyf — Chandigarh’s City & Creator Platform](https://chandigarhcitylyf.com/about/index.md): Chandigarhcitylyf connects Chandigarh’s creators, local businesses and audiences through local storytelling and meaningful collaborations across the Tricity.
+- [Contact Details, FAQs & Quick Facts](https://chandigarhcitylyf.com/info/index.md): Phone numbers, email, quick facts and answers to common questions about Chandigarhcitylyf, the creator and city platform for the Chandigarh Tricity.
 - [Privacy Policy](https://chandigarhcitylyf.com/privacy/index.md): How Chandigarhcitylyf collects, uses and protects information submitted through its forms.
-- [Terms of Use](https://chandigarhcitylyf.com/terms/index.md): Terms governing use of the Chandigarhcitylyf website.
+- [Terms of Use](https://chandigarhcitylyf.com/terms/index.md): The terms that govern use of the Chandigarhcitylyf website, its content, creator listings and enquiry forms.
 
 ## Stories
 
@@ -29,6 +29,10 @@ Facts about people and events are taken from cited sources (Wikipedia, Wikidata,
 - [Tricity, Explained: Chandigarh, Mohali and Panchkula](https://chandigarhcitylyf.com/stories/tricity-explained/index.md): Three cities, two states and one Union Territory. A quick guide to how the Tricity fits together.
 - [How Local Businesses Can Work With Creators Without Wasting Budget](https://chandigarhcitylyf.com/stories/working-with-creators-without-wasting-budget/index.md): A practical checklist for cafés, studios and local brands planning their first creator collaboration.
 - [Creators: How to Build a Media Kit Brands Actually Read](https://chandigarhcitylyf.com/stories/build-a-media-kit-brands-read/index.md): One page, honest numbers, clear services. What local businesses look for when they review a creator.
+- [Top Places to Visit in Chandigarh: A Local’s Guide](https://chandigarhcitylyf.com/stories/top-places-to-visit-in-chandigarh/index.md): The best places to visit in Chandigarh, from the Rock Garden and Sukhna Lake to the Capitol Complex, museums, gardens and easy trips into Panchkula.
+- [A Weekend in Chandigarh: Things to Do on Saturday and Sunday](https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/index.md): Weekend activities in Chandigarh for locals and visitors: lakeside mornings, gardens, museums, markets, cycling and easy day trips into the hills.
+- [Best Shopping Places in Chandigarh: Markets, Malls and What to Buy](https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/index.md): Where to shop in Chandigarh, from Sector 17 and the busy Sector 22 market to Sector 19’s Sadar Bazaar and the city’s malls, plus what to take home.
+- [What to Eat in Chandigarh: A Guide to the City’s Food](https://chandigarhcitylyf.com/stories/chandigarh-food-guide/index.md): The dishes Chandigarh loves, from chole bhature and Amritsari kulcha to winter saag and lassi, and the kinds of places locals go to eat them.
 
 ## Famous people from Chandigarh
 

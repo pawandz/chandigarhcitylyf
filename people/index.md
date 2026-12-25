@@ -1,6 +1,6 @@
 ---
-title: "Famous People from Chandigarh — Cricketers, Actors, Athletes & Icons"
-description: "Meet 64 famous people from Chandigarh — Kapil Dev, Neerja Bhanot, Ayushmann Khurrana, Flipkart’s Sachin and Binny Bansal, Miss Universe Harnaaz Sandhu and more. Profiles, timelines and quick facts."
+title: "Famous Personalities from Chandigarh"
+description: "Meet 64 famous people from Chandigarh, from Kapil Dev and Neerja Bhanot to Ayushmann Khurrana and Harnaaz Sandhu, with profiles, timelines and facts."
 url: https://chandigarhcitylyf.com/people/
 ---
 
@@ -9,7 +9,7 @@ url: https://chandigarhcitylyf.com/people/
 
 Made in Chandigarh
 
-# Famous people from Chandigarh.
+# Famous personalities: Famous people from Chandigarh.
 
 World Cup winners, the founders of Hotmail and Flipkart, an Ashoka Chakra hero, a Miss Universe, Olympians, judges and the stars of Indian screens — all from the City Beautiful.
 

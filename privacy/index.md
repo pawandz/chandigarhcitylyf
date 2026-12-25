@@ -33,6 +33,6 @@ We keep inquiries only as long as needed to respond and manage any resulting col
 
 ## Your choices
 
-You can ask us to access, correct or delete the information you have shared, or withdraw consent at any time, by emailing [pawan1985chd@gmail.com](mailto:pawan1985chd@gmail.com) or [vikas1999chd@gmail.com](mailto:vikas1999chd@gmail.com).
+You can ask us to access, correct or delete the information you have shared, or withdraw consent at any time, by emailing [info@chandigarhcitylyf.com](mailto:info@chandigarhcitylyf.com).
 
 Last updated: draft.

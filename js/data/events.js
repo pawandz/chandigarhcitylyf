@@ -2,7 +2,7 @@
  * Current and upcoming events in Chandigarh.
  *
  * Every entry needs a source a reader can check. Dates come from news reports
- * and official notices, as retrieved on 12 Dec 2026. Organisers change plans:
+ * and official notices, as retrieved on 25 Dec 2026. Organisers change plans:
  * re-check before each update and bump EVENTS_REVIEWED.
  *
  * Fields:
@@ -13,7 +13,7 @@
  * Past events (end before today) are left out at build time and hidden in the
  * browser, so the list never shows something that's already over.
  */
-export const EVENTS_REVIEWED = '2026-12-12';
+export const EVENTS_REVIEWED = '2026-12-25';
 
 export const events = [
   {
@@ -55,14 +55,14 @@ export const events = [
   {
     id: 'lohri-2027',
     title: 'Lohri',
-    start: '2027-01-13',
-    end: '2027-01-13',
-    dateLabel: '13 Jan 2027',
+    start: '2027-01-14',
+    end: '2027-01-14',
+    dateLabel: '14 Jan 2027',
     venue: 'Across the Tricity',
     area: 'Neighbourhood bonfires',
     category: 'Festival',
     text: 'Punjab’s midwinter harvest festival: evening bonfires in sectors and housing societies, folk songs, and rewari, gajak and popcorn tossed into the fire.',
-    source: { label: 'Public holidays, Chandigarh', url: 'https://publicholidays.in/chandigarh/' },
+    source: { label: 'Chandigarh Life, citing Drik Panchang', url: 'https://chdlife.com/lohri-in-chandigarh/' },
   },
   {
     id: 'rose-festival-2027',
@@ -76,6 +76,66 @@ export const events = [
     category: 'Flowers & gardens',
     text: 'Chandigarh’s biggest spring festival: three days of roses, music, folk dance, rangoli and photography contests, and the Rose Prince and Princess titles. The Municipal Corporation is planning it for early 2027 and will confirm dates closer to the time. Last year’s edition ran 20–22 February.',
     source: { label: 'The Tribune', url: 'https://www.tribuneindia.com/news/chandigarh/chandigarh-mc-proposes-to-spend-1-32-crore-on-rose-fest' },
+  },
+  {
+    id: 'satinder-sartaaj-2026',
+    title: 'Satinder Sartaaj — The Philosophy of Resonance',
+    start: '2026-12-31',
+    end: '2026-12-31',
+    dateLabel: '31 Dec 2026, 9 pm',
+    venue: 'DKG Landcorp',
+    area: 'GMADA Aerocity, Mohali',
+    category: 'Concert',
+    text: 'A New Year’s Eve concert by the Punjabi singer and poet. Gates open at 8 pm. Ticketed, listed from ₹1,000 on District.',
+    source: { label: 'Chandigarh Life concert calendar', url: 'https://chdlife.com/upcoming-concerts-chandigarh/' },
+  },
+  {
+    id: 'lakhwinder-wadali-2027',
+    title: 'Lakhwinder Wadali India Tour',
+    start: '2027-01-09',
+    end: '2027-01-09',
+    dateLabel: '9 Jan 2027, 7.30 pm',
+    venue: 'Omaxe International Trade Tower',
+    area: 'New Chandigarh',
+    category: 'Concert',
+    text: 'The New Chandigarh stop of Lakhwinder Wadali’s India tour. Ticketed, listed from ₹499 on BookMyShow.',
+    source: { label: 'Chandigarh Life concert calendar', url: 'https://chdlife.com/upcoming-concerts-chandigarh/' },
+  },
+  {
+    id: 'sonu-nigam-2027',
+    title: 'Sonu Nigam — The Revolution India Tour',
+    start: '2027-02-06',
+    end: '2027-02-06',
+    dateLabel: '6 Feb 2027, 7 pm',
+    venue: 'Nexus Elante Mall',
+    area: 'Chandigarh',
+    category: 'Concert',
+    text: 'The Chandigarh stop of Sonu Nigam’s The Revolution India Tour. Ticketed, listed from ₹1,399 on District.',
+    source: { label: 'Chandigarh Life concert calendar', url: 'https://chdlife.com/upcoming-concerts-chandigarh/' },
+  },
+  {
+    id: 'khan-saab-2027',
+    title: 'Khan Saab — Roohdari India Tour',
+    start: '2027-02-14',
+    end: '2027-02-14',
+    dateLabel: '14 Feb 2027, 7 pm',
+    venue: 'Venue to be announced',
+    area: 'Chandigarh',
+    category: 'Concert',
+    text: 'The Chandigarh stop of Khan Saab’s Roohdari India Tour. Ticketed, listed from ₹999 on BookMyShow; check the listing for the venue.',
+    source: { label: 'Chandigarh Life concert calendar', url: 'https://chdlife.com/upcoming-concerts-chandigarh/' },
+  },
+  {
+    id: 'bangr-festival-2027',
+    title: 'BANGR Festival',
+    start: '2027-02-26',
+    end: '2027-02-28',
+    dateLabel: '26–28 Feb 2027',
+    venue: 'Venue to be announced',
+    area: 'Chandigarh',
+    category: 'Concert',
+    text: 'A three-day music festival. Ticketed, listed from ₹750 on BookMyShow; check the listing for the venue and line-up.',
+    source: { label: 'Chandigarh Life concert calendar', url: 'https://chdlife.com/upcoming-concerts-chandigarh/' },
   },
 ];
 

@@ -1,6 +1,6 @@
 ---
-title: "Advertise with Us — Sponsored Stories & Placements in Chandigarh"
-description: "Advertise with Chandigarhcitylyf: sponsored stories, featured city-guide placements, event promotion and series sponsorships for businesses in Chandigarh, Mohali and Panchkula."
+title: "Advertise in Chandigarh: Sponsored Stories"
+description: "Advertise with Chandigarhcitylyf: sponsored stories, city-guide placements, event promotion and series sponsorships for Tricity businesses."
 url: https://chandigarhcitylyf.com/advertise-with-us/
 ---
 

@@ -1,18 +1,19 @@
 ---
-title: "Chandigarhcitylyf — Chandigarh Creators, City Life & Influencer Marketing"
-description: "Discover Chandigarh’s creators, meet the famous names from the city, explore life across Chandigarh, Mohali and Panchkula, and connect local businesses with the right creators."
+title: "Chandigarhcitylyf — Chandigarh City Life, Creators & Events"
+description: "Your guide to Chandigarh city life: places to visit, events, famous personalities and local influencers, plus influencer marketing for Tricity businesses."
 url: https://chandigarhcitylyf.com/
 ---
 
-# Chandigarhcitylyf — the creators, famous names and city life of Chandigarh
+Chandigarh · Mohali · Panchkula
 
-Chandigarh · Mohali · Panchkula Creators · City life · Stories
+# Chandigarhcitylyf: The city guide to Chandigarh’s people, places and creators.
 
-64 famous names profiled so far
+Places to visit, events, famous personalities and the Tricity’s influencers, plus a simple way for local businesses to work with them.
 
-The people, places and creators that make Chandigarh — and the local businesses who want to reach them.
+[Explore city life](https://chandigarhcitylyf.com/city-life/) [For businesses](https://chandigarhcitylyf.com/for-businesses/)
 
-[64 Famous names from Chandigarh, each one sourced](https://chandigarhcitylyf.com/people/) [Tricity Chandigarh, Mohali and Panchkula, covered by locals](https://chandigarhcitylyf.com/city-life/)
+- [64 famous names, each sourced](https://chandigarhcitylyf.com/people/)
+- [Events what’s on in the city](https://chandigarhcitylyf.com/events-in-chandigarh/)
 
 Every corner of the Tricity
 
@@ -145,12 +146,15 @@ What’s on
 1. Coming up Celebration
 ### New Year’s Eve in the city
 31 Dec 2026 · Sector 17 Plaza & Sector 22, City centre
+1. Coming up Concert
+### Satinder Sartaaj — The Philosophy of Resonance
+31 Dec 2026, 9 pm · DKG Landcorp, GMADA Aerocity, Mohali
+1. Coming up Concert
+### Lakhwinder Wadali India Tour
+9 Jan 2027, 7.30 pm · Omaxe International Trade Tower, New Chandigarh
 1. Coming up Festival
 ### Lohri
-13 Jan 2027 · Across the Tricity, Neighbourhood bonfires
-1. Dates to be announced Flowers & gardens
-### 55th Rose Festival
-Feb or Mar 2027 · dates to be announced · Zakir Hussain Rose Garden, Sector 16
+14 Jan 2027 · Across the Tricity, Neighbourhood bonfires
 
 ## Your next campaign is one creator away.
 

@@ -1,6 +1,6 @@
 ---
 title: "Terms of Use"
-description: "Terms governing use of the Chandigarhcitylyf website."
+description: "The terms that govern use of the Chandigarhcitylyf website, its content, creator listings and enquiry forms."
 url: https://chandigarhcitylyf.com/terms/
 ---
 
