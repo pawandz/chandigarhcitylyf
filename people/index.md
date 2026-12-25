@@ -1,6 +1,6 @@
 ---
-title: "Famous Personalities from Chandigarh — Cricketers, Actors, Athletes & Icons"
-description: "Meet 64 famous people from Chandigarh — Kapil Dev, Neerja Bhanot, Ayushmann Khurrana, Flipkart’s Sachin and Binny Bansal, Miss Universe Harnaaz Sandhu and more. Profiles, timelines and quick facts."
+title: "Famous Personalities from Chandigarh"
+description: "Meet 64 famous people from Chandigarh, from Kapil Dev and Neerja Bhanot to Ayushmann Khurrana and Harnaaz Sandhu, with profiles, timelines and facts."
 url: https://chandigarhcitylyf.com/people/
 ---
 

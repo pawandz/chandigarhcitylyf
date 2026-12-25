@@ -1,5 +1,5 @@
 ---
-title: "Chandigarh City Guide — Places to Visit, Food, Shopping & Lifestyle"
+title: "Chandigarh City Guide: Places, Food, Shopping"
 description: "A local’s Chandigarh city guide: places to visit, food, shopping, culture and weekend ideas across Chandigarh, Mohali and Panchkula."
 url: https://chandigarhcitylyf.com/city-life/
 ---

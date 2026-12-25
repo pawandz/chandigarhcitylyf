@@ -43,6 +43,6 @@ Share
 
 [City Guides A Different Side of the City Beautiful Beyond the postcard views: how to see Chandigarh’s best-known landmarks as a local would — slowly, on foot, and with a little context. 11 Oct 2026 5 min read](https://chandigarhcitylyf.com/stories/a-different-side-of-the-city-beautiful/)
 
-[City Guides Top Places to Visit in Chandigarh: A Local’s Guide to the City Beautiful The best places to visit in Chandigarh, from the Rock Garden and Sukhna Lake to the Capitol Complex, museums, gardens and easy trips into Panchkula. 25 Dec 2026 6 min read](https://chandigarhcitylyf.com/stories/top-places-to-visit-in-chandigarh/)
+[City Guides Top Places to Visit in Chandigarh: A Local’s Guide The best places to visit in Chandigarh, from the Rock Garden and Sukhna Lake to the Capitol Complex, museums, gardens and easy trips into Panchkula. 25 Dec 2026 6 min read](https://chandigarhcitylyf.com/stories/top-places-to-visit-in-chandigarh/)
 
 [City Guides A Weekend in Chandigarh: Things to Do on Saturday and Sunday Weekend activities in Chandigarh for locals and visitors: lakeside mornings, gardens, museums, markets, cycling and easy day trips into the hills. 25 Dec 2026 5 min read](https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/)

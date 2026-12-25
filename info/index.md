@@ -1,6 +1,6 @@
 ---
-title: "Info — Contact Details, FAQs & Quick Facts"
-description: "Phone numbers, email addresses, quick facts and answers to common questions about Chandigarhcitylyf, the creator and city-culture platform for Chandigarh, Mohali and Panchkula."
+title: "Contact Details, FAQs & Quick Facts"
+description: "Phone numbers, email, quick facts and answers to common questions about Chandigarhcitylyf, the creator and city platform for the Chandigarh Tricity."
 url: https://chandigarhcitylyf.com/info/
 ---
 

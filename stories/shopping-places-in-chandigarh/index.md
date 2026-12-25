@@ -66,4 +66,4 @@ Share
 
 [City Guides Tricity, Explained: Chandigarh, Mohali and Panchkula Three cities, two states and one Union Territory. A quick guide to how the Tricity fits together. 11 Oct 2026 3 min read](https://chandigarhcitylyf.com/stories/tricity-explained/)
 
-[City Guides Top Places to Visit in Chandigarh: A Local’s Guide to the City Beautiful The best places to visit in Chandigarh, from the Rock Garden and Sukhna Lake to the Capitol Complex, museums, gardens and easy trips into Panchkula. 25 Dec 2026 6 min read](https://chandigarhcitylyf.com/stories/top-places-to-visit-in-chandigarh/)
+[City Guides Top Places to Visit in Chandigarh: A Local’s Guide The best places to visit in Chandigarh, from the Rock Garden and Sukhna Lake to the Capitol Complex, museums, gardens and easy trips into Panchkula. 25 Dec 2026 6 min read](https://chandigarhcitylyf.com/stories/top-places-to-visit-in-chandigarh/)

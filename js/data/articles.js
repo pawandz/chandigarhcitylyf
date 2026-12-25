@@ -193,7 +193,7 @@ export const articles = [
   },
   {
     slug: 'top-places-to-visit-in-chandigarh',
-    title: 'Top Places to Visit in Chandigarh: A Local’s Guide to the City Beautiful',
+    title: 'Top Places to Visit in Chandigarh: A Local’s Guide',
     category: 'City Guides',
     excerpt:
       'The best places to visit in Chandigarh, from the Rock Garden and Sukhna Lake to the Capitol Complex, museums, gardens and easy trips into Panchkula.',

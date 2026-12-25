@@ -16,6 +16,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { siteConfig } from '../js/config.js';
 import { creators, featuredCreators, NICHES, PLATFORMS, LOCATIONS, CONTENT_TYPES } from '../js/data/creators.js';
 import { articles, sortedArticles, CATEGORIES } from '../js/data/articles.js';
@@ -339,6 +340,16 @@ function homeJsonLd(meta) {
 
 console.log('Building pages…');
 const sitemap = [];
+// lastmod for a hand-written page: the date its source last changed in git,
+// or today when it has uncommitted edits (or git is unavailable).
+const gitDate = (path) => {
+  try {
+    if (execFileSync('git', ['status', '--porcelain', '--', path], { encoding: 'utf8' }).trim()) return todayIso();
+    return execFileSync('git', ['log', '-1', '--format=%cs', '--', path], { encoding: 'utf8' }).trim() || todayIso();
+  } catch { return todayIso(); }
+};
+// Keep titles inside what Google shows: add the brand only when it fits.
+const withBrand = (t, max = 65) => (`${t} | ${siteConfig.name}`.length <= max ? `${t} | ${siteConfig.name}` : t);
 
 for (const file of readdirSync(join(SRC, 'pages'))) {
   const raw = read(join(SRC, 'pages', file));
@@ -365,7 +376,7 @@ for (const file of readdirSync(join(SRC, 'pages'))) {
     ctx,
   );
   writePage(meta.route, html, { title: meta.title, description: meta.description, section: 'Pages' });
-  if (meta.route !== '404' && meta.sitemap !== false) sitemap.push({ loc: canonicalFor(meta.route), priority: meta.route === '/' ? '1.0' : '0.8' });
+  if (meta.route !== '404' && meta.sitemap !== false) sitemap.push({ loc: canonicalFor(meta.route), lastmod: gitDate(join(SRC, 'pages', file)), priority: meta.route === '/' ? '1.0' : '0.8' });
 }
 
 console.log('Building articles…');
@@ -387,7 +398,7 @@ for (const a of articles) {
   const ctx = baseCtx({
     route,
     page: 'stories',
-    title: `${a.title} | Chandigarhcitylyf`,
+    title: withBrand(a.title),
     description: a.excerpt,
     ogType: 'article',
     bodyClass: 'page-article',
@@ -403,7 +414,8 @@ for (const a of articles) {
       dateModified: a.updated,
       articleSection: a.category,
       author: { '@type': 'Organization', name: a.author },
-      publisher: { '@type': 'Organization', name: siteConfig.name },
+      image: `${siteConfig.siteUrl}/${a.image}`,
+      publisher: { '@type': 'Organization', name: siteConfig.name, url: siteConfig.siteUrl, logo: { '@type': 'ImageObject', url: `${siteConfig.siteUrl}/assets/brand/logo-light.png` } },
       mainEntityOfPage: canonicalFor(route),
     }) +
     jsonLdTag({
@@ -452,7 +464,7 @@ for (const p of people) {
   const ctx = baseCtx({
     route,
     page: 'people',
-    title: `${p.name} — Born in Chandigarh | Biography, Timeline & Facts | Chandigarhcitylyf`,
+    title: withBrand(`${p.name} — Born in Chandigarh: Biography & Facts`),
     description: p.summary,
     ogType: 'profile',
     bodyClass: 'page-person',

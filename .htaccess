@@ -12,6 +12,11 @@ AddCharset utf-8 .md .txt .html .css .js .xml
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Duplicate URLs: /path/index.html → /path/. Matches only what the browser
+  # asked for (THE_REQUEST), so internal rewrites to index files still work.
+  RewriteCond %{THE_REQUEST} \s/((?:[^\s?]*/)?)index\.html[\s?]
+  RewriteRule ^ /%1 [R=301,L]
+
   # One address only: www.chandigarhcitylyf.com → chandigarhcitylyf.com.
   RewriteCond %{HTTP_HOST} ^www\.chandigarhcitylyf\.com$ [NC]
   RewriteRule ^ https://chandigarhcitylyf.com%{REQUEST_URI} [R=301,L]

@@ -1,5 +1,5 @@
 ---
-title: "Contact & Collaborate — Businesses, Creators, Partners"
+title: "Contact Chandigarhcitylyf — Businesses, Creators & Partners"
 description: "Start a campaign, register as a Chandigarh creator, or propose a partnership with Chandigarhcitylyf. Serving Chandigarh, Mohali and Panchkula."
 url: https://chandigarhcitylyf.com/contact/
 ---

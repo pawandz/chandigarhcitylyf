@@ -1,6 +1,6 @@
 ---
-title: "Chandigarhcitylyf — Chandigarh City Life, Creators, Famous People & Events"
-description: "Your guide to Chandigarh city life: places to visit, events, famous personalities from Chandigarh and the city’s influencers and creators, plus influencer marketing for local businesses in the Tricity."
+title: "Chandigarhcitylyf — Chandigarh City Life, Creators & Events"
+description: "Your guide to Chandigarh city life: places to visit, events, famous personalities and local influencers, plus influencer marketing for Tricity businesses."
 url: https://chandigarhcitylyf.com/
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Influencer Marketing in Chandigarh for Local Businesses"
+title: "Influencer Marketing in Chandigarh"
 description: "Creator campaigns, reels production and local business features for Chandigarh, Mohali and Panchkula businesses. Share your brief and get a tailored proposal."
 url: https://chandigarhcitylyf.com/for-businesses/
 ---
