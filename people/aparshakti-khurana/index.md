@@ -18,6 +18,8 @@ Actor
 - Born 18 November 1987
 - Birthplace Chandigarh, India
 
+Photo: Miamiheat2014, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Aparshakti-Khurana.jpg), [CC BY-SA 4.0 (opens in a new tab)](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+
 - **U-19** Haryana cricket captain
 - **2** Stree films
 

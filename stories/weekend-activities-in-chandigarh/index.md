@@ -53,6 +53,7 @@ Plans change with the season and with city events. Check our events page for fes
 - [What to eat in Chandigarh](https://chandigarhcitylyf.com/stories/chandigarh-food-guide/)
 - [Upcoming events in Chandigarh](https://chandigarhcitylyf.com/events-in-chandigarh/)
 - [Chandigarh nightlife guide](https://chandigarhcitylyf.com/stories/chandigarh-nightlife-guide/)
+- [Sukhna Lake in photos](https://chandigarhcitylyf.com/gallery/sukhna-lake/)
 
 Share
 

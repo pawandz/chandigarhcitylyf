@@ -237,6 +237,7 @@ export const articles = [
         { href: 'stories/weekend-activities-in-chandigarh/', text: 'A weekend in Chandigarh: things to do on Saturday and Sunday' },
         { href: 'events-in-chandigarh/', text: 'Events in Chandigarh, month by month' },
         { href: 'city-life/', text: 'Chandigarh city life: food, places and culture' },
+        { href: 'gallery/', text: 'Chandigarh in pictures: photo gallery' },
       ] },
     ],
   },
@@ -281,12 +282,13 @@ export const articles = [
         { href: 'stories/chandigarh-food-guide/', text: 'What to eat in Chandigarh' },
         { href: 'events-in-chandigarh/', text: 'Upcoming events in Chandigarh' },
         { href: 'stories/chandigarh-nightlife-guide/', text: 'Chandigarh nightlife guide' },
+        { href: 'gallery/sukhna-lake/', text: 'Sukhna Lake in photos' },
       ] },
     ],
   },
   {
     slug: 'shopping-places-in-chandigarh',
-    title: 'Best Shopping Places in Chandigarh: Markets, Malls and What to Buy',
+    title: 'Best Shopping Places in Chandigarh: Markets, Malls & What to Buy',
     category: 'City Guides',
     excerpt:
       'Where to shop in Chandigarh, from Sector 17 and the busy Sector 22 market to Sector 19’s Sadar Bazaar and the city’s malls, plus what to take home.',

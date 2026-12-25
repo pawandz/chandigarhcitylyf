@@ -11,7 +11,7 @@ Creator directory
 
 # Chandigarh influencers and bloggers: Find your people. Create something _great._
 
-Discover Chandigarh’s creator community by niche, content style, platform and location.
+Find Chandigarh bloggers, influencers and video creators by niche, content style, platform and location.
 
 ## Browse creators
 
@@ -192,3 +192,5 @@ Based in Chandigarh, Mohali or Panchkula? Share your work and the kind of collab
 ## How profiles are selected and verified
 
 “Featured Creators” is an editorial selection by the Chandigarhcitylyf team, not a ranking. We do not publish composite scores. Audience numbers appear only when they come from the creator’s own authorised account connection or a verified editorial check, and always show when they were last updated.
+
+Looking for somewhere to start? Meet five [famous food bloggers in Chandigarh](https://chandigarhcitylyf.com/stories/famous-food-bloggers-in-chandigarh/).

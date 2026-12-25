@@ -18,6 +18,8 @@ Fitness model, actor and former MTV presenter
 - Born 29 November 1987
 - Birthplace Chandigarh, India
 
+Photo: Bollywood Hungama, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Gurbani_Judge_at_L%E2%80%99Or%C3%A9al_Paris%E2%80%99_campaign_%27Standup_against_street_harassment%27_in_Mumbai.jpg), [CC BY 3.0 (opens in a new tab)](https://creativecommons.org/licenses/by/3.0). Cropped.
+
 - **2×** reality-show runner-up (Roadies 4, Bigg Boss 10)
 
 Gurbani Judge, known as Bani J, is a fitness model, actor and former MTV India presenter. She finished as runner-up on MTV Roadies 4 and Bigg Boss 10, and starred in the series Four More Shots Please!

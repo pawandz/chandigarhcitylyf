@@ -1,0 +1,28 @@
+<!--meta
+{"route":"/gallery/","page":"gallery","title":"Chandigarh Photo Gallery: Places & Landmarks | Chandigarhcitylyf","description":"A Chandigarh photo gallery: see the Rock Garden, Sukhna Lake, the Capitol Complex and the Rose Garden in pictures, each photo captioned and credited.","bodyClass":"page-gallery","breadcrumb":"Photo Gallery"}
+-->
+<section class="page-hero page-hero--stories" aria-labelledby="page-title">
+  <div class="container page-hero__grid">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{root}}">Home</a></li><li aria-current="page">Photo Gallery</li></ol></nav>
+    <p class="eyebrow" data-hero="eyebrow">Photo gallery</p>
+    <h1 class="page-hero__title" id="page-title" data-hero="title">
+      <span class="line"><span class="line__inner">Chandigarh,</span></span>
+      <span class="line"><span class="line__inner">in <em>pictures.</em></span></span>
+    </h1>
+    <p class="page-hero__lede" data-hero="lede">Landmarks, gardens and the lake, one album at a time. Open an album to see every photo, with its caption and photographer.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="albums-title">
+  <div class="container">
+    <h2 class="visually-hidden" id="albums-title">Albums</h2>
+    <div class="album-grid" data-reveal-group>{{render:gallery-albums}}</div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="share-title">
+  <div class="container narrow">
+    <h2 class="h3" id="share-title">Have photos of the city?</h2>
+    <p>We add new albums as we go. If you photograph Chandigarh, Mohali or Panchkula and would like your work shown here with credit, <a class="link-underline" href="{{root}}contact/?type=partner">write to us</a>.</p>
+  </div>
+</section>

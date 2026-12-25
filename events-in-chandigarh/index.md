@@ -1,5 +1,5 @@
 ---
-title: "Events in Chandigarh: Festivals, Fairs & Shows"
+title: "Chandigarh Events: Festivals, Fairs & Shows"
 description: "A month-by-month guide to events in Chandigarh: the Rose Festival, Teej, the Craft Mela, the Chrysanthemum Show, festivals and the city’s main stages."
 url: https://chandigarhcitylyf.com/events-in-chandigarh/
 ---

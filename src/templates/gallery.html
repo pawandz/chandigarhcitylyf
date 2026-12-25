@@ -1,0 +1,16 @@
+<article class="article album">
+  <header class="article__header container narrow">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{root}}">Home</a></li><li><a href="{{root}}gallery/">Photo Gallery</a></li><li aria-current="page">{{albumShort}}</li></ol></nav>
+    <p class="eyebrow" data-hero="eyebrow">Photo gallery · {{albumCount}} photos</p>
+    <h1 class="article__title" data-hero="title">{{albumTitle}}</h1>
+    <p class="article__intro" data-hero="lede">{{albumIntro}}</p>
+  </header>
+  <div class="container album__photos">{{albumPhotos}}</div>
+  <div class="container narrow">{{albumLinks}}</div>
+  <section class="section" aria-labelledby="more-albums">
+    <div class="container">
+      <h2 class="section-title section-title--sm" id="more-albums">More albums</h2>
+      <div class="album-grid album-grid--more" data-reveal-group>{{moreAlbums}}</div>
+    </div>
+  </section>
+</article>

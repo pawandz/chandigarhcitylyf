@@ -65,6 +65,7 @@ We do not list opening hours or ticket prices because they change. Check the off
 - [A weekend in Chandigarh: things to do on Saturday and Sunday](https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/)
 - [Events in Chandigarh, month by month](https://chandigarhcitylyf.com/events-in-chandigarh/)
 - [Chandigarh city life: food, places and culture](https://chandigarhcitylyf.com/city-life/)
+- [Chandigarh in pictures: photo gallery](https://chandigarhcitylyf.com/gallery/)
 
 Share
 

@@ -1,0 +1,27 @@
+@use '../abstracts' as *;
+
+.album-grid {
+  display: grid;
+  gap: var(--grid-gap);
+  grid-template-columns: 1fr;
+  @include up('sm') { grid-template-columns: repeat(2, 1fr); }
+  &--more { margin-top: space('l'); @include up('md') { grid-template-columns: repeat(3, 1fr); } }
+}
+
+.album {
+  &__photos {
+    display: grid;
+    gap: clamp(1.5rem, 4vw, 3rem) var(--grid-gap);
+    margin-top: space('l');
+    @include up('md') { grid-template-columns: repeat(2, 1fr); }
+  }
+  &__photo {
+    margin: 0;
+    a { display: block; }
+    img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-l); background: color('beige'); }
+    &:first-child { grid-column: 1 / -1; img { aspect-ratio: 16 / 9; } }
+    figcaption { margin-top: 0.75rem; }
+    figcaption small { display: block; margin-top: 0.2rem; @include type('sm'); color: color('muted'); }
+    figcaption small a { display: inline; }
+  }
+}

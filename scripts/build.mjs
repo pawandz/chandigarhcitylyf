@@ -29,6 +29,7 @@ import { pageMarkdown } from './markdown.mjs';
 import { upcomingEvents } from '../js/data/events.js';
 import { FIELDS } from '../js/data/people.js';
 import { writeCreatorArt } from './creator-art.mjs';
+import { galleries, GALLERIES_UPDATED } from '../js/data/galleries.js';
 import { mcpData, serverCard } from './mcp.mjs';
 
 writePeopleArt(people);
@@ -85,7 +86,17 @@ function priceLabel(key) {
   return typeof from === 'number' ? `From ₹${from.toLocaleString('en-IN')}` : 'Custom quote';
 }
 
+/** Album card for the gallery index and "More albums". */
+const albumCard = (g, root) => {
+  const cover = g.photos[0];
+  return `<article class="story-card" data-reveal-item><a class="story-card__link" href="${root}gallery/${g.slug}/">
+  <div class="story-card__media"><img src="${root}assets/images/gallery/${cover.file}-640.webp" alt="${escapeHtml(cover.caption)}" width="640" height="${Math.round((640 * cover.height) / cover.width)}" loading="lazy" decoding="async"${cover.position ? ` style="object-position: ${cover.position}"` : ''}></div>
+  <div class="story-card__body"><h3 class="story-card__title">${escapeHtml(g.short)}</h3><p class="story-card__info"><span>${g.photos.length} photos</span></p></div>
+</a></article>`;
+};
+
 const renderers = (root) => ({
+  'gallery-albums': () => galleries.map((g) => albumCard(g, root)).join(''),
   'creators-featured': () => featuredCreators().map((c) => renderCreatorCard(c, root)).join(''),
   'creators-all': () =>
     [...creators]
@@ -458,6 +469,60 @@ for (const a of articles) {
   sitemap.push({ loc: canonicalFor(route), lastmod: a.updated, priority: '0.6' });
 }
 
+console.log('Building gallery…');
+const galleryTpl = read(join(SRC, 'templates', 'gallery.html'));
+const newTab = '<span class="visually-hidden"> (opens in a new tab)</span>';
+const extLink = (href, text) => `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text)}${newTab}</a>`;
+for (const g of galleries) {
+  const route = `/gallery/${g.slug}/`;
+  const ctx = baseCtx({ route, page: 'gallery', title: withBrand(g.title), description: g.description, bodyClass: 'page-album' });
+  const src = (p) => `${siteConfig.siteUrl}/assets/images/gallery/${p.file}.webp`;
+  ctx.jsonld =
+    jsonLdTag({
+      '@context': 'https://schema.org',
+      '@type': 'ImageGallery',
+      name: g.title,
+      description: g.description,
+      url: canonicalFor(route),
+      dateModified: GALLERIES_UPDATED,
+      image: g.photos.map((p) => ({
+        '@type': 'ImageObject',
+        contentUrl: src(p),
+        caption: p.caption,
+        creator: { '@type': 'Person', name: p.author },
+        creditText: p.author,
+        ...(p.licenceUrl ? { license: p.licenceUrl, acquireLicensePage: p.source } : {}),
+      })),
+    }) +
+    jsonLdTag({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteConfig.siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'Photo Gallery', item: `${siteConfig.siteUrl}/gallery/` },
+        { '@type': 'ListItem', position: 3, name: g.short, item: canonicalFor(route) },
+      ],
+    });
+  Object.assign(ctx, {
+    albumTitle: escapeHtml(g.title),
+    albumShort: escapeHtml(g.short),
+    albumIntro: escapeHtml(g.intro),
+    albumCount: String(g.photos.length),
+    albumPhotos: g.photos
+      .map((p, i) => {
+        const file = `${ctx.root}assets/images/gallery/${p.file}`;
+        const credit = ['Photo: ' + escapeHtml(p.author), p.source && extLink(p.source, 'Wikimedia Commons'), p.licence && (p.licenceUrl ? extLink(p.licenceUrl, p.licence) : escapeHtml(p.licence))].filter(Boolean).join(', ');
+        return `<figure class="album__photo"><a href="${file}.webp" aria-label="Open full photo: ${escapeHtml(p.caption)}"><img src="${file}.webp" srcset="${file}-640.webp 640w, ${file}.webp ${p.width}w" sizes="${i ? '(min-width: 800px) 50vw, 100vw' : '100vw'}" alt="${escapeHtml(p.caption)}" width="${p.width}" height="${p.height}" ${i ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"'}${p.position ? ` style="object-position: ${p.position}"` : ''}></a><figcaption>${escapeHtml(p.caption)}<small>${credit}</small></figcaption></figure>`;
+      })
+      .join('\n'),
+    albumLinks: `<nav class="article__links" aria-label="Read more"><h2>Read more</h2><ul>${g.links.map(([href, text]) => `<li><a href="${ctx.root}${href}">${escapeHtml(text)}</a></li>`).join('')}</ul></nav>`,
+    moreAlbums: galleries.filter((x) => x !== g).map((x) => albumCard(x, ctx.root)).join(''),
+  });
+  const html = fill(`${partials.head}${partials['v2-header']}<main id="main" tabindex="-1">${galleryTpl}</main>${partials['v2-footer']}${partials.scripts}`, ctx);
+  writePage(route, html, { title: g.title, description: g.description, updated: GALLERIES_UPDATED, section: 'Photo gallery' });
+  sitemap.push({ loc: canonicalFor(route), lastmod: GALLERIES_UPDATED, priority: '0.6', images: g.photos.map(src) });
+}
+
 console.log('Building people…');
 const personTpl = read(join(SRC, 'templates', 'person.html'));
 for (const p of people) {
@@ -479,8 +544,8 @@ for (const p of people) {
 write(
   'sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemap.map((u) => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority></url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${sitemap.map((u) => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority>${(u.images ?? []).map((i) => `<image:image><image:loc>${i}</image:loc></image:image>`).join('')}</url>`).join('\n')}
 </urlset>
 `,
 );
@@ -498,7 +563,7 @@ Sitemap: ${siteConfig.siteUrl}/sitemap.xml
 `,
 );
 
-const PAGE_ORDER = ['/', '/creators/', '/people/', '/events-in-chandigarh/', '/city-life/', '/stories/', '/for-businesses/', '/advertise-with-us/', '/contact/', '/about/', '/info/', '/privacy/', '/terms/'];
+const PAGE_ORDER = ['/', '/creators/', '/people/', '/events-in-chandigarh/', '/city-life/', '/stories/', '/gallery/', '/for-businesses/', '/advertise-with-us/', '/contact/', '/about/', '/info/', '/privacy/', '/terms/'];
 const mdLink = (p) => `- [${p.title}](${p.url}index.md)${p.description ? `: ${p.description}` : ''}`;
 const sections = new Map();
 for (const p of mdPages) {

@@ -55,7 +55,7 @@ const pantheonPeople = [
     born: '1963-09-07',
     died: '1986-09-05',
     roots: 'Born in Chandigarh and schooled at Sacred Heart Senior Secondary School before her family moved to Bombay.',
-    summary: 'Neerja Bhanot, born in Chandigarh in 1963, was the Pan Am purser who saved passengers during the 1986 Karachi hijacking — India’s youngest Ashoka Chakra recipient.',
+    summary: 'Neerja Bhanot, born in Chandigarh in 1963, was the Pan Am purser who saved passengers in the 1986 Karachi hijacking — India’s youngest Ashoka Chakra recipient.',
     intro: 'Neerja Bhanot was the senior flight purser on Pan Am Flight 73. When the aircraft was hijacked at Karachi in September 1986, her actions helped save a large number of passengers. She was killed while helping them escape, two days before her 23rd birthday.',
     story: [
       { h: 'A Chandigarh childhood', p: 'Neerja was born in Chandigarh to Harish Bhanot, a journalist with the Hindustan Times, and Rama Bhanot. Her family nickname was “Lado”. She studied at Sacred Heart Senior Secondary School in the city before the family moved to Bombay, where she attended Bombay Scottish School and graduated from St. Xavier’s College.' },

@@ -1,12 +1,15 @@
 /**
  * Freely licensed photos of the people in people.js, from Wikimedia Commons,
- * retrieved on 25 Dec 2026 and cropped to 4:5. Files live in
+ * retrieved on 25 and 26 Dec 2026 and cropped to 4:5. Files live in
  * assets/images/people/photos/<slug>.webp. The licences require the credit
  * shown on each profile: keep author, licence and source with every photo.
  * Never add a photo without a licence that allows reuse. People who are not
  * listed here keep their typographic poster.
  */
 export const PHOTOS = {
+  'bani-j': {"width":268,"height":335,"author":"Bollywood Hungama","licence":"CC BY 3.0","licenceUrl":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Gurbani_Judge_at_L%E2%80%99Or%C3%A9al_Paris%E2%80%99_campaign_%27Standup_against_street_harassment%27_in_Mumbai.jpg"},
+  'gul-panag': {"width":538,"height":673,"author":"Renie Ravin","licence":"CC BY 2.0","licenceUrl":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Gul_Panag_at_indium.jpg"},
+  'aparshakti-khurana': {"width":372,"height":465,"author":"Miamiheat2014","licence":"CC BY-SA 4.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Aparshakti-Khurana.jpg"},
   'aanchal-kumar': {"width":380,"height":475,"author":"Bollywood Hungama","licence":"CC BY 3.0","licenceUrl":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Aanchal_kumar_chivas_bash.jpg"},
   'aditi-arya': {"width":345,"height":431,"author":"Bollywood Hungama","licence":"CC BY 3.0","licenceUrl":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Aditi_Arya_at_Femina_Miss_India_2016_event.jpg"},
   'aditya-pande': {"width":510,"height":638,"author":"Zephyr90","licence":"CC BY-SA 3.0","licenceUrl":"https://creativecommons.org/licenses/by-sa/3.0","source":"https://commons.wikimedia.org/wiki/File:Artist_Aditya_Pande_at_work,_May_2014,_New_Delhi.jpg"},

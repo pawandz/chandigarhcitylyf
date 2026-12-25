@@ -1,5 +1,5 @@
 ---
-title: "Best Shopping Places in Chandigarh: Markets, Malls and What to Buy"
+title: "Best Shopping Places in Chandigarh: Markets, Malls & What to Buy"
 description: "Where to shop in Chandigarh, from Sector 17 and the busy Sector 22 market to Sector 19’s Sadar Bazaar and the city’s malls, plus what to take home."
 url: https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/
 updated: 2026-12-26
@@ -7,11 +7,11 @@ updated: 2026-12-26
 
 1. [Home](https://chandigarhcitylyf.com/)
 1. [Stories](https://chandigarhcitylyf.com/stories/)
-1. Best Shopping Places in Chandigarh: Markets, Malls and What to Buy
+1. Best Shopping Places in Chandigarh: Markets, Malls & What to Buy
 
 City Guides
 
-# Best Shopping Places in Chandigarh: Markets, Malls and What to Buy
+# Best Shopping Places in Chandigarh: Markets, Malls & What to Buy
 
 Because Chandigarh was planned sector by sector, almost every neighbourhood has its own market. A handful of shopping areas, though, are worth crossing the city for. Here is where to go and what to look for.
 
@@ -57,8 +57,8 @@ Many markets close one day a week, and the day differs by sector. Check before y
 
 Share
 
-- [WhatsApp](https://wa.me/?text=Best%20Shopping%20Places%20in%20Chandigarh%3A%20Markets%2C%20Malls%20and%20What%20to%20Buy%20https%3A%2F%2Fchandigarhcitylyf.com%2Fstories%2Fshopping-places-in-chandigarh%2F)
-- [X](https://twitter.com/intent/tweet?text=Best%20Shopping%20Places%20in%20Chandigarh%3A%20Markets%2C%20Malls%20and%20What%20to%20Buy&url=https%3A%2F%2Fchandigarhcitylyf.com%2Fstories%2Fshopping-places-in-chandigarh%2F)
+- [WhatsApp](https://wa.me/?text=Best%20Shopping%20Places%20in%20Chandigarh%3A%20Markets%2C%20Malls%20%26%20What%20to%20Buy%20https%3A%2F%2Fchandigarhcitylyf.com%2Fstories%2Fshopping-places-in-chandigarh%2F)
+- [X](https://twitter.com/intent/tweet?text=Best%20Shopping%20Places%20in%20Chandigarh%3A%20Markets%2C%20Malls%20%26%20What%20to%20Buy&url=https%3A%2F%2Fchandigarhcitylyf.com%2Fstories%2Fshopping-places-in-chandigarh%2F)
 - [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchandigarhcitylyf.com%2Fstories%2Fshopping-places-in-chandigarh%2F)
 
 ## Related stories

@@ -18,6 +18,8 @@ Actor, Miss India 1999 and entrepreneur
 - Born 3 January 1979
 - Birthplace Chandigarh, India
 
+Photo: Renie Ravin, [Wikimedia Commons (opens in a new tab)](https://commons.wikimedia.org/wiki/File:Gul_Panag_at_indium.jpg), [CC BY 2.0 (opens in a new tab)](https://creativecommons.org/licenses/by/2.0). Cropped.
+
 - **1999** Femina Miss India
 - **14** schools attended growing up
 - **2014** contested Chandigarh Lok Sabha seat

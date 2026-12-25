@@ -1,6 +1,6 @@
 ---
 title: "Neerja Bhanot — Flight purser and Ashoka Chakra recipient"
-description: "Neerja Bhanot, born in Chandigarh in 1963, was the Pan Am purser who saved passengers during the 1986 Karachi hijacking — India’s youngest Ashoka Chakra recipient."
+description: "Neerja Bhanot, born in Chandigarh in 1963, was the Pan Am purser who saved passengers in the 1986 Karachi hijacking — India’s youngest Ashoka Chakra recipient."
 url: https://chandigarhcitylyf.com/people/neerja-bhanot/
 updated: 2026-10-11
 ---

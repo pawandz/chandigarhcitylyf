@@ -105,6 +105,8 @@ Other scripts:
 
 **Pages**: edit `src/pages/*.html` (the meta header sets title, description and breadcrumb) or `src/partials/*`, then rebuild.
 
+**Photo gallery** albums live in `js/data/galleries.js`, with images in `assets/images/gallery/` (a full-size WebP up to 1280px and a `-640.webp` copy). Keep each photo’s author, licence and source.
+
 **People photos** come from Wikimedia Commons and are listed with author, licence and source in `js/data/people-photos.js`; the credit on each profile is a licence condition. People without a freely licensed photo keep their typographic poster.
 
 **Images**: the SVGs in `assets/images/` are original placeholder illustrations. Replace them with licensed photography. Use WebP/AVIF with explicit `width`/`height`, and keep `loading="lazy"` below the fold.

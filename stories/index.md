@@ -1,6 +1,6 @@
 ---
 title: "Chandigarh Blog: City Guides, Food & Culture"
-description: "The Chandigarhcitylyf blog: places to visit, weekend ideas, food and shopping guides, culture features and creator stories from Chandigarh, Mohali and Panchkula."
+description: "Our Chandigarh blog: places to visit, weekend ideas, food and shopping guides, culture features and creator stories from Chandigarh, Mohali and Panchkula."
 url: https://chandigarhcitylyf.com/stories/
 ---
 
@@ -29,7 +29,7 @@ Search stories
 
 [City Guides A Weekend in Chandigarh: Things to Do on Saturday and Sunday Weekend activities in Chandigarh for locals and visitors: lakeside mornings, gardens, museums, markets, cycling and easy day trips into the hills. 25 Dec 2026 5 min read](https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/)
 
-[City Guides Best Shopping Places in Chandigarh: Markets, Malls and What to Buy Where to shop in Chandigarh, from Sector 17 and the busy Sector 22 market to Sector 19’s Sadar Bazaar and the city’s malls, plus what to take home. 25 Dec 2026 5 min read](https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/)
+[City Guides Best Shopping Places in Chandigarh: Markets, Malls & What to Buy Where to shop in Chandigarh, from Sector 17 and the busy Sector 22 market to Sector 19’s Sadar Bazaar and the city’s malls, plus what to take home. 25 Dec 2026 5 min read](https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/)
 
 [Food Guides What to Eat in Chandigarh: A Guide to the City’s Food The dishes Chandigarh loves, from chole bhature and Amritsari kulcha to winter saag and lassi, and the kinds of places locals go to eat them. 25 Dec 2026 5 min read](https://chandigarhcitylyf.com/stories/chandigarh-food-guide/)
 

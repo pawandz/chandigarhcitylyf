@@ -11,7 +11,7 @@ City life
 
 # Chandigarh city guide: The City Beautiful. Beyond the _obvious._
 
-Food, places, culture and people across Chandigarh, Mohali and Panchkula — written by locals, verified before it’s published.
+Your guide to the Chandigarh lifestyle: food, places, culture and people across the city, Mohali and Panchkula. Written by locals, verified before it’s published.
 
 - Food & Cafés
 - Nightlife
@@ -38,7 +38,7 @@ Places to explore
 
 ## Landmarks, seen like a local.
 
-Timings, tickets and access change. We link you to the context — always check official sources before visiting.
+Timings, tickets and access change. Always check official sources before visiting. Planning a trip? Read our guides to the [top places to visit in Chandigarh](https://chandigarhcitylyf.com/stories/top-places-to-visit-in-chandigarh/) and [weekend activities](https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/).
 
 Sector 1
 
@@ -78,17 +78,17 @@ Explore by category
 
 ### Food & Cafés
 
-From slow weekend breakfasts to late-night street food. Our food guides list verified addresses and are updated when places change.
+From slow weekend breakfasts to late-night street food. Start with what to order, then pick a café for your mood.
 
-[Food guides](https://chandigarhcitylyf.com/stories/?category=Food%20Guides)
+[What to eat in Chandigarh](https://chandigarhcitylyf.com/stories/chandigarh-food-guide/) · [Best cafés](https://chandigarhcitylyf.com/stories/best-cafes-in-chandigarh/)
 
 02
 
 ### Nightlife
 
-Live music, comedy nights and the places the city goes after sunset — with event dates confirmed before we publish.
+Live music, comedy nights and the places the city goes after sunset — with the rules to know before you go.
 
-[Events & nights out](https://chandigarhcitylyf.com/stories/?category=Events)
+[Chandigarh nightlife guide](https://chandigarhcitylyf.com/stories/chandigarh-nightlife-guide/)
 
 03
 
@@ -96,7 +96,7 @@ Live music, comedy nights and the places the city goes after sunset — with eve
 
 Homegrown labels, markets and the creators who style the city.
 
-[Fashion creators](https://chandigarhcitylyf.com/creators/)
+[Best shopping places](https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/) · [Fashion creators](https://chandigarhcitylyf.com/creators/)
 
 04
 
