@@ -2,7 +2,7 @@
 title: "A Weekend in Chandigarh: Things to Do on Saturday and Sunday"
 description: "Weekend activities in Chandigarh for locals and visitors: lakeside mornings, gardens, museums, markets, cycling and easy day trips into the hills."
 url: https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 1. [Home](https://chandigarhcitylyf.com/)
@@ -15,7 +15,7 @@ City Guides
 
 Whether you live in the Tricity or are visiting for two days, Chandigarh is made for unhurried weekends. Here is a simple plan you can follow or mix and match, built around the things locals actually do.
 
-By Chandigarhcitylyf Editorial Published 25 Dec 2026 Updated 25 Dec 2026 5 min read
+By Chandigarhcitylyf Editorial Published 25 Dec 2026 Updated 26 Dec 2026 5 min read
 
 Illustration inspired by Sukhna Lake. Photography to follow.
 
@@ -52,6 +52,7 @@ Plans change with the season and with city events. Check our events page for fes
 - [Best shopping places in Chandigarh](https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/)
 - [What to eat in Chandigarh](https://chandigarhcitylyf.com/stories/chandigarh-food-guide/)
 - [Upcoming events in Chandigarh](https://chandigarhcitylyf.com/events-in-chandigarh/)
+- [Chandigarh nightlife guide](https://chandigarhcitylyf.com/stories/chandigarh-nightlife-guide/)
 
 Share
 

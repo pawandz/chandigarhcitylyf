@@ -2,7 +2,7 @@
 title: "Best Shopping Places in Chandigarh: Markets, Malls and What to Buy"
 description: "Where to shop in Chandigarh, from Sector 17 and the busy Sector 22 market to Sector 19’s Sadar Bazaar and the city’s malls, plus what to take home."
 url: https://chandigarhcitylyf.com/stories/shopping-places-in-chandigarh/
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 1. [Home](https://chandigarhcitylyf.com/)
@@ -15,7 +15,7 @@ City Guides
 
 Because Chandigarh was planned sector by sector, almost every neighbourhood has its own market. A handful of shopping areas, though, are worth crossing the city for. Here is where to go and what to look for.
 
-By Chandigarhcitylyf Editorial Published 25 Dec 2026 Updated 25 Dec 2026 5 min read
+By Chandigarhcitylyf Editorial Published 25 Dec 2026 Updated 26 Dec 2026 5 min read
 
 Illustration inspired by Sector 17. Photography to follow.
 
@@ -53,6 +53,7 @@ Many markets close one day a week, and the day differs by sector. Check before y
 - [A weekend in Chandigarh](https://chandigarhcitylyf.com/stories/weekend-activities-in-chandigarh/)
 - [What to eat in Chandigarh](https://chandigarhcitylyf.com/stories/chandigarh-food-guide/)
 - [Run a local store? Reach Chandigarh shoppers with creators](https://chandigarhcitylyf.com/for-businesses/)
+- [Local businesses the city grew up with](https://chandigarhcitylyf.com/stories/local-businesses-in-chandigarh/)
 
 Share
 
