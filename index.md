@@ -142,9 +142,6 @@ What’s on
 
 [All events](https://chandigarhcitylyf.com/events-in-chandigarh/#whats-on)
 
-1. Coming up Flowers & gardens
-### 39th Chrysanthemum Show
-11–13 Dec 2026 · Terraced Garden, Sector 33-B
 1. Coming up Celebration
 ### New Year’s Eve in the city
 31 Dec 2026 · Sector 17 Plaza & Sector 22, City centre

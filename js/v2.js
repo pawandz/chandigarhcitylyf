@@ -12,6 +12,9 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// Reduced motion: hold the hero video on its poster frame.
+if (reduce) $$('video[data-v2-hero-img]').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); });
+
 const safe = (name, fn) => { try { fn(); } catch (e) { console.error(`[v2] ${name}`, e); } };
 
 // ─── Hero search: Creators / People tabs ─────────
