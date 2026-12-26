@@ -52,6 +52,8 @@
     @include display(112%);
     font-size: clamp(2.3rem, 7vw, 7rem);
     line-height: 0.92;
+    // Wrapped highlight boxes cover the line above when lines are this tight.
+    @include down('md') { font-size: clamp(2rem, 7vw, 7rem); line-height: 1.2; }
     .hl {
       color: color('ink');
       background: var(--c-lime);

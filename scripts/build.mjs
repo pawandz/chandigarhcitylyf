@@ -17,6 +17,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { siteConfig } from '../js/config.js';
 import { creators, featuredCreators, NICHES, PLATFORMS, LOCATIONS, CONTENT_TYPES } from '../js/data/creators.js';
 import { articles, sortedArticles, CATEGORIES } from '../js/data/articles.js';
@@ -37,6 +38,8 @@ writeCreatorArt(creators);
 
 const SRC = 'src';
 const read = (p) => readFileSync(p, 'utf8');
+// The host caches CSS for a week; a content hash in the URL makes browsers fetch changed files at once.
+const cssVersion = (name) => createHash('md5').update(read(`css/${name}.css`).replace(/\r\n/g, '\n')).digest('hex').slice(0, 8);
 const partials = Object.fromEntries(
   readdirSync(join(SRC, 'partials')).map((f) => [f.replace(/\.html$/, ''), read(join(SRC, 'partials', f))]),
 );
@@ -289,7 +292,7 @@ function baseCtx(meta) {
     canonical: canonicalFor(meta.route),
     ogType: meta.ogType ?? 'website',
     robots: meta.robots ?? (meta.route === '404' ? 'noindex' : 'index, follow'),
-    stylesheets: (meta.layout === 'v2' ? ['v2'] : ['main', 'v2']).map((n) => `<link rel="stylesheet" href="${root}css/${n}.css">`).join('\n'),
+    stylesheets: (meta.layout === 'v2' ? ['v2'] : ['main', 'v2']).map((n) => `<link rel="stylesheet" href="${root}css/${n}.css?v=${cssVersion(n)}">`).join('\n'),
     fontsHref: 'https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap',
     headerMod: meta.layout === 'v2' ? '' : ' v2-header--solid',
     jsonld: meta.jsonld ?? '',

@@ -220,7 +220,7 @@ html:not(.js) .contact-panel + .contact-panel { margin-top: space('2xl'); paddin
 .mini-steps { padding-left: 1.2rem; display: grid; gap: 0.5rem; }
 
 .inquiry__grid { display: grid; gap: space('xl'); @include up('lg') { grid-template-columns: 1fr 1.6fr; } }
-.inquiry__intro p:last-child { color: color('muted'); }
+.inquiry__intro p:last-child { margin-top: space('s'); color: color('muted'); }
 .inquiry { border-top: 1px solid color('line'); }
 
 // ─── Article ───────────────────────────────────────

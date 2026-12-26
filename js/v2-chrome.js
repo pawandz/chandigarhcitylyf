@@ -27,5 +27,7 @@ export function initChrome() {
   };
   btn.addEventListener('click', () => set(menu.hidden));
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
+  // The menu button is hidden above 1120px; don't leave the page locked after a rotate or resize.
+  matchMedia('(min-width: 1121px)').addEventListener('change', (e) => { if (e.matches && !menu.hidden) set(false); });
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
 }

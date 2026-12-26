@@ -229,6 +229,7 @@ main:focus { outline: none; }
   justify-self: start;
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   gap: 0.6rem;
   font-size: 17px;
   font-weight: 600;
@@ -253,6 +254,9 @@ main:focus { outline: none; }
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 7rem var(--pad) 2rem;
   background: var(--ink);
   color: #fff;
@@ -260,6 +264,8 @@ main:focus { outline: none; }
   a { font-size: clamp(2rem, 8vw, 3rem); font-weight: 500; letter-spacing: -0.05em; line-height: 1.15; }
   .v2-mono { color: rgba(255, 255, 255, 0.5); }
 }
+// Links scroll under the pill on short screens, so it needs a solid background.
+.menu-open .v2-header__pill { background: #2b2722; }
 @media (max-width: 1120px) {
   .v2-header__pill { grid-template-columns: 1fr auto; }
   .v2-header__nav { display: none; }
@@ -410,6 +416,8 @@ main:focus { outline: none; }
     &__tabs { width: 100%; button { flex: 1; } }
     &__field { border-left: 0; padding: 0.5rem 0.4rem; flex-basis: 40%; }
     .v2-btn { width: 100%; justify-content: center; }
+    // 16px stops iOS Safari zooming in when a field gets focus.
+    &__field input, &__field select { min-height: 32px; font-size: 16px; }
   }
 }
 
@@ -531,7 +539,9 @@ main:focus { outline: none; }
   border-radius: var(--r-l);
   overflow: hidden;
   background: #2a2722;
-  @media (max-width: 860px) { aspect-ratio: auto; min-height: 640px; }
+  // Below this width the ratio would need a height under min-height, which widens the box past the page.
+  @media (max-width: 1180px) { aspect-ratio: auto; height: 520px; }
+  @media (max-width: 860px) { height: 640px; }
 }
 .v2-slide {
   position: absolute;
@@ -574,7 +584,10 @@ main:focus { outline: none; }
     dd { font-size: 14px; font-weight: 500; text-align: right; }
   }
   @media (max-width: 860px) {
-    &__tip { margin-bottom: 12.5rem; }
+    grid-template-rows: auto 1fr auto;
+    gap: 12px;
+    &__tip { max-width: none; justify-self: stretch; }
+    &__facts { position: static; width: 100%; }
   }
 }
 .v2-dots {
@@ -582,7 +595,7 @@ main:focus { outline: none; }
   justify-content: center;
   gap: 6px;
   margin-top: 2rem;
-  button { width: 20px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.25); transition: width 0.5s var(--ease), background 0.3s; &[aria-current='true'] { width: 48px; background: #fff; } }
+  button { position: relative; width: 20px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.25); transition: width 0.5s var(--ease), background 0.3s; &[aria-current='true'] { width: 48px; background: #fff; } &::after { content: ''; position: absolute; inset: -16px -3px; } }
 }
 
 // ─── Why ─────────────────────────────────────────
@@ -665,7 +678,8 @@ main:focus { outline: none; }
     display: grid;
     grid-template-columns: 2fr 1fr 1fr 0.8fr;
     gap: 2.5rem 2rem;
-    @media (max-width: 900px) { grid-template-columns: 1fr 1fr; }
+    @media (max-width: 900px) { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 560px) { grid-template-columns: 1fr 1fr; }
   }
   &__brand {
     @media (max-width: 900px) { grid-column: 1 / -1; }

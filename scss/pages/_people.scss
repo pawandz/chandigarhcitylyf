@@ -312,3 +312,6 @@
   letter-spacing: 0;
 }
 .people-raised__head { margin-top: space('3xl'); p { margin-top: 0.5rem; } }
+
+// Keep the heading clear of the first question’s rule.
+.person-faq .section-title { margin-bottom: space('l'); }

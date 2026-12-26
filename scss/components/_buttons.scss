@@ -60,6 +60,9 @@
 
 .page-hero--dark .btn--lime, .cta-banner .btn--lime { --btn-hover-bg: var(--c-paper); --btn-hover-fg: var(--c-ink); }
 
+// Lime on the lime band is invisible.
+.join-band .btn--lime { --btn-bg: var(--c-ink); --btn-fg: var(--c-paper); --btn-bd: var(--c-ink); --btn-hover-bg: var(--c-paper); --btn-hover-fg: var(--c-ink); }
+
 // Animated underline link
 .link-underline {
   position: relative;
@@ -71,6 +74,8 @@
   @include hover {
     animation: underline-swipe 0.6s var(--ease-out);
   }
+  // Taller tap area on touch screens without moving the layout.
+  @media (pointer: coarse) { &::after { content: ''; position: absolute; inset: -8px 0; } }
 }
 @keyframes underline-swipe {
   0% { background-size: 100% 1.5px; background-position: 100% 100%; }
