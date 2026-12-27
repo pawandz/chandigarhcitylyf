@@ -1,0 +1,169 @@
+@use '../abstracts' as *;
+
+// /youngster-of-chandigarh/
+
+.yoc-note { margin-top: space('m'); max-width: 40rem; @include type('sm'); color: color('muted'); }
+
+.yoc-id {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: space('m');
+  font-weight: 500;
+  color: color('beige');
+  img { width: clamp(3.5rem, 6vw, 4.75rem); height: auto; border-radius: 50%; }
+}
+.yoc-hero__media {
+  width: 100%;
+  max-width: 26rem;
+  margin-top: space('xl');
+  @include up('md') { grid-column: 2 !important; grid-row: 1 / span 6; align-self: end; justify-self: end; margin: 0; }
+  .page-hero__art { margin: 0; max-width: none; }
+  video { @include cover-media; }
+}
+.yoc-hero__caption {
+  margin-top: 0.9rem;
+  @include type('sm');
+  color: color('beige');
+  button { padding: 0.4rem 0; border: 0; background: none; color: color('paper'); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; @include focus-ring(var(--c-lime)); }
+}
+
+// One dot per 1,000 followers.
+.yoc-dots {
+  width: 100%;
+  max-width: 20rem;
+  margin: 0;
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  circle { fill: color('ink'); animation: yoc-pulse 5s calc(var(--d) * 90ms) ease-in-out infinite; }
+  .is-you { fill: #3f9b2f; animation: none; }
+  figcaption { margin-top: space('m'); @include type('sm'); color: color('muted'); }
+  @include reduced-motion { circle { animation: none; } }
+}
+@keyframes yoc-pulse { 0%, 30%, 100% { opacity: 1; } 12% { opacity: 0.35; } }
+
+.yoc-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: space('l') var(--grid-gap);
+  margin: 0;
+  @include up('md') { grid-template-columns: repeat(4, 1fr); }
+}
+.yoc-stat {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  dt { color: color('muted'); max-width: 14rem; }
+  dd { margin: 0; @include display; font-size: clamp(2.75rem, 7vw, 6rem); }
+}
+
+.yoc-scale {
+  display: grid;
+  gap: space('xl') clamp(2rem, 6vw, 6rem);
+  margin-top: space('xl');
+  @include up('md') { grid-template-columns: repeat(2, 1fr); .yoc-dots { grid-row: 1 / span 2; } }
+  p { max-width: 32rem; }
+  &__n { @include display; @include type('xl'); }
+  &__bar {
+    height: 2.5rem;
+    margin-block: space('m');
+    border-radius: var(--radius-s, 6px);
+    background: linear-gradient(90deg, color('ink') var(--share, 0%), color('sand') 0);
+    &--seats {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      gap: 5px;
+      background: none;
+      i { background: color('ink'); border-radius: 50% 50% 4px 4px; }
+    }
+  }
+}
+
+.yoc-reels { background: color('beige'); .yoc-note { color: color('ink-soft'); } .section-head__aside { color: color('ink-soft'); } }
+.yoc-reel-grid {
+  display: grid;
+  gap: space('l') var(--grid-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  @include up('md') { grid-template-columns: repeat(3, 1fr); }
+}
+.yoc-reel {
+  min-width: 0;
+  &__frame {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    border-radius: var(--radius-l);
+    background: color('ink');
+    overflow: hidden;
+    img { @include cover-media; }
+    .btn { position: absolute; left: 50%; bottom: 1.25rem; transform: translateX(-50%); }
+    &.is-loaded { aspect-ratio: auto; background: color('white'); }
+    iframe { display: block; width: 100%; height: 48rem; border: 0; }
+  }
+  &__likes { margin-top: space('m'); color: color('ink-soft'); strong { color: color('ink'); @include display; @include type('2xl'); } }
+  &__title { margin-top: 0.35rem; @include type('lg'); line-height: 1.2; letter-spacing: -0.03em; }
+  &__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; margin-top: 1rem; @include type('sm'); }
+}
+
+.yoc-places {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: space('m') var(--grid-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  @include up('md') { grid-template-columns: repeat(5, 1fr); }
+  &__result { min-height: 1.6em; margin-top: space('s'); color: color('ink'); }
+}
+.yoc-place {
+  min-width: 0;
+  img { width: 100%; height: auto; border-radius: var(--radius-m, 12px); transition: outline-color var(--dur-fast); outline: 4px solid transparent; outline-offset: 3px; }
+  &__name { display: block; margin-top: 0.75rem; font-weight: 600; line-height: 1.25; }
+  &__where { display: block; margin-top: 0.15rem; @include type('sm'); color: color('muted'); }
+  &.is-picked img { outline-color: color('ink'); }
+}
+
+.yoc-bridge {
+  background: color('paper');
+  &__lede { max-width: 42rem; margin-top: space('m'); @include type('md'); color: color('ink-soft'); }
+}
+.yoc-table {
+  width: 100%;
+  margin-top: space('xl');
+  border-collapse: collapse;
+  text-align: left;
+  th { padding: 0 1rem 0.75rem 0; font-weight: 500; @include type('sm'); color: color('muted'); }
+  td { width: 50%; padding: 1.1rem 1rem 1.1rem 0; border-top: 1px solid color('line'); vertical-align: baseline; @include type('md'); }
+  a { font-weight: 600; text-underline-offset: 0.2em; }
+}
+
+// Latest reels: a sideways-scrolling strip of covers.
+.yoc-posts {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(10.5rem, 17vw, 15rem);
+  gap: var(--grid-gap);
+  margin: 0;
+  padding: 6px 6px 1.25rem;
+  overflow-x: auto;
+  list-style: none;
+  position: relative; // keeps the visually hidden labels inside the scroller
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  > li { scroll-snap-align: start; }
+}
+.yoc-post {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  @include focus-ring;
+  @include hover { .yoc-post__title { text-decoration: underline; text-underline-offset: 0.2em; } }
+  &__cover { display: block; overflow: hidden; border-radius: var(--radius-m, 12px); background: color('ink'); img { display: block; width: 100%; height: auto; } }
+  &__title { display: block; margin-top: 0.75rem; font-weight: 600; line-height: 1.3; }
+  &__meta { display: block; margin-top: 0.2rem; @include type('sm'); color: color('muted'); }
+}
+
+// The highlight box would cover the line above at the default tight leading.
+.page-youngster .cta-banner__title { line-height: 1.2; }

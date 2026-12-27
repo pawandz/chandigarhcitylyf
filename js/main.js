@@ -9,6 +9,7 @@ import { initFilters } from './filters.js';
 import { initForms } from './forms.js';
 import { initChrome } from './v2-chrome.js';
 import { initEventStatus } from './events-status.js';
+import { initYoungster } from './youngster.js';
 
 function initCopyLinks() {
   document.querySelectorAll('[data-copy-link]').forEach((btn) => {
@@ -40,4 +41,5 @@ run('creators', initCreators);
 run('filters', initFilters);
 run('forms', initForms);
 run('copy-links', initCopyLinks);
+run('youngster', initYoungster);
 run('motion', initMotion);

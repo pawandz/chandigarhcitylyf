@@ -17,6 +17,8 @@ Chandigarh has its own rhythm — its cafés, creators, communities, entrepreneu
 
 Chandigarhcitylyf exists to bring those worlds closer together. We help local businesses discover creative talent, give creators meaningful collaboration opportunities, and tell stories that celebrate the people and places shaping the Tricity.
 
+The idea grew out of an Instagram page, [@youngster_of_chandigarh](https://chandigarhcitylyf.com/youngster-of-chandigarh/).
+
 Our ambition is simple: make local discovery more meaningful and local collaborations more accessible.
 
 Our mission

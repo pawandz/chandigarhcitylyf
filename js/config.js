@@ -57,6 +57,7 @@ export const siteConfig = {
     youtube: 'https://www.youtube.com/@chandigarhcitylyf',
     x: 'https://x.com/chdcitylyf',
     facebook: 'https://www.facebook.com/profile.php?id=100068695766069',
+    quora: 'https://www.quora.com/profile/Chandigarhcitylyf',
   },
 
   // All forms post to FormSubmit (formsubmit.co), which emails each

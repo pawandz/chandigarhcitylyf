@@ -1,0 +1,120 @@
+<!--meta
+{"route":"/youngster-of-chandigarh/","page":"youngster","title":"Youngster of Chandigarh: The Page Behind Chandigarhcitylyf","description":"Meet @youngster_of_chandigarh, the Tricity Youth Instagram page behind Chandigarhcitylyf: its followers, most-liked reels, city picks and latest posts.","bodyClass":"page-youngster","breadcrumb":"Youngster of Chandigarh"}
+-->
+<section class="page-hero page-hero--dark yoc-hero" aria-labelledby="page-title">
+  <div class="container page-hero__grid">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{root}}">Home</a></li><li aria-current="page">Youngster of Chandigarh</li></ol></nav>
+    <p class="yoc-id" data-hero="eyebrow"><img src="{{root}}assets/images/youngster/logo.webp" alt="Youngster of Chandigarh logo" width="150" height="150">{{render:yoc-handle}}</p>
+    <h1 class="page-hero__title" id="page-title" data-hero="title">
+      <span class="line"><span class="line__inner">The page</span></span>
+      <span class="line"><span class="line__inner">behind the <span class="hl">idea.</span></span></span>
+    </h1>
+    <p class="page-hero__lede" data-hero="lede">Before this website there was an Instagram page: Tricity Youth, where {{render:yoc-followers}} people follow what’s new, fun and worth a visit in Chandigarh, Mohali and Panchkula.</p>
+    <div class="page-hero__ctas" data-hero="ctas">
+      <a class="btn btn--lime btn--large" href="{{render:yoc-url}}" target="_blank" rel="noopener noreferrer">Follow on Instagram{{arrow}}<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="btn btn--ghost-light btn--large" href="#reels">See the top reels</a>
+    </div>
+    <div class="yoc-hero__media">
+      <figure class="page-hero__art"><video src="{{root}}assets/videos/youngster-city.mp4" poster="{{root}}assets/videos/youngster-city-poster.webp" width="576" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Silent clips of Dhanas Lake, Peacock Park, the Botanical Garden, the Sukhna nature trail and other city spots" data-yoc-video></video></figure>
+      <p class="yoc-hero__caption">Footage from the page’s own reel. <button type="button" data-yoc-video-toggle hidden>Pause video</button></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="numbers-title">
+  <div class="container">
+    <h2 class="visually-hidden" id="numbers-title">The page in numbers</h2>
+    <dl class="yoc-stats" data-reveal-group>{{render:yoc-stats}}</dl>
+    <p class="yoc-note">Read from Instagram on {{render:yoc-checked}}. Follow the page for the live count.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="scale-title">
+  <div class="container">
+    <h2 class="section-title" id="scale-title" data-split>How big is {{render:yoc-followers}}?</h2>
+    <div class="yoc-scale">
+      <figure class="yoc-dots">
+        {{render:yoc-dots}}
+        <figcaption>{{render:yoc-dot-count}} dots, one for every 1,000 followers. The green one has room for you.</figcaption>
+      </figure>
+      <div data-reveal>
+        <p class="yoc-scale__n">{{render:yoc-stadiums}} full houses</p>
+        <div class="yoc-scale__bar yoc-scale__bar--seats" aria-hidden="true">{{render:yoc-seats}}</div>
+        <p>Seat every follower at the <a class="link-underline" href="{{render:yoc-stadium-source}}" target="_blank" rel="noopener noreferrer">cricket stadium in Mohali</a>, which holds {{render:yoc-stadium-seats}}, and you would sell it out {{render:yoc-stadiums}} times.</p>
+      </div>
+      <div data-reveal>
+        <p class="yoc-scale__n">{{render:yoc-share}}% of a city</p>
+        <div class="yoc-scale__bar" style="--share: {{render:yoc-share}}%" aria-hidden="true"></div>
+        <p>That is the follower count set against Chandigarh’s <a class="link-underline" href="{{render:yoc-population-source}}" target="_blank" rel="noopener noreferrer">2011 census population</a> of {{render:yoc-population}}. Followers live all over, so read it as scale, not as residents.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section yoc-reels" id="reels" aria-labelledby="reels-title">
+  <div class="container">
+    <header class="section-head section-head--split">
+      <h2 class="section-title" id="reels-title" data-split>Three reels, {{render:yoc-pinned-likes}} likes.</h2>
+      <p class="section-head__aside" data-reveal>Three guides pinned to the top of the page. Each one helps people see more of where they live.</p>
+    </header>
+    <ul class="yoc-reel-grid" data-reveal-group>{{render:yoc-pinned}}</ul>
+    <p class="yoc-note">Showing a reel here loads it from Instagram, which may set its own cookies.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="places-title">
+  <div class="container">
+    <header class="section-head section-head--split">
+      <h2 class="section-title" id="places-title" data-split>Ten places, one reel.</h2>
+      <div class="section-head__aside">
+        <p>All from <a class="link-underline" href="{{render:yoc-places-reel}}" target="_blank" rel="noopener noreferrer">the page’s underrated places reel<span class="visually-hidden"> (opens in a new tab)</span></a>. Can’t decide where to go?</p>
+        <div data-place-picker hidden>
+          <button class="btn btn--ink btn--large" type="button">Pick one for me</button>
+          <p class="yoc-places__result" role="status"></p>
+        </div>
+      </div>
+    </header>
+    <ol class="yoc-places">{{render:yoc-places}}</ol>
+    <p class="yoc-note">Check opening times before you set off. For more ideas, read our guide to the <a class="link-underline" href="{{root}}stories/top-places-to-visit-in-chandigarh/">top places to visit in Chandigarh</a>.</p>
+  </div>
+</section>
+
+<section class="section yoc-bridge" aria-labelledby="bridge-title">
+  <div class="container">
+    <h2 class="section-title" id="bridge-title" data-split>From a feed to a city guide.</h2>
+    <p class="yoc-bridge__lede" data-reveal>A reel tells you about a place in seconds, then scrolls away. Chandigarhcitylyf takes the same idea and gives it a home you can search, read and come back to.</p>
+    <table class="yoc-table">
+      <thead><tr><th scope="col">On the page</th><th scope="col">On this site</th></tr></thead>
+      <tbody>
+        <tr><td>“10 underrated places” reels</td><td><a href="{{root}}city-life/">City Life guides</a></td></tr>
+        <tr><td>What’s on this weekend</td><td><a href="{{root}}events-in-chandigarh/">Events in Chandigarh</a></td></tr>
+        <tr><td>Drone shots of the city</td><td><a href="{{root}}gallery/">Photo gallery</a></td></tr>
+        <tr><td>Local faces and voices</td><td><a href="{{root}}creators/">Creator directory</a></td></tr>
+        <tr><td>Shop and event shout-outs</td><td><a href="{{root}}for-businesses/">Campaigns for businesses</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="latest-title">
+  <div class="container">
+    <header class="section-head section-head--split">
+      <h2 class="section-title" id="latest-title" data-split>{{render:yoc-latest-count}} reels in {{render:yoc-latest-days}} days.</h2>
+      <p class="section-head__aside" data-reveal>What the page posted from {{render:yoc-latest-range}}. Many feature local businesses. This is a record of the feed, not our recommendations, and offers may have ended.</p>
+    </header>
+    <ol class="yoc-posts" data-lenis-prevent-touch>{{render:yoc-latest}}</ol>
+  </div>
+</section>
+
+<section class="cta-banner" aria-labelledby="join-title">
+  <div class="container cta-banner__inner">
+    <h2 class="cta-banner__title" id="join-title" data-split>Got something the <span class="hl">Tricity should see?</span></h2>
+    <div class="cta-banner__foot" data-reveal>
+      <p>The page promotes local businesses, shops and events. Message it on Instagram, or tell us what you’re planning and we’ll help shape the campaign.</p>
+      <div class="cta-banner__ctas">
+        <a class="btn btn--lime btn--large" href="{{root}}contact/?type=business">Plan a campaign</a>
+        <a class="btn btn--ghost-light btn--large" href="{{render:yoc-url}}" target="_blank" rel="noopener noreferrer">Message on Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+  </div>
+</section>

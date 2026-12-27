@@ -27,6 +27,10 @@ Form submissions are delivered by email through [FormSubmit](https://formsubmit.
 
 We use Google Analytics to understand how visitors use the site, such as which pages are viewed and roughly where visitors come from. Google Analytics sets cookies and processes this data on Google’s servers under [Google’s Privacy Policy](https://policies.google.com/privacy). It does not tell us who you are. You can block it with your browser’s privacy settings or the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout). Fonts are loaded from Google Fonts.
 
+## Instagram reels
+
+Our page about @youngster_of_chandigarh can show Instagram reels. Nothing loads from Instagram until you choose to show a reel; after that, Instagram receives your request and may set its own cookies under [its privacy policy](https://privacycenter.instagram.com/policy).
+
 ## Retention
 
 We keep inquiries only as long as needed to respond and manage any resulting collaboration. [Define a retention period.]

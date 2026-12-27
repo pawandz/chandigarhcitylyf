@@ -19,6 +19,7 @@ It's built with semantic HTML, SCSS, vanilla ES modules, GSAP + ScrollTrigger an
 | `/stories/` | Article archive with category filters and search |
 | `/stories/<slug>/` | Generated article pages (5 original articles) |
 | `/about/` | Mission, beliefs, editorial approach |
+| `/youngster-of-chandigarh/` | The Instagram page behind the site: followers, top reels, places, latest posts (dated figures in `js/data/youngster.js`) |
 | `/info/` | Phone numbers, emails, quick facts, paths, FAQ, policies |
 | `/people/` | Famous people from Chandigarh: births chart, field filters, 40 profiles (38 born, 2 raised in the city) |
 | `/people/<slug>/` | Generated profile pages: stats, story, timeline, honours, FAQ, sources (Person + FAQPage schema) |

@@ -32,6 +32,7 @@ import { FIELDS } from '../js/data/people.js';
 import { writeCreatorArt } from './creator-art.mjs';
 import { galleries, GALLERIES_UPDATED } from '../js/data/galleries.js';
 import { mcpData, serverCard } from './mcp.mjs';
+import { youngsterRenderers, youngsterJsonLd } from './youngster.mjs';
 
 writePeopleArt(people);
 writeCreatorArt(creators);
@@ -61,6 +62,7 @@ function socialLinks(cls = 'footer__social') {
     ['YouTube', siteConfig.social.youtube],
     ['X', siteConfig.social.x],
     ['Facebook', siteConfig.social.facebook],
+    ['Quora', siteConfig.social.quora],
   ];
   return `<ul class="${cls}">${items
     .map(([label, href]) =>
@@ -193,6 +195,7 @@ const renderers = (root) => ({
       : 'The site itself does not set tracking cookies or use analytics. Fonts are loaded from Google Fonts.',
   ...v2Renderers(root),
   ...peopleRenderers(root),
+  ...youngsterRenderers(root),
 });
 
 function fill(template, ctx) {
@@ -375,6 +378,7 @@ for (const file of readdirSync(join(SRC, 'pages'))) {
   const ctx = baseCtx(meta);
   if (meta.route === '/') ctx.jsonld = homeJsonLd(meta);
   if (meta.route === '/people/') ctx.jsonld += peopleListJsonLd(siteConfig.siteUrl);
+  if (meta.page === 'youngster') ctx.jsonld += jsonLdTag(youngsterJsonLd(siteConfig.siteUrl, canonicalFor(meta.route)));
   if (meta.breadcrumb) {
     ctx.jsonld += jsonLdTag({
       '@context': 'https://schema.org',
@@ -566,7 +570,7 @@ Sitemap: ${siteConfig.siteUrl}/sitemap.xml
 `,
 );
 
-const PAGE_ORDER = ['/', '/creators/', '/people/', '/events-in-chandigarh/', '/city-life/', '/stories/', '/gallery/', '/for-businesses/', '/advertise-with-us/', '/contact/', '/about/', '/info/', '/privacy/', '/terms/'];
+const PAGE_ORDER = ['/', '/creators/', '/people/', '/events-in-chandigarh/', '/city-life/', '/stories/', '/gallery/', '/for-businesses/', '/advertise-with-us/', '/contact/', '/about/', '/youngster-of-chandigarh/', '/info/', '/privacy/', '/terms/'];
 const mdLink = (p) => `- [${p.title}](${p.url}index.md)${p.description ? `: ${p.description}` : ''}`;
 const sections = new Map();
 for (const p of mdPages) {
