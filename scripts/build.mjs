@@ -300,7 +300,7 @@ function baseCtx(meta) {
     headerMod: meta.layout === 'v2' ? '' : ' v2-header--solid',
     jsonld: meta.jsonld ?? '',
     siteName: siteConfig.name,
-    ogImage: `${siteConfig.siteUrl}/assets/brand/og-image.png`,
+    ogImage: `${siteConfig.siteUrl}/assets/brand/og-image-v2.png`,
     extraHead: meta.extraHead ?? '',
     mdAlternate: meta.route === '404' ? '' : `<link rel="alternate" type="text/markdown" href="${canonicalFor(meta.route)}index.md">`,
     arrow: arrowIcon,
